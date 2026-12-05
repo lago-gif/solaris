@@ -5,7 +5,7 @@
   "description": "La ficha técnica de un componente: qué es, para qué sirve y para qué no, qué props tiene, de qué partes está hecho, qué tokens usa, cómo es accesible y quién puede cambiarlo. Una persona o un agente la lee para usar el componente sin adivinar.",
   "type": "object",
   "additionalProperties": false,
-  "required": ["name", "file", "import", "purpose", "neverUseFor", "props", "states", "anatomy", "tokens", "a11y", "usage", "governance"],
+  "required": ["name", "file", "import", "purpose", "neverUseFor", "props", "states", "anatomy", "tokens", "a11y", "usage", "governance", "guidelines", "content"],
   "properties": {
     "$schema": {
       "description": "Ruta a este esquema, para que los editores validen el contrato mientras se escribe.",
@@ -171,8 +171,9 @@
       }
     },
     "guidelines": {
-      "description": "Opcional. Cómo se usa bien el componente y cómo se combina con otros.",
+      "description": "Cómo se usa bien el componente y cómo se combina con otros. Son las reglas de uso que un script no puede comprobar del todo.",
       "type": "object",
+      "minProperties": 1,
       "additionalProperties": false,
       "properties": {
         "do": {
@@ -201,8 +202,9 @@
       }
     },
     "content": {
-      "description": "Opcional. Cómo se escribe el texto del componente.",
+      "description": "Cómo se escribe el texto del componente.",
       "type": "object",
+      "minProperties": 1,
       "additionalProperties": false,
       "properties": {
         "rules": {

@@ -4,15 +4,7 @@ Manual de trabajo para agentes de IA en este repositorio. Léelo entero antes de
 
 ## Qué es
 
-**solaris-ds** es el design system de **solaris-app**, una app de salud personal. En su portal, cada persona ve:
-
-- sus recetas y la medicación que tiene que tomar;
-- los análisis y chequeos que se ha hecho en el año;
-- sus citas (médico, dentista, oftalmólogo…).
-
-También puede grabar consultas y tomar notas, hablar con un agente de IA sobre cómo se siente, ponerse objetivos de revisiones anuales (vista, dientes, medicina general) y seguirlo todo en un panel de datos y métricas.
-
-solaris-ds aporta los tokens y los componentes con los que se construye esa app. Más contexto en el [README](./README.md).
+**solaris-ds** es el design system de **solaris-app**, una app de salud personal: recetas y medicación, análisis y chequeos, citas, consultas grabadas con notas, un agente de IA para hablar de cómo se siente, objetivos de revisiones anuales y un panel de datos. Aporta los tokens y los componentes con los que se construye. Más contexto en el [README](./README.md).
 
 Ten siempre presente que son **datos de salud** y que la usan personas de cualquier edad y soltura digital:
 - La accesibilidad (WCAG 2.2 AA) es obligatoria en todo componente: sigue las 4 reglas de [`docs/accesibilidad.md`](docs/accesibilidad.md).
@@ -22,41 +14,101 @@ Ten siempre presente que son **datos de salud** y que la usan personas de cualqu
 
 ## Tecnología
 
-| Qué | Con qué | Dónde |
-|---|---|---|
-| Componentes | **React** con **TypeScript** | `src/components/`. Se importan siempre de `@/components` (`src/components/index.ts`) |
-| Desarrollo y compilación | **Vite** | `vite.config.ts` |
-| Tokens | **JSON en formato DTCG** | `tokens/tokens.json`. Cómo se crean y se nombran: [`tokens/README.md`](tokens/README.md). Su clase de Tailwind: `docs/tokens.md` |
-| Estilos | **Tailwind CSS** | `src/styles/`, generado con `npm run tokens` |
-| Iconos | **Tabler Icons** (`@tabler/icons-react`) | |
-| Catálogo | **Storybook** | Una historia `*.stories.tsx` junto a cada componente. Estado de cada uno: [`docs/componentes.md`](docs/componentes.md) |
-| Contratos | **JSON Schema** | `contracts/`, uno por componente, con el molde `contracts/contract.schema.json` |
-| Tests | **Vitest** y **Testing Library** | Un `*.test.tsx` junto a cada componente |
-| Librerías de componentes | **Ninguna**: los componentes se crean desde cero | |
-
-Reglas:
+**React** con **TypeScript** (estricto: tipa las props y no uses `any`), **Vite**, **Tailwind CSS**, **Tabler Icons**, **Storybook** y **Vitest**.
 - **No instales librerías de componentes ni de UI** (MUI, Chakra, shadcn/ui, Radix, Headless UI, Ant Design, etc.). Si crees que hace falta una, pregunta antes.
-- **Iconos solo de Tabler Icons.** No mezcles otros sets ni pegues SVG sueltos si existe el icono en Tabler.
-- **Estilos solo con las clases de los tokens.** Un componente usa solo las clases de sus tokens de componente; nada de valores sueltos (`#3a7bd5`, `13px`, `bg-blue-700`). Si falta un token, se añade en `tokens/tokens.json` y se regenera con `npm run tokens`; `src/styles/` y `docs/tokens.md` no se editan a mano.
-- **Nombres de props y variantes según [`docs/prop-map.md`](docs/prop-map.md).** Un nombre que no esté ahí se propone en esa misma tabla (ADR-002).
-- **Antes de usar o cambiar un componente, lee su contrato** en `contracts/`. Si cambias sus props, estados o tokens, actualiza el contrato en la misma PR.
-- **TypeScript estricto**: tipa las props de cada componente y no uses `any`.
+- **Iconos solo de Tabler Icons** (`@tabler/icons-react`). No pegues SVG sueltos si existe el icono.
+
+## Antes de escribir código
+
+1. Lee el contrato del componente que vas a usar o cambiar, en `contracts/`.
+2. Usa los nombres de [`docs/prop-map.md`](docs/prop-map.md).
+3. Repasa los checklist de las 4 reglas de `docs/accesibilidad.md`.
+4. Antes de crear un componente nuevo, busca uno parecido:
+   - si hace **la misma función**, añade una variante o una prop al que existe;
+   - si hace **otra función**, aunque se parezca, crea uno nuevo (un acordeón no es un desplegable).
+
+## Antes de terminar
+
+Todo lo nuevo, sea un componente, una pantalla o un prototipo, tiene que cumplir esto antes de darlo por terminado:
+- Usa solo componentes del design system, importados de `@/components`.
+- Usa solo tokens y los nombres del prop map.
+- Cumple las 4 reglas de `docs/accesibilidad.md`.
+- Pasan `npm run tokens -- --check`, `npm run build` y `npm test`.
+
+## 4 reglas críticas
+
+| # | Regla | Cómo se comprueba |
+|---|---|---|
+| 1 | Sin valores escritos a mano | Buscar en `src/components/` colores hex, colores de la paleta de Tailwind (`blue-700`), valores entre corchetes (`w-[80%]`), medidas en `px` y `size=` o `stroke=` en iconos: 0 resultados |
+| 2 | Solo nombres del prop map | Buscar en `src/components/` los nombres de la columna Prohibido de `docs/prop-map.md`: 0 resultados |
+| 3 | Cada componente tiene contrato | Existe su `contracts/*.json`, cumple `contracts/contract.schema.json` y su fila de `docs/componentes.md` está en ✅ |
+| 4 | Accesibilidad según `docs/accesibilidad.md` | Su historia Teclado y el panel Accessibility de Storybook pasan, y `npm run contrast` no marca fallos |
+
+## Reglas de uso
+
+Las que un script no puede comprobar del todo: las de cada componente, en `guidelines` y `content` de su contrato en `contracts/`, y las de los tokens, en la sección "Reglas de uso" de [`tokens/README.md`](tokens/README.md).
+
+## Permisos
+
+- **Claude decide** (lo hace solo): escribir y cambiar código, historias, tests y documentación dentro de lo que pide la tarea; ejecutar los comandos; crear ramas y abrir PR.
+- **Una persona decide** (Claude lo propone en la PR y espera a que se apruebe): un token nuevo o cambiado, un componente nuevo, un cambio de contrato, un nombre nuevo del prop map, un ADR nuevo y fusionar a `main`.
+
+## Dónde está cada cosa
+
+- `README.md`: qué es el proyecto y cómo arrancarlo.
+- `docs/adr/`: las decisiones del design system, una por archivo.
+- `docs/prop-map.md`: los nombres de props y variantes, correctos y prohibidos.
+- `docs/accesibilidad.md`: las 4 reglas de accesibilidad con su checklist.
+- `docs/componentes.md`: el estado de cada componente. Fuente única.
+- `docs/audit.md`: la auditoría inicial, con los fallos que motivaron estas reglas.
+- `docs/tokens.md` y `docs/contraste.md`: generados por `npm run tokens` y `npm run contrast`; no se editan.
+- `src/components/`: los componentes, con su historia y su test, y su índice `index.ts`.
+- `src/screens/`: pantallas hechas con los componentes.
+- `src/styles/`: el CSS generado desde los tokens; no se edita.
+- `tokens/tokens.json`: los tokens, única fuente de valores visuales.
+- `tokens/README.md`: cómo se crea, se nombra y se usa un token.
+- `tokens/contrast-pairs.json`: las reglas de contraste por grupos.
+- `contracts/`: un contrato por componente y su molde `contract.schema.json`.
+- `scripts/`: los scripts de `npm run tokens` y `npm run contrast`.
+
+## Comandos
+
+- `npm run dev`: la app en localhost:3000.
+- `npm run storybook`: el catálogo en localhost:6006.
+- `npm run build`: comprueba los tipos y compila la app.
+- `npm run build-storybook`: compila Storybook, como hace GitHub al publicar.
+- `npm run lint`: revisa el código con ESLint.
+- `npm test`: los tests de lógica de cada componente.
+- `npm run tokens`: genera el CSS y `docs/tokens.md` desde `tokens.json`; con `-- --check` solo comprueba que están al día.
+- `npm run contrast`: comprueba el contraste de los colores y escribe `docs/contraste.md`.
+
+## Errores típicos
+
+- Copiar los estilos de un componente para hacer una pieza nueva (aviso, avatar, burbuja de chat): crea el componente con su historia.
+- Escribir en una pantalla un tamaño de texto, un radio o un gris que ningún componente usa, o un icono de 18 px: usa el token que existe o propón uno.
+- Usar `ghost` en un botón que borra datos: es `danger`.
+- Pasar el icono como elemento, `iconStart={<IconPlus />}`: se pasa el componente, `iconStart={IconPlus}`.
+- Poner un botón de envío dentro de un formulario sin `type="submit"`: por defecto es `type="button"`.
+- Pedir un tamaño que el componente no tiene (`<Badge size="lg">`): mira sus valores en su contrato.
+- Estilar el campo de un Input o Textarea con `className`: va al contenedor, no al campo.
+- Dejar un Badge o un Toast solo con color o icono: llevan siempre texto.
+
+## Mantenimiento
+
+Cuando crees o cambies algo, actualiza **en la misma PR** su propio archivo: el contrato, los tokens, `docs/componentes.md`, la skill o el ADR.
+- En este archivo solo se añade una línea en "Dónde está cada cosa" si hay un archivo o una carpeta nuevos, y una fila en "Decisiones" si hay un ADR nuevo.
+- Nunca se copia aquí lo que ya está en otro archivo: se dice dónde está.
 
 ## Cómo trabajamos
 
 - **Idioma:** responde, comenta y escribe documentación en **español**.
-- **Siempre en una rama con PR.** No subas cambios directamente a `main`. Crea una rama, haz los commits ahí y abre una pull request.
-- **Antes de abrir la PR, comprueba** con los comandos de `package.json`: `npm run lint`, `npm test`, `npm run build`, `npm run build-storybook`, y si tocas tokens, `npm run tokens -- --check` y `npm run contrast`. Las pruebas de teclado y accesibilidad de cada componente están en sus historias de Storybook.
-- **Explica los cambios sin jerga**, tanto en la descripción de la PR como al resumir el trabajo: qué ha cambiado, por qué y cómo se nota (por ejemplo, "el botón ahora se ve con foco al navegar con teclado"). Si un término técnico es inevitable, explícalo en una frase.
-- **Si cambias `package.json`, actualiza `package-lock.json` en la misma PR.** Instala o actualiza dependencias con `npm install` para que el lock se regenere, y sube los dos archivos juntos.
+- **Siempre en una rama con PR.** No subas cambios directamente a `main`.
+- **Explica los cambios sin jerga**, en la PR y al resumir el trabajo: qué ha cambiado, por qué y cómo se nota. Si un término técnico es inevitable, explícalo en una frase.
+- **Si cambias `package.json`, actualiza `package-lock.json` en la misma PR** (con `npm install`) y sube los dos archivos juntos.
 
 ## Decisiones
 
-Las decisiones del design system viven en `docs/adr/`, una por archivo (ADR: registro de una decisión, con su contexto y sus consecuencias).
-
-- **Léelas antes de proponer cualquier cambio que afecte al alcance o a los principios**: qué entra en solaris-ds, tokens, nombres de props, accesibilidad o reglas de salud.
-- **Nunca las contradigas sin escribir un ADR nuevo.** Si una tarea choca con un ADR, no la hagas por tu cuenta. Explica el conflicto y propón un ADR nuevo que sustituya al anterior.
-- **Cada ADR nuevo se apunta en esta tabla en la misma PR** en la que se crea.
+Las decisiones del design system viven en `docs/adr/`, una por archivo. Léelas antes de cambiar el alcance, los tokens, los nombres de props, la accesibilidad o las reglas de salud. **Nunca las contradigas sin escribir un ADR nuevo**: si una tarea choca con un ADR, explica el conflicto y propón un ADR que lo sustituya.
 
 | ADR | Decisión | Estado |
 |---|---|---|

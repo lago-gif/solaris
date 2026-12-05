@@ -213,7 +213,7 @@ Todos los tokens de componente están en `tokens.json` (capa `component`) y se v
 |---|---|
 | **primitive** | ✅ Dentro del grupo `primitive`. La mayoría de tokens tiene la explicación en su grupo y no una `$description` propia; se añadirá token a token |
 | **semantic** | ✅ Dentro del grupo `semantic`: color, tipografía, espaciado (`space`), radio, grosor de borde y elevación. Todos son alias a primitivos y tienen su `$description` |
-| **component** | ✅ Dentro del grupo `component`: Button, Input, Card y Badge. Todos son alias a semánticos y tienen su `$description`. Su existencia como nivel está pendiente de formalizar en un ADR posterior |
+| **component** | ✅ Dentro del grupo `component`: un grupo por cada componente de `src/components/`. Todos son alias a semánticos y tienen su `$description`. Su existencia como nivel está pendiente de formalizar en un ADR posterior |
 
 ---
 
@@ -266,3 +266,19 @@ Repasa cada token nuevo o cambiado:
 - [ ] **No duplica otro token:** si ya existe uno con el mismo significado, se usa ese.
 - [ ] **Has ejecutado `npm run tokens`** y subes los archivos generados.
 - [ ] **Contraste:** si es un color de texto o de borde, cumple WCAG 2.2 AA con su fondo (4,5:1 en texto, 3:1 en bordes e iconos), como pide el ADR-001.
+
+---
+
+## 6. Reglas de uso
+
+Las reglas anteriores aseguran que un token está bien hecho. Estas dicen **cuándo usar cada uno**. Ningún script las comprueba del todo: se revisan en la PR.
+
+- **El texto secundario nunca para el texto principal.** `color.text.neutral.subtle` es para ayudas, descripciones y placeholders. El texto que la persona tiene que leer sí o sí usa `color.text.neutral`.
+- **Un significado, un token.** Si algo ya significa "peligro", se usa el mismo rojo en todas partes: la auditoría encontró `red-700` y `red-800` para lo mismo. Antes de crear un token, busca si ya existe uno con ese significado.
+- **El rol dice el significado, no el gusto.** `brand` es para lo que se pulsa y la acción principal, no para decorar. `danger` es para peligro, errores y acciones que borran; `warning`, para lo que pide atención; `success`, para lo que está hecho; `info`, para información.
+- **`inverted` solo sobre fondos fuertes**, y los colores normales solo sobre fondos claros. Si añades un fondo nuevo, mételo en su grupo de `tokens/contrast-pairs.json`.
+- **Fondo fuerte para acciones, `subtle` para etiquetas y avisos.**
+- **Los iconos usan solo la escala `icon.size` (`sm`, `md`, `lg`) y el grosor `icon.stroke`.** La auditoría encontró seis tamaños de icono distintos.
+- **La sombra sube con lo que flota:** `sm` para tarjetas, `md` para avisos y menús, `lg` para ventanas modales.
+- **Un componente usa solo sus tokens de componente**, y los primitivos solo los usan los semánticos (ADR-001).
+- **Si falta un token, no lo inventes en el componente.** Propónlo en la PR: un token nuevo lo aprueba una persona.
