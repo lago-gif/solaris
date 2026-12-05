@@ -130,6 +130,40 @@
       "Hacerlo interactivo (que se pueda pulsar o quitar)."
     ]
   },
-  "guidelines": {},
-  "content": {}
+  "guidelines": {
+    "do": [
+      "Elige variant por el significado: success es hecho, warning pide atención y danger es que algo va mal.",
+      "Añade iconStart si el estado necesita reforzarse; el texto siempre está."
+    ],
+    "dont": [
+      "No uses danger para algo solo importante: es para lo que va mal.",
+      "No uses un Badge como botón: no se pulsa.",
+      "No avises de algo que acaba de pasar con un Badge: usa Toast."
+    ],
+    "combinations": [
+      {
+        "with": "Card",
+        "how": "En children, junto al dato al que describe."
+      },
+      {
+        "with": "Toast",
+        "how": "Un Toast avisa del cambio y el Badge deja el estado en la pantalla."
+      }
+    ]
+  },
+  "content": {
+    "rules": [
+      "Una o dos palabras que dicen el estado, no la acción: \"Tomada\", no \"Marcar tomada\"."
+    ],
+    "examples": [
+      {
+        "do": "Fuera de rango",
+        "dont": "Rojo"
+      },
+      {
+        "do": "Pendiente",
+        "dont": "!!"
+      }
+    ]
+  }
 }

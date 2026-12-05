@@ -266,6 +266,43 @@
       "Cambiar sus tokens, su borde o su anillo de foco."
     ]
   },
-  "guidelines": {},
-  "content": {}
+  "guidelines": {
+    "do": [
+      "Un dato por campo, con su label siempre visible.",
+      "Usa hint para el formato esperado, antes de que la persona se equivoque.",
+      "Con errorMessage, di cómo arreglarlo, no solo qué ha fallado."
+    ],
+    "dont": [
+      "No uses el placeholder en lugar de label (docs/accesibilidad.md, regla 3).",
+      "No marques invalid sin un texto cercano que explique el error.",
+      "No estires el campo con className: el ancho se pone en el contenedor de la pantalla."
+    ],
+    "combinations": [
+      {
+        "with": "Button",
+        "how": "El botón de enviar va debajo del campo, con type=\"submit\" dentro de un formulario."
+      },
+      {
+        "with": "Dialog",
+        "how": "Un campo dentro de un diálogo va en children."
+      }
+    ]
+  },
+  "content": {
+    "rules": [
+      "label: un nombre corto, sin verbos (\"Correo\", \"Número de tarjeta sanitaria\").",
+      "hint: una frase que ayuda a escribirlo bien.",
+      "errorMessage: qué ha pasado y cómo arreglarlo, en tono amable y sin culpar."
+    ],
+    "examples": [
+      {
+        "do": "Escribe un correo válido, por ejemplo nombre@correo.com",
+        "dont": "Correo inválido"
+      },
+      {
+        "do": "Número de tarjeta sanitaria",
+        "dont": "Introduzca el valor"
+      }
+    ]
+  }
 }

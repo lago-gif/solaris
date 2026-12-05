@@ -250,6 +250,46 @@
       "Un botón de solo icono con otra forma (cuadrado o circular)."
     ]
   },
-  "guidelines": {},
-  "content": {}
+  "guidelines": {
+    "do": [
+      "Un solo botón primary por grupo de acciones; el resto, secondary o ghost.",
+      "Usa danger solo en acciones que borran o que no se pueden deshacer, y pide confirmación con un Dialog antes de hacerlas.",
+      "Mientras la acción está en marcha, usa isLoading en lugar de desactivar el botón: así no pierde el foco."
+    ],
+    "dont": [
+      "No pongas dos botones primary juntos: la persona no sabrá cuál es la acción principal.",
+      "No uses ghost para una acción que borra: usa danger (docs/audit.md, sección 5.3).",
+      "No dejes un botón de solo icono sin aria-label."
+    ],
+    "combinations": [
+      {
+        "with": "Dialog",
+        "how": "En el pie: cancelar como secondary a la izquierda y la acción, primary o danger, a la derecha."
+      },
+      {
+        "with": "Card",
+        "how": "En el pie, con size sm y la acción principal primero."
+      }
+    ]
+  },
+  "content": {
+    "rules": [
+      "Empieza por un verbo y di qué se hace: \"Añadir cita\", \"Guardar nota\".",
+      "Dos o tres palabras como máximo."
+    ],
+    "examples": [
+      {
+        "do": "Borrar nota",
+        "dont": "Aceptar"
+      },
+      {
+        "do": "Añadir cita",
+        "dont": "Haz clic aquí"
+      },
+      {
+        "do": "Guardar nota",
+        "dont": "Sí"
+      }
+    ]
+  }
 }

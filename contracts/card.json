@@ -167,6 +167,42 @@
       "Partes nuevas (imagen, menú…)."
     ]
   },
-  "guidelines": {},
-  "content": {}
+  "guidelines": {
+    "do": [
+      "Una tarjeta por elemento: un medicamento, una cita, un análisis.",
+      "Pon en headingLevel el nivel que sigue el orden de la pantalla.",
+      "Pon la acción principal primero en el pie y con size sm."
+    ],
+    "dont": [
+      "No metas una tarjeta dentro de otra.",
+      "No pongas más de un botón primary en el pie.",
+      "No uses una tarjeta como aviso o estado vacío (docs/audit.md, sección 5.3): pide el componente al design system."
+    ],
+    "combinations": [
+      {
+        "with": "Badge",
+        "how": "En children, para el estado del elemento (Tomada, Pendiente)."
+      },
+      {
+        "with": "Button",
+        "how": "En footer, ya montados."
+      }
+    ]
+  },
+  "content": {
+    "rules": [
+      "title: el nombre del elemento, tal como lo reconoce la persona.",
+      "description: el dato clave en una línea."
+    ],
+    "examples": [
+      {
+        "do": "Ibuprofeno 600 mg",
+        "dont": "Medicamento 1"
+      },
+      {
+        "do": "1 comprimido cada 8 horas",
+        "dont": "Posología"
+      }
+    ]
+  }
 }

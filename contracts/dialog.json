@@ -189,6 +189,48 @@
   "composedOf": [
     "Button"
   ],
-  "guidelines": {},
-  "content": {}
+  "guidelines": {
+    "do": [
+      "Ábrelo solo cuando la persona ha pulsado algo y tiene que decidir antes de seguir.",
+      "En el pie, cancelar como secondary a la izquierda y la acción a la derecha.",
+      "Al borrar, el título dice qué se borra y la acción es danger con el mismo verbo.",
+      "Al compartir o grabar datos de salud, el título dice con quién y qué."
+    ],
+    "dont": [
+      "No pongas un diálogo dentro de otro.",
+      "No pongas dos acciones primary en el pie.",
+      "No uses un diálogo para un aviso que no pide decisión: usa Toast."
+    ],
+    "combinations": [
+      {
+        "with": "Button",
+        "how": "En footer: cancelar y la acción."
+      },
+      {
+        "with": "Textarea",
+        "how": "En children, para añadir una nota."
+      },
+      {
+        "with": "Toast",
+        "how": "Tras confirmar, un Toast avisa de que se ha hecho."
+      }
+    ]
+  },
+  "content": {
+    "rules": [
+      "title: una pregunta que dice qué va a pasar.",
+      "description: la consecuencia, en una frase.",
+      "Los botones del pie, con verbo y objeto; cancelar se llama \"Cancelar\"."
+    ],
+    "examples": [
+      {
+        "do": "¿Borrar la nota de la consulta?",
+        "dont": "Confirmación"
+      },
+      {
+        "do": "Borrar nota",
+        "dont": "Aceptar"
+      }
+    ]
+  }
 }

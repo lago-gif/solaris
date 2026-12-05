@@ -255,6 +255,43 @@
       "Enviar el texto con Enter (por ejemplo, para el asistente de IA)."
     ]
   },
-  "guidelines": {},
-  "content": {}
+  "guidelines": {
+    "do": [
+      "Elige rows según lo que esperas que escriban: 4 para una nota corta, 8 o más para un resumen.",
+      "Usa hint para sugerir qué incluir (\"Puedes incluir síntomas y desde cuándo\").",
+      "Deja siempre visible el label, aunque el campo sea grande."
+    ],
+    "dont": [
+      "No uses el placeholder en lugar de label (docs/accesibilidad.md, regla 3).",
+      "No prometas que Enter envía el texto: en un Textarea hace un salto de línea.",
+      "No marques invalid sin un texto cercano que explique el error."
+    ],
+    "combinations": [
+      {
+        "with": "Dialog",
+        "how": "Dentro de un diálogo, en children, para tareas cortas como añadir una nota."
+      },
+      {
+        "with": "Button",
+        "how": "El botón de guardar va debajo del campo o en el pie del diálogo."
+      }
+    ]
+  },
+  "content": {
+    "rules": [
+      "label: lo que se pide, en pocas palabras (\"Notas de la consulta\").",
+      "hint: qué conviene incluir.",
+      "errorMessage: qué falta y cómo arreglarlo, en tono amable."
+    ],
+    "examples": [
+      {
+        "do": "Escribe el motivo para que el médico pueda prepararla.",
+        "dont": "Campo obligatorio"
+      },
+      {
+        "do": "Notas de la consulta",
+        "dont": "Texto"
+      }
+    ]
+  }
 }

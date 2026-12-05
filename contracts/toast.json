@@ -158,6 +158,43 @@
   "composedOf": [
     "Button"
   ],
-  "guidelines": {},
-  "content": {}
+  "guidelines": {
+    "do": [
+      "Usa success para lo hecho y danger solo para lo que ha fallado.",
+      "Di dónde encontrar el resultado (\"La encontrarás en Consultas\").",
+      "Pasa onClose: el aviso no se cierra solo."
+    ],
+    "dont": [
+      "No uses danger si no ha fallado nada: interrumpe al lector de pantalla.",
+      "No cierres un aviso danger con un temporizador.",
+      "No apiles varios avisos: pide al design system una región de avisos."
+    ],
+    "combinations": [
+      {
+        "with": "Dialog",
+        "how": "Tras confirmar en un diálogo, avisa con un Toast de que se ha hecho."
+      },
+      {
+        "with": "Button",
+        "how": "Tras una acción de un botón, por ejemplo guardar."
+      }
+    ]
+  },
+  "content": {
+    "rules": [
+      "title: lo que ha pasado, en pocas palabras y en pasado.",
+      "El mensaje dice dónde está el resultado o qué hacer ahora.",
+      "En un error, di qué ha fallado y cómo reintentar."
+    ],
+    "examples": [
+      {
+        "do": "Nota guardada",
+        "dont": "Operación completada con éxito"
+      },
+      {
+        "do": "No se ha enviado. Revisa tu conexión y vuelve a intentarlo.",
+        "dont": "Error 500"
+      }
+    ]
+  }
 }
