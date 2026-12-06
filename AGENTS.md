@@ -71,6 +71,7 @@ Las que un script no puede comprobar del todo: las de cada componente, en `guide
 - `contracts/`: un contrato por componente y su molde `contract.schema.json`.
 - `scripts/`: los scripts de `npm run tokens` y `npm run contrast`.
 - `.claude/skills/`: las skills del proyecto, una carpeta por skill con su `SKILL.md`.
+- `figma/`: lo que se ha sincronizado con Figma; `variables.json` guarda los ids de variables y estilos.
 
 ## Comandos
 
