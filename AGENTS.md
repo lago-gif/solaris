@@ -70,6 +70,7 @@ Las que un script no puede comprobar del todo: las de cada componente, en `guide
 - `tokens/contrast-pairs.json`: las reglas de contraste por grupos.
 - `contracts/`: un contrato por componente y su molde `contract.schema.json`.
 - `scripts/`: los scripts de `npm run tokens` y `npm run contrast`.
+- `.claude/skills/`: las skills del proyecto, una carpeta por skill con su `SKILL.md`.
 
 ## Comandos
 
