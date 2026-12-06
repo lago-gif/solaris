@@ -23,9 +23,8 @@ Ten siempre presente que son **datos de salud** y que la usan personas de cualqu
 1. Lee el contrato del componente que vas a usar o cambiar, en `contracts/`.
 2. Usa los nombres de [`docs/prop-map.md`](docs/prop-map.md).
 3. Repasa los checklist de las 4 reglas de `docs/accesibilidad.md`.
-4. Antes de crear un componente nuevo, busca uno parecido:
-   - si hace **la misma función**, añade una variante o una prop al que existe;
-   - si hace **otra función**, aunque se parezca, crea uno nuevo (un acordeón no es un desplegable).
+4. Usa las skills que existan en `.claude/skills/` para la tarea, en vez de hacerla a mano.
+5. Antes de crear un componente nuevo, busca uno parecido: si hace **la misma función**, añade una variante o una prop al que existe; si hace **otra función**, aunque se parezca, crea uno nuevo (un acordeón no es un desplegable).
 
 ## Antes de terminar
 
@@ -35,7 +34,7 @@ Todo lo nuevo, sea un componente, una pantalla o un prototipo, tiene que cumplir
 - Cumple las 4 reglas de `docs/accesibilidad.md`.
 - Pasan `npm run tokens -- --check`, `npm run build` y `npm test`.
 
-## 4 reglas críticas
+## 5 reglas críticas
 
 | # | Regla | Cómo se comprueba |
 |---|---|---|
@@ -43,6 +42,7 @@ Todo lo nuevo, sea un componente, una pantalla o un prototipo, tiene que cumplir
 | 2 | Solo nombres del prop map | Buscar en `src/components/` los nombres de la columna Prohibido de `docs/prop-map.md`: 0 resultados |
 | 3 | Cada componente tiene contrato | Existe su `contracts/*.json`, cumple `contracts/contract.schema.json` y su fila de `docs/componentes.md` está en ✅ |
 | 4 | Accesibilidad según `docs/accesibilidad.md` | Su historia Teclado y el panel Accessibility de Storybook pasan, y `npm run contrast` no marca fallos |
+| 5 | Tokens y Figma sin diferencias | Si cambia `tokens/tokens.json`, la misma PR sincroniza Figma con `tokens-to-figma`: `figma/variables.json` con `syncedAt` nuevo y el mismo recuento de variables. Si no coinciden, se actualiza Figma, no los tokens |
 
 ## Reglas de uso
 
@@ -116,3 +116,4 @@ Las decisiones del design system viven en `docs/adr/`, una por archivo. Léelas 
 |---|---|---|
 | [ADR-001 · Alcance y principios](docs/adr/001-alcance.md) | Alcance (web React, una marca, tema claro), tokens semánticos y 5 principios comprobables | Aceptado. Sustituido en parte por ADR-002 (la prop `tone`, la prop `error` y el principio 3) |
 | [ADR-002 · API de los componentes](docs/adr/002-api.md) | Nombres de props y variantes según `docs/prop-map.md`, el nombre que un agente usaría por defecto, atributos de HTML que no se renombran y quién decide un nombre nuevo | Aceptado |
+| [ADR-003 · Fuente de verdad](docs/adr/003-fuente-de-verdad.md) | Los tokens y los contratos mandan; Figma y Storybook son reflejos; si no coinciden se actualiza Figma, no los tokens | Aceptado |
