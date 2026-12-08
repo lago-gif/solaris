@@ -9,7 +9,7 @@ Esta página explica **qué piezas tiene solaris-ds, para qué sirve cada una y 
 
 ## El mapa en una línea
 
-Un design system con tokens funciona como una cadena. Primero se **decide** cómo debe ser todo, luego se **define** en un archivo, se **traduce** al idioma del código, se **usa** en los componentes y se **ve** en este catálogo:
+Un design system con tokens funciona como una cadena. Primero se **decide** cómo debe ser todo, luego se **define** en un archivo, se **traduce** al idioma del código, se **usa** en los componentes, se **ve** en este catálogo y se **refleja** en Figma:
 
 <SimpleTable
   head={['Paso', 'Qué es', 'Dónde vive', 'En Figma sería…']}
@@ -19,6 +19,7 @@ Un design system con tokens funciona como una cadena. Primero se **decide** cóm
     ['3 · Traducir', 'Un script convierte los tokens en CSS y en clases de Tailwind', <><C>npm run tokens</C> → <C>src/styles/</C></>, 'Publicar la librería para que otros archivos la usen'],
     ['4 · Usar', 'Los componentes solo usan las clases de sus tokens', <C>src/components/</C>, 'Componentes conectados a variables, sin colores sueltos'],
     ['5 · Ver', 'Este catálogo, con el código real funcionando', 'Storybook', 'El archivo de librería publicado'],
+    ['6 · Reflejar', 'Una skill pasa los tokens a variables, estilos y una página Fundamentos de Figma. Si no coinciden, se actualiza Figma, no los tokens', <><C>.claude/skills/tokens-to-figma/</C>, <C>figma/</C></>, 'Las variables y los estilos de tu archivo, con los mismos nombres que el código'],
   ]}
 />
 
@@ -91,6 +92,8 @@ En **Fundamentos → Primitivos** y **Fundamentos → Semánticos**, cada token 
     ['Cambiar qué color usa un componente', <>Su token de componente en <C>tokens.json</C></>, <><C>npm run tokens</C>. Solo cambia ese componente</>],
     ['Añadir un componente nuevo', <>El componente en <C>src/components/</C>, sus tokens, su historia y su fila en <C>docs/componentes.md</C></>, 'Aparece en Storybook y en la página Status'],
     ['Cambiar una regla (alcance, nombres, niveles)', <>Un ADR nuevo en <C>docs/adr/</C></>, <>Se apunta en <C>AGENTS.md</C> para que la IA lo respete</>],
+    ['Que Figma refleje un cambio de tokens', <>Primero <C>tokens/tokens.json</C> y <C>npm run tokens</C>; después la skill <C>tokens-to-figma</C></>, <>Se actualizan las variables de Figma y <C>figma/variables.json</C>, en la misma PR</>],
+    ['Que Figma y los tokens no coincidan', 'Figma: se vuelve a sincronizar con la skill. Los tokens no se tocan', <>Manda el código (<C>docs/adr/003-fuente-de-verdad.md</C>)</>],
     ['Que la IA haga algo', 'Un prompt', 'Claude lee AGENTS.md y los ADR, trabaja en una rama y abre una PR para que la revises'],
   ]}
 />
@@ -117,8 +120,8 @@ El curso tiene **21 clases en 4 bloques**. Cada bloque se apoya en el anterior:
     ['8', 'Contratos', '2. Construye la base', 'Crear el molde de los contratos, describir con él cada componente y ver con qué se conecta', '✅ Hecha'],
     ['9', 'Prop map', '2. Construye la base', 'Un solo vocabulario de props', '✅ Hecha'],
     ['10', 'Alinear los componentes', '2. Construye la base', 'Cero valores a mano y la librería completa', '✅ Hecha'],
-    ['11', 'Reglas críticas', '3. Enseña a Claude', 'AGENTS.md al día y corto, reglas comprobables, quién decide qué y cómo se mantiene', '⏳ Pendiente'],
-    ['12', 'Tokens a Figma', '3. Enseña a Claude', 'Qué es una skill, y tus variables y su documentación en Figma', '⏳ Pendiente'],
+    ['11', 'Reglas críticas', '3. Enseña a Claude', 'AGENTS.md al día y corto, reglas comprobables, quién decide qué y cómo se mantiene', '✅ Hecha'],
+    ['12', 'Tokens a Figma', '3. Enseña a Claude', 'Qué es una skill, y tus variables y su documentación en Figma', '🔄 En curso'],
     ['13', 'Componentes a Figma', '3. Enseña a Claude', 'Tus componentes en Figma con las mismas propiedades que en el código', '⏳ Pendiente'],
     ['14', 'Crear un componente', '3. Enseña a Claude', 'Las skills para crear componentes en orden y un Switch creado con ellas', '⏳ Pendiente'],
     ['15', 'Evals', '4. Conecta, mide y repara', 'Medir con números cuánto acierta Claude, antes y después', '⏳ Pendiente'],
@@ -142,6 +145,7 @@ Qué se construyó en cada clase, **qué concepto enseña** y **dónde encaja en
 - **Clase 4:** se decidió cómo resolverlo.
 - **Clases 5 a 7:** se construyó la solución: tokens y accesibilidad.
 - **Clases 8 a 10:** se describió cada componente para que una persona o un agente lo use sin adivinar, y la librería quedó alineada y completa.
+- **Clases 11 y 12:** se enseñó a Claude las reglas del sistema (`AGENTS.md`) y se pasaron los tokens a Figma con una skill.
 
 ### 1 · Repo desde cero · *Prepara y audita*
 
@@ -244,6 +248,30 @@ Qué se construyó en cada clase, **qué concepto enseña** y **dónde encaja en
   - Los tests encuentran fallos que no se ven a simple vista: por ejemplo, que el botón de cerrar del Dialog avisaba dos veces.
 - **En el mapa:** pasos 4 y 5 · Usar y ver, ahora con todas las piezas comprobadas.
 
+### 11 · Reglas críticas · *Enseña a Claude*
+
+- **Qué se hizo:**
+  - `AGENTS.md` repasado y ampliado, en menos de 120 líneas: antes de escribir código, antes de terminar, **4 reglas críticas que se pueden comprobar** (hoy 5), quién decide qué, dónde está cada cosa, comandos, errores típicos y cómo se mantiene.
+  - Las reglas de uso que ningún script puede comprobar del todo pasaron a donde se usan: `guidelines` y `content` en cada contrato (ahora obligatorios en el molde) y la sección "Reglas de uso" de `tokens/README.md`.
+- **Concepto:** **un manual corto que la IA lee entero, y que solo apunta a los sitios donde vive cada cosa.** Lo que se puede comprobar con una búsqueda es una regla crítica; lo que no, es una regla de uso.
+- **Por qué importa:**
+  - Si `AGENTS.md` copia lo que ya dice otro archivo, tarde o temprano se contradicen. Por eso solo dice dónde está.
+  - Separar "quién decide" evita que un agente cambie un token o un contrato sin que lo apruebe una persona.
+- **En el mapa:** paso 1 · Decidir, en la parte que lee la IA.
+
+### 12 · Tokens a Figma · *Enseña a Claude*
+
+- **Qué se hizo:**
+  - La skill `.claude/skills/tokens-to-figma/SKILL.md`: la receta que sigue Claude para pasar los tokens a Figma.
+  - Se ejecutó contra el archivo Agentic-DS: 3 colecciones con 400 variables (124 primitivas, 80 semánticas y 196 de componente), 6 estilos de texto, 6 de sombra y una página **Fundamentos**.
+  - `figma/variables.json`, el registro de lo que hay en Figma y de cuándo se sincronizó.
+  - El [ADR-003](https://github.com/lago-gif/solaris/blob/main/docs/adr/003-fuente-de-verdad.md) y la **quinta regla crítica**: tokens y Figma sin diferencias.
+- **Concepto:** **una skill es una receta escrita para que la siga un agente**, igual que un contrato es la ficha de un componente. Y **la fuente de verdad son los tokens y los contratos**: Figma y Storybook son reflejos.
+- **Por qué importa:**
+  - Cada variable de Figma guarda su nombre del código, así que quien la inspecciona ve el mismo nombre que en el código.
+  - Si Figma y los tokens no coinciden, se corrige Figma. Así los cambios van siempre del código al diseño y nunca al revés.
+- **En el mapa:** paso 6 · Reflejar.
+
 ## Glosario
 
 <SimpleTable
@@ -265,6 +293,8 @@ Qué se construyó en cada clase, **qué concepto enseña** y **dónde encaja en
     ['Historia', 'Un ejemplo guardado de un componente en un estado concreto: "Button desactivado"'],
     ['ADR', 'Registro de una decisión importante: qué se decidió, por qué y qué implica'],
     ['AGENTS.md', 'El manual que lee la IA antes de cada tarea en este proyecto'],
+    ['Skill', 'Una receta escrita para que la siga un agente de IA, con sus pasos y su checklist. Están en .claude/skills/'],
+    ['Fuente de verdad', 'Lo que manda cuando dos sitios no coinciden. Aquí, los tokens y los contratos; Figma y Storybook son reflejos'],
     ['Rama y PR', 'Una rama es una copia aparte para hacer cambios. La PR (pull request) es la propuesta para llevarlos a main, que tú revisas y aceptas'],
     ['main', 'La versión oficial del proyecto'],
     ['Contraste (WCAG)', 'La diferencia de luminosidad entre un texto y su fondo. WCAG 2.2 AA pide al menos 4,5:1 para que se lea bien'],
