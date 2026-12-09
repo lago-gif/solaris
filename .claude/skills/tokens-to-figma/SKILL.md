@@ -1,6 +1,6 @@
 ---
 name: tokens-to-figma
-description: Pasa todos los tokens de solaris-ds (color, espaciado, radios, bordes, tipografía, sombras) a Figma como variables, estilos de texto y una página Fundamentos. Úsala cuando haya que crear o actualizar las variables de Figma desde tokens/tokens.json, cuando cambie un token y Figma quede desfasado, o cuando alguien pida "sincronizar los tokens con Figma". No pasa iconos ni componentes.
+description: Pasa todos los tokens de solaris-ds (color, espaciado, radios, bordes, tipografía, sombras) a Figma como variables, estilos de texto y una página Foundations. Úsala cuando haya que crear o actualizar las variables de Figma desde tokens/tokens.json, cuando cambie un token y Figma quede desfasado, o cuando alguien pida "sincronizar los tokens con Figma". No pasa iconos ni componentes.
 ---
 
 # tokens-to-figma
@@ -103,9 +103,9 @@ Hay componentes cuyo texto combina el tamaño y el interlineado de un estilo con
 - **Por qué:** si cambia un token del Button (o el estilo en que se apoya), el texto del Button cambia con él, y los tres tamaños mantienen el mismo peso que en el código.
 - **Se guardan** en `textStyles` de `figma/variables.json`, con su nombre completo (`button/md`).
 
-### 7. Página Fundamentos
+### 7. Página Foundations
 
-Crea (o rehaz) una página **Fundamentos** con los tokens documentados de forma visual, sin dibujar a mano nada que ya sea un token: todo enlazado a las variables.
+Crea (o rehaz) una página **Foundations** (en inglés, como todo lo que se crea en Figma) con los tokens documentados de forma visual, sin dibujar a mano nada que ya sea un token: todo enlazado a las variables.
 
 - **Color**: muestras agrupadas por rol, con el nombre y el valor.
 - **Tipografía**: una muestra por estilo de texto, con su tamaño y su interlineado.
@@ -116,7 +116,7 @@ Crea (o rehaz) una página **Fundamentos** con los tokens documentados de forma 
 
 - Las **variables** de las tres colecciones.
 - Los **estilos de texto** y los de efecto.
-- La página **Fundamentos**.
+- La página **Foundations**.
 - `figma/variables.json`, que se crea o se reescribe con:
 
 ```json
@@ -148,7 +148,7 @@ Antes de terminar, comprueba y cuenta en el resultado:
 - [ ] Las variables `icon` solo tienen `STROKE_COLOR`; las primitivas no se ofrecen en ningún selector.
 - [ ] Los 6 estilos de texto tienen sus 4 propiedades enlazadas, con los tipos y las unidades de la tabla (px, no rem).
 - [ ] Cada componente que lo necesita tiene sus estilos de texto por tamaño (`button/sm`, `button/md`, `button/lg`), enlazados a las variables del componente.
-- [ ] La página Fundamentos existe y sus muestras usan las variables.
+- [ ] La página Foundations existe y sus muestras usan las variables.
 - [ ] `figma/variables.json` existe, es JSON válido y `syncedAt` tiene la fecha de hoy.
 - [ ] Un breakpoint no aparece en Figma.
 - [ ] Si algo se ha tenido que corregir a mano en Figma, se ha dicho en el resultado.
