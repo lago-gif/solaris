@@ -119,7 +119,7 @@
     "intrinsic": [
       {
         "name": "hover",
-        "description": "Al pasar el ratón, el fondo se oscurece (o aparece, en ghost) con su token hover."
+        "description": "Al pasar el ratón, el fondo se oscurece (o aparece, en ghost, con el mismo fondo neutro que secondary) con su token hover."
       },
       {
         "name": "focus-visible",
@@ -166,19 +166,16 @@
   "tokens": [
     "component.button.background.brand",
     "component.button.background.brand.hover",
-    "component.button.background.brand.subtle.hover",
     "component.button.background.neutral",
     "component.button.background.neutral.hover",
     "component.button.background.danger",
     "component.button.background.danger.hover",
     "component.button.background.disabled",
     "component.button.background.transparent",
-    "component.button.text.brand",
     "component.button.text.brand.inverted",
     "component.button.text.neutral",
     "component.button.text.danger.inverted",
     "component.button.text.disabled",
-    "component.button.icon.brand",
     "component.button.icon.brand.inverted",
     "component.button.icon.neutral",
     "component.button.icon.danger.inverted",

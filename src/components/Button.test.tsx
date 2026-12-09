@@ -29,6 +29,14 @@ describe('Button', () => {
     expect(screen.getByRole('button')).toHaveClass(token)
   })
 
+  it('variant="ghost": texto e icono neutros, no de marca', () => {
+    render(<Button variant="ghost" iconStart={IconPlus}>Ver todo</Button>)
+    const button = screen.getByRole('button')
+    expect(button).toHaveClass('text-button-text-neutral', 'hover:bg-button-background-neutral-hover')
+    expect(button.className).not.toContain('brand')
+    expect(button.querySelector('svg')).toHaveClass('text-button-icon-neutral')
+  })
+
   it.each([
     ['sm', 'px-button-padding-x-sm', 'size-button-icon-size-sm'],
     ['md', 'px-button-padding-x-md', 'size-button-icon-size-md'],

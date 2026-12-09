@@ -220,19 +220,16 @@
   /* component */
   --component-button-background-brand: var(--semantic-color-background-brand);
   --component-button-background-brand-hover: var(--semantic-color-background-brand-hover);
-  --component-button-background-brand-subtle-hover: var(--semantic-color-background-brand-subtle);
   --component-button-background-neutral: var(--semantic-color-background-neutral);
   --component-button-background-neutral-hover: var(--semantic-color-background-neutral-subtle);
   --component-button-background-danger: var(--semantic-color-background-danger);
   --component-button-background-danger-hover: var(--semantic-color-background-danger-hover);
   --component-button-background-disabled: var(--semantic-color-background-neutral-strong);
   --component-button-background-transparent: var(--semantic-color-background-transparent);
-  --component-button-text-brand: var(--semantic-color-text-brand);
   --component-button-text-brand-inverted: var(--semantic-color-text-brand-inverted);
   --component-button-text-neutral: var(--semantic-color-text-neutral);
   --component-button-text-danger-inverted: var(--semantic-color-text-danger-inverted);
   --component-button-text-disabled: var(--semantic-color-text-neutral-subtle);
-  --component-button-icon-brand: var(--semantic-color-icon-brand);
   --component-button-icon-brand-inverted: var(--semantic-color-icon-brand-inverted);
   --component-button-icon-neutral: var(--semantic-color-icon-neutral);
   --component-button-icon-danger-inverted: var(--semantic-color-icon-danger-inverted);

@@ -22,7 +22,7 @@ Para pantallas y para definir los tokens de componente.
 | `color.background.neutral.inverted` | `color.gray.900` | `bg-background-neutral-inverted` | `--semantic-color-background-neutral-inverted` | Fondo oscuro, por ejemplo para un tooltip o un aviso flotante (toast). |
 | `color.background.brand` | `color.brand.700` | `bg-background-brand` | `--semantic-color-background-brand` | Fondo de la acción principal, como el botón primary. Sobre él va el texto brand.inverted. |
 | `color.background.brand.hover` | `color.brand.800` | `bg-background-brand-hover` | `--semantic-color-background-brand-hover` | Fondo de la acción principal al pasar el ratón. |
-| `color.background.brand.subtle` | `color.brand.50` | `bg-background-brand-subtle` | `--semantic-color-background-brand-subtle` | Fondo suave de marca: hover del botón ghost y fondo de iconos destacados. |
+| `color.background.brand.subtle` | `color.brand.50` | `bg-background-brand-subtle` | `--semantic-color-background-brand-subtle` | Fondo suave de marca: fondo de iconos destacados. |
 | `color.background.danger` | `color.red.700` | `bg-background-danger` | `--semantic-color-background-danger` | Fondo de acciones de peligro o que borran, como el botón danger. Sobre él va el texto danger.inverted. |
 | `color.background.danger.hover` | `color.red.800` | `bg-background-danger-hover` | `--semantic-color-background-danger-hover` | Fondo de acciones de peligro al pasar el ratón. |
 | `color.background.danger.subtle` | `color.red.50` | `bg-background-danger-subtle` | `--semantic-color-background-danger-subtle` | Fondo suave de peligro, por ejemplo un badge o un aviso de error. |
@@ -33,7 +33,7 @@ Para pantallas y para definir los tokens de componente.
 | `color.background.overlay` | `color.overlay` | `bg-background-overlay` | `--semantic-color-background-overlay` | Velo detrás de un diálogo: indica que el resto de la pantalla no se puede usar mientras está abierto. |
 | `color.text.neutral` | `color.gray.900` | `text-text-neutral` | `--semantic-color-text-neutral` | Texto principal sobre fondos neutros. |
 | `color.text.neutral.subtle` | `color.gray.600` | `text-text-neutral-subtle` | `--semantic-color-text-neutral-subtle` | Texto secundario: ayudas, descripciones y datos de menor importancia. |
-| `color.text.brand` | `color.brand.800` | `text-text-brand` | `--semantic-color-text-brand` | Texto de marca sobre fondos neutros, como el botón ghost o un enlace. |
+| `color.text.brand` | `color.brand.800` | `text-text-brand` | `--semantic-color-text-brand` | Texto de marca sobre fondos neutros, como un enlace. |
 | `color.text.brand.inverted` | `color.gray.50` | `text-text-brand-inverted` | `--semantic-color-text-brand-inverted` | Texto sobre el fondo brand, por ejemplo en el botón primary. |
 | `color.text.danger` | `color.red.700` | `text-text-danger` | `--semantic-color-text-danger` | Texto de error o peligro sobre fondos neutros, como el mensaje de error de un campo. |
 | `color.text.danger.inverted` | `color.gray.50` | `text-text-danger-inverted` | `--semantic-color-text-danger-inverted` | Texto sobre el fondo danger, por ejemplo en el botón danger. |
@@ -42,7 +42,7 @@ Para pantallas y para definir los tokens de componente.
 | `color.text.warning` | `color.orange.800` | `text-text-warning` | `--semantic-color-text-warning` | Texto de aviso sobre fondos neutros o sobre background.warning.subtle. |
 | `color.icon.neutral` | `color.gray.900` | `text-icon-neutral` | `--semantic-color-icon-neutral` | Icono principal sobre fondos neutros. |
 | `color.icon.neutral.subtle` | `color.gray.600` | `text-icon-neutral-subtle` | `--semantic-color-icon-neutral-subtle` | Icono secundario: ayudas, descripciones y datos de menor importancia. |
-| `color.icon.brand` | `color.brand.700` | `text-icon-brand` | `--semantic-color-icon-brand` | Icono de marca sobre fondos neutros, como en el botón ghost. |
+| `color.icon.brand` | `color.brand.700` | `text-icon-brand` | `--semantic-color-icon-brand` | Icono de marca sobre fondos neutros. |
 | `color.icon.brand.inverted` | `color.gray.50` | `text-icon-brand-inverted` | `--semantic-color-icon-brand-inverted` | Icono sobre el fondo brand, por ejemplo en el botón primary. |
 | `color.icon.danger` | `color.red.700` | `text-icon-danger` | `--semantic-color-icon-danger` | Icono de error o peligro sobre fondos neutros, como el mensaje de error de un campo. |
 | `color.icon.danger.inverted` | `color.gray.50` | `text-icon-danger-inverted` | `--semantic-color-icon-danger-inverted` | Icono sobre el fondo danger, por ejemplo en el botón danger. |
@@ -108,21 +108,18 @@ Solo para su componente.
 |---|---|---|---|---|
 | `button.background.brand` | `color.background.brand` | `bg-button-background-brand` | `--component-button-background-brand` | Fondo del botón primary. |
 | `button.background.brand.hover` | `color.background.brand.hover` | `bg-button-background-brand-hover` | `--component-button-background-brand-hover` | Fondo del botón primary al pasar el ratón. |
-| `button.background.brand.subtle.hover` | `color.background.brand.subtle` | `bg-button-background-brand-subtle-hover` | `--component-button-background-brand-subtle-hover` | Fondo del botón ghost al pasar el ratón (en reposo es transparente). |
 | `button.background.neutral` | `color.background.neutral` | `bg-button-background-neutral` | `--component-button-background-neutral` | Fondo del botón secondary. |
-| `button.background.neutral.hover` | `color.background.neutral.subtle` | `bg-button-background-neutral-hover` | `--component-button-background-neutral-hover` | Fondo del botón secondary al pasar el ratón. |
+| `button.background.neutral.hover` | `color.background.neutral.subtle` | `bg-button-background-neutral-hover` | `--component-button-background-neutral-hover` | Fondo de los botones secondary y ghost al pasar el ratón. |
 | `button.background.danger` | `color.background.danger` | `bg-button-background-danger` | `--component-button-background-danger` | Fondo del botón danger. |
 | `button.background.danger.hover` | `color.background.danger.hover` | `bg-button-background-danger-hover` | `--component-button-background-danger-hover` | Fondo del botón danger al pasar el ratón. |
 | `button.background.disabled` | `color.background.neutral.strong` | `bg-button-background-disabled` | `--component-button-background-disabled` | Fondo de cualquier botón desactivado. |
 | `button.background.transparent` | `color.background.transparent` | `bg-button-background-transparent` | `--component-button-background-transparent` | Fondo del botón ghost en reposo. |
-| `button.text.brand` | `color.text.brand` | `text-button-text-brand` | `--component-button-text-brand` | Texto del botón ghost. |
 | `button.text.brand.inverted` | `color.text.brand.inverted` | `text-button-text-brand-inverted` | `--component-button-text-brand-inverted` | Texto del botón primary. |
-| `button.text.neutral` | `color.text.neutral` | `text-button-text-neutral` | `--component-button-text-neutral` | Texto del botón secondary. |
+| `button.text.neutral` | `color.text.neutral` | `text-button-text-neutral` | `--component-button-text-neutral` | Texto de los botones secondary y ghost. |
 | `button.text.danger.inverted` | `color.text.danger.inverted` | `text-button-text-danger-inverted` | `--component-button-text-danger-inverted` | Texto del botón danger. |
 | `button.text.disabled` | `color.text.neutral.subtle` | `text-button-text-disabled` | `--component-button-text-disabled` | Texto de cualquier botón desactivado. |
-| `button.icon.brand` | `color.icon.brand` | `text-button-icon-brand` | `--component-button-icon-brand` | Icono del botón ghost. |
 | `button.icon.brand.inverted` | `color.icon.brand.inverted` | `text-button-icon-brand-inverted` | `--component-button-icon-brand-inverted` | Icono del botón primary. |
-| `button.icon.neutral` | `color.icon.neutral` | `text-button-icon-neutral` | `--component-button-icon-neutral` | Icono del botón secondary. |
+| `button.icon.neutral` | `color.icon.neutral` | `text-button-icon-neutral` | `--component-button-icon-neutral` | Icono de los botones secondary y ghost. |
 | `button.icon.danger.inverted` | `color.icon.danger.inverted` | `text-button-icon-danger-inverted` | `--component-button-icon-danger-inverted` | Icono del botón danger. |
 | `button.icon.disabled` | `color.icon.neutral.subtle` | `text-button-icon-disabled` | `--component-button-icon-disabled` | Icono de cualquier botón desactivado. |
 | `button.border.neutral` | `color.border.neutral` | `border-button-border-neutral` | `--component-button-border-neutral` | Borde del botón secondary. |
