@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-09T14:31:53Z",
+  "syncedAt": "2026-12-09T15:37:28Z",
   "fileKey": "AS8wD1yesyFR18gwpaJ4eZ",
   "tool": "figma-mcp",
   "collections": {
@@ -459,7 +459,9 @@
     "badge/sm": "S:eee42ddc6a3330d2f5ce43198919de4db5c67d14,",
     "badge/md": "S:4c6706f8496df6939e7e582edd6fc49c8c94e367,",
     "input/hint": "S:3e9fc4b03b80f2a1397bcbfabcbe27732ec17302,",
-    "textarea/hint": "S:50066be146500543b42346153d72ca45352d9d44,"
+    "textarea/hint": "S:50066be146500543b42346153d72ca45352d9d44,",
+    "toast/text": "S:d2f910483094f5f393394d7eb2ced2f51872333e,",
+    "toast/title": "S:4cdc080886d06bce63ced4374564c5cd13c1922f,"
   },
   "effectStyles": {
     "elevation/sm": "S:15c1c0e96e9a95f9513ac8198390dc55a122fdc2,",
@@ -477,6 +479,7 @@
     "Switch": "35:2",
     "Badge": "37:11",
     "Input": "43:3",
-    "Textarea": "44:3"
+    "Textarea": "44:3",
+    "Toast": "46:4"
   }
 }

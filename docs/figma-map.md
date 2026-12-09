@@ -213,7 +213,7 @@ Todo lo que acaba en Figma (nombres de propiedades, tipos, valores y nombres de 
 | `title` | `title.` | BOOLEAN | — | `optional-text` | Es un texto opcional: un BOOLEAN con el nombre y un punto al final para mostrarlo u ocultarlo, y un TEXT con el nombre. |
 | `title` | `title` | TEXT | — | `optional-text` | Es un texto opcional: un BOOLEAN con el nombre y un punto al final para mostrarlo u ocultarlo, y un TEXT con el nombre. |
 | `children` | `children` | BOOLEAN | — | `slot` | Es un hueco para otro contenido: un BOOLEAN con el mismo nombre que enseña u oculta el hueco. |
-| `onClose` | — | — | — | `ignore-event` | Es un evento (on…): dice qué hace el código al interactuar, no cómo se ve. |
+| `onClose` | `close.` | BOOLEAN | — | `optional-close` | Es la acción de cerrar y es opcional: con onClose aparece el botón de cerrar. En Figma, un BOOLEAN para mostrarlo u ocultarlo (si onClose es obligatorio, el botón siempre está y se ignora, como el resto de eventos). |
 | `className` | — | — | — | `ignore-identity` | Es de identificación o de colocación en el código (id, ref, className…): en Figma no tiene equivalente. |
 
 **Layers** (anatomy, en orden):

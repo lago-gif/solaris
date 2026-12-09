@@ -8,7 +8,7 @@
 | Badge | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Textarea | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Dialog | ✅ | ✅ | ✅ | ✅ | — |
-| Toast | ✅ | ✅ | ✅ | ✅ | — |
+| Toast | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Switch | ✅ | ✅ | ✅ | ✅ | ✅ |
 
 - **Storybook:** el componente tiene historia.
