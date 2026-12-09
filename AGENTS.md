@@ -61,7 +61,7 @@ Las que un script no puede comprobar del todo: las de cada componente, en `guide
 - `docs/accesibilidad.md`: las 4 reglas de accesibilidad con su checklist.
 - `docs/componentes.md`: el estado de cada componente. Fuente única.
 - `docs/audit.md`: la auditoría inicial, con los fallos que motivaron estas reglas.
-- `docs/tokens.md` y `docs/contraste.md`: generados por `npm run tokens` y `npm run contrast`; no se editan.
+- `docs/tokens.md`, `docs/contraste.md` y `docs/figma-map.md` (cómo cada prop pasa a Figma): generados por `npm run tokens`, `npm run contrast` y `npm run figma-map`; no se editan.
 - `src/components/`: los componentes, con su historia y su test, y su índice `index.ts`.
 - `src/screens/`: pantallas hechas con los componentes.
 - `src/styles/`: el CSS generado desde los tokens; no se edita.
@@ -71,7 +71,7 @@ Las que un script no puede comprobar del todo: las de cada componente, en `guide
 - `contracts/`: un contrato por componente y su molde `contract.schema.json`.
 - `scripts/`: los scripts de `npm run tokens` y `npm run contrast`.
 - `.claude/skills/`: las skills del proyecto, una carpeta por skill con su `SKILL.md`.
-- `figma/`: lo que se ha sincronizado con Figma; `variables.json` guarda los ids de variables y estilos.
+- `figma/`: lo que se ha sincronizado con Figma; `variables.json` guarda los ids de variables y estilos y `reglas.json`, las reglas para convertir props en propiedades de Figma.
 
 ## Comandos
 

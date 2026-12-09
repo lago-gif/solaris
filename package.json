@@ -15,7 +15,8 @@
     "storybook": "storybook dev -p 6006 --exact-port",
     "build-storybook": "storybook build",
     "tokens": "node scripts/build-tokens.mjs",
-    "contrast": "node scripts/contrast.mjs"
+    "contrast": "node scripts/contrast.mjs",
+    "figma-map": "node scripts/figma-map.mjs"
   },
   "dependencies": {
     "@fontsource/atkinson-hyperlegible-next": "^5.3.0",

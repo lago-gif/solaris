@@ -1,0 +1,111 @@
+{
+  "description": "Reglas para convertir cada prop del código en propiedades de Figma, según su tipo. Las lee scripts/figma-map.mjs (npm run figma-map) para generar docs/figma-map.md. Los nombres, tipos y valores de lo que acaba en Figma van en inglés, igual que las props del código; solo el campo why va en español.",
+  "figmaTypes": ["VARIANT", "BOOLEAN", "TEXT", "INSTANCE_SWAP"],
+  "booleanValues": ["false", "true"],
+  "listValues": ["2", "3", "4", "5", "6", "7"],
+  "optionalSuffix": ".",
+  "kinds": {
+    "literals": "El tipo es una lista de valores fijos: 'a' | 'b' o 2 | 3.",
+    "list": "El tipo es una lista de elementos: Algo[] o Array<Algo>.",
+    "boolean": "El tipo es boolean.",
+    "text": "El tipo es string, o ReactNode cuando una parte de anatomy lo pinta como texto (element: \"texto (children)\").",
+    "slot": "El tipo es ReactNode y ninguna parte de anatomy lo pinta como texto: es un hueco para otro contenido."
+  },
+  "rules": [
+    {
+      "id": "ignore-event",
+      "match": { "namePatterns": ["^on[A-Z]"] },
+      "figma": [],
+      "why": "Es un evento (on…): dice qué hace el código al interactuar, no cómo se ve."
+    },
+    {
+      "id": "ignore-html-attribute",
+      "match": {
+        "namePatterns": ["^aria-"],
+        "names": ["type", "role", "tabIndex", "open", "placeholder", "rows", "maxLength", "readOnly", "autoComplete", "inputMode", "href", "target", "rel"]
+      },
+      "figma": [],
+      "why": "Es un atributo de HTML: configura el comportamiento o la accesibilidad en el navegador, no cambia el diseño."
+    },
+    {
+      "id": "ignore-identity",
+      "match": { "names": ["id", "ref", "key", "className", "style", "htmlFor"] },
+      "figma": [],
+      "why": "Es de identificación o de colocación en el código (id, ref, className…): en Figma no tiene equivalente."
+    },
+    {
+      "id": "ignore-data",
+      "match": { "namePatterns": ["^data-"], "names": ["value", "defaultValue", "name"] },
+      "figma": [],
+      "why": "Es un dato que escribe o recibe quien usa el componente, no una decisión de diseño."
+    },
+    {
+      "id": "icon",
+      "match": { "names": ["iconStart", "iconEnd"] },
+      "figma": [
+        { "name": "{prop}", "type": "INSTANCE_SWAP" },
+        { "name": "{prop}.", "type": "BOOLEAN", "when": "optional" }
+      ],
+      "why": "Es un icono (nombres de docs/prop-map.md): INSTANCE_SWAP para elegir cuál; si es opcional, un BOOLEAN con el mismo nombre y un punto al final para mostrarlo u ocultarlo."
+    },
+    {
+      "id": "list",
+      "match": { "kind": "list" },
+      "figma": [{ "name": "{prop}", "type": "VARIANT", "values": "$listValues" }],
+      "why": "Es una lista de elementos: una variante con cuántos elementos se ven (de 2 a 7)."
+    },
+    {
+      "id": "fixed-values",
+      "match": { "kind": "literals" },
+      "figma": [{ "name": "{prop}", "type": "VARIANT", "values": "$literals" }],
+      "why": "Tiene valores fijos: una variante con el mismo nombre y los mismos valores."
+    },
+    {
+      "id": "boolean-shows-part",
+      "match": { "kind": "boolean", "names": ["required"] },
+      "figma": [{ "name": "{prop}", "type": "BOOLEAN" }],
+      "why": "Es un true/false que solo enseña u oculta una parte (required enseña la marca de obligatorio): BOOLEAN con el mismo nombre."
+    },
+    {
+      "id": "boolean-changes-look",
+      "match": { "kind": "boolean", "names": ["disabled", "isLoading", "fullWidth", "invalid"] },
+      "figma": [{ "name": "{prop}", "type": "VARIANT", "values": "$booleanValues" }],
+      "why": "Es un true/false que cambia cómo se ve (color, tamaño o ancho): una variante con los valores false y true."
+    },
+    {
+      "id": "text",
+      "match": { "kind": "text", "optional": false },
+      "figma": [{ "name": "{prop}", "type": "TEXT" }],
+      "why": "Es un texto obligatorio: una propiedad TEXT con el nombre de la prop."
+    },
+    {
+      "id": "optional-text",
+      "match": { "kind": "text", "optional": true },
+      "figma": [
+        { "name": "{prop}.", "type": "BOOLEAN" },
+        { "name": "{prop}", "type": "TEXT" }
+      ],
+      "why": "Es un texto opcional: un BOOLEAN con el nombre y un punto al final para mostrarlo u ocultarlo, y un TEXT con el nombre."
+    },
+    {
+      "id": "slot",
+      "match": { "kind": "slot" },
+      "figma": [{ "name": "{prop}", "type": "BOOLEAN" }],
+      "why": "Es un hueco para otro contenido: un BOOLEAN con el mismo nombre que enseña u oculta el hueco."
+    }
+  ],
+  "figmaOnly": [
+    {
+      "id": "figma-only-state",
+      "name": "state",
+      "type": "VARIANT",
+      "values": ["default", "hover", "focus", "pressed"],
+      "default": "default",
+      "appliesWhenIntrinsicStatesInclude": ["hover", "focus", "focus-visible", "active", "pressed"],
+      "why": "Los estados que pone el navegador (hover, foco, pulsado) no son props del código: existen solo en Figma, como una variante, en los componentes que los tienen."
+    }
+  ],
+  "exceptions": {
+    "description": "Una prop que no encaja en ninguna regla no se resuelve aquí: se declara en el campo exceptions del contrato del componente, con rule: \"figma-map: <prop>\" y en reason qué hay que hacer en Figma y por qué. Es un cambio de contrato: lo aprueba una persona. Mientras no esté declarada, npm run figma-map falla."
+  }
+}
