@@ -38,7 +38,7 @@ Fuente: los props de `src/components/*.tsx` y sus contratos en `contracts/*.json
 |---|---|---|
 | `primary` | `default`, `main`, `solid`, `filled`, `brand` | La acción principal. Tokens del rol **brand** en su versión fuerte (`button.background.brand`, `button.text.brand.inverted`). |
 | `secondary` | `outline`, `outlined`, `bordered`, `default` | Acción secundaria. Tokens del rol **neutral** (`button.background.neutral`, `button.border.neutral`, `button.text.neutral`). |
-| `ghost` | `tertiary`, `text`, `link`, `plain`, `subtle` | Acción de poco peso, sin fondo. Tokens del rol **brand** en su versión suave (`button.text.brand`, `button.background.brand.subtle.hover`). |
+| `ghost` | `tertiary`, `text`, `link`, `plain`, `subtle` | Acción de poco peso, sin fondo y en neutro. Tokens del rol **neutral** (`button.text.neutral`, `button.icon.neutral`, `button.background.neutral.hover`) y `button.background.transparent` en reposo. |
 | `danger` | `error`, `destructive`, `critical`, `delete`, `negative` | Acciones que borran o no tienen vuelta atrás. Tokens del rol **danger** (`button.background.danger`, `button.text.danger.inverted`). |
 
 **Para estados (Badge):**

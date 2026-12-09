@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-09T15:44:54Z",
+  "syncedAt": "2026-12-09T16:09:01Z",
   "fileKey": "AS8wD1yesyFR18gwpaJ4eZ",
   "tool": "figma-mcp",
   "collections": {
@@ -222,19 +222,16 @@
       "variables": {
         "button/background/brand": "5:3",
         "button/background/brand/hover": "5:4",
-        "button/background/brand/subtle/hover": "5:5",
         "button/background/neutral": "5:6",
         "button/background/neutral/hover": "5:7",
         "button/background/danger": "5:8",
         "button/background/danger/hover": "5:9",
         "button/background/disabled": "5:10",
         "button/background/transparent": "5:11",
-        "button/text/brand": "5:12",
         "button/text/brand/inverted": "5:13",
         "button/text/neutral": "5:14",
         "button/text/danger/inverted": "5:15",
         "button/text/disabled": "5:16",
-        "button/icon/brand": "5:17",
         "button/icon/brand/inverted": "5:18",
         "button/icon/neutral": "5:19",
         "button/icon/danger/inverted": "5:20",
