@@ -146,7 +146,7 @@ Qué se construyó en cada clase, **qué concepto enseña** y **dónde encaja en
 - **Clases 5 a 7:** se construyó la solución: tokens y accesibilidad.
 - **Clases 8 a 10:** se describió cada componente para que una persona o un agente lo use sin adivinar, y la librería quedó alineada y completa.
 - **Clases 11 y 12:** se enseñó a Claude las reglas del sistema (`AGENTS.md`) y se pasaron los tokens a Figma con una skill.
-- **Clases 13 y 14:** se pasaron los iconos y los componentes a Figma con sus propiedades, y se enseñó a Claude a revisar la accesibilidad y a crear un componente nuevo de principio a fin (con el Switch como prueba).
+- **Clases 13 y 14:** se pasaron los iconos y los 8 componentes a Figma con sus propiedades, y se enseñó a Claude a revisar la accesibilidad y a crear un componente nuevo de principio a fin (con el Switch como prueba).
 
 ### 1 · Repo desde cero · *Prepara y audita*
 
@@ -279,10 +279,14 @@ Qué se construyó en cada clase, **qué concepto enseña** y **dónde encaja en
   - `figma/reglas.json`: las reglas que convierten cada prop del código en una propiedad de Figma (una variante, un booleano, un texto, un cambio de icono o nada), y `npm run figma-map`, que genera `docs/figma-map.md` con el resultado de cada prop de cada componente. Si una prop no encaja en ninguna regla, el script falla y pide declarar una excepción.
   - Las skills `icons-to-figma` (los 16 iconos que usan los componentes, como componentes de Figma) y `components-to-figma` (un componente, con sus propiedades, sus capas, sus estilos de texto y una cuadrícula de variantes con filas, columnas, etiquetas y corchetes).
   - **Button** en Figma, con sus tres estilos de texto propios (`button/sm`, `button/md`, `button/lg`), y `figma/components.json`, el registro de lo que hay en Figma. La columna **Figma** de `docs/componentes.md`.
+  - Después, con las mismas skills, el resto de la librería: **Badge, Input, Textarea, Toast, Card** y **Dialog**. Con Switch, los 8 componentes del código están ya en Figma, con la columna **Figma** de `docs/componentes.md` en ✅. Toast, Card y Dialog usan otros componentes por dentro (Button, Badge, Textarea) como instancias, no dibujados a mano.
+  - **Estilos de texto propios por componente** (`input/label`, `input/field`, `card/title`, `dialog/description`…), enlazados a los tokens del componente, y la regla escrita en la skill: dentro de un componente no se usan los estilos genéricos.
+  - Una regla nueva en `figma/reglas.json`, `optional-close`: un `onClose` opcional crea un interruptor `close.` para mostrar u ocultar el botón de cerrar (en Toast).
 - **Concepto:** **las props del código y las propiedades de Figma se traducen con reglas escritas**, no a ojo. Así el componente de Figma se puede usar igual que el de código.
 - **Por qué importa:**
   - Sin reglas, cada componente se traduciría de una manera distinta; con ellas, `disabled` es siempre una variante `false`/`true` y un icono opcional siempre lleva su booleano.
-  - Si algo cambia el aspecto y el mapa no lo resuelve, la skill para y pregunta en lugar de inventar.
+  - Si algo cambia el aspecto y el mapa no lo resuelve, la skill para y pregunta en lugar de inventar: así se decidió el botón de cerrar de Toast.
+  - Cada componente con sus estilos de texto permite ajustar uno sin tocar a los demás.
 - **En el mapa:** paso 6 · Reflejar, ahora con iconos y componentes.
 
 ### 14 · Crear un componente · *Enseña a Claude*
