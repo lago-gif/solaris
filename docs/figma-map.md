@@ -39,14 +39,14 @@ Todo lo que acaba en Figma (nombres de propiedades, tipos, valores y nombres de 
 | `iconStart` | `iconStart.` | BOOLEAN | — | `icon` | Es un icono (nombres de docs/prop-map.md): INSTANCE_SWAP para elegir cuál; si es opcional, un BOOLEAN con el mismo nombre y un punto al final para mostrarlo u ocultarlo. |
 | `iconEnd` | `iconEnd` | INSTANCE_SWAP | — | `icon` | Es un icono (nombres de docs/prop-map.md): INSTANCE_SWAP para elegir cuál; si es opcional, un BOOLEAN con el mismo nombre y un punto al final para mostrarlo u ocultarlo. |
 | `iconEnd` | `iconEnd.` | BOOLEAN | — | `icon` | Es un icono (nombres de docs/prop-map.md): INSTANCE_SWAP para elegir cuál; si es opcional, un BOOLEAN con el mismo nombre y un punto al final para mostrarlo u ocultarlo. |
-| `isLoading` | `isLoading` | VARIANT | `false` (default), `true` | `boolean-changes-look` | Es un true/false que cambia cómo se ve (color, tamaño o ancho): una variante con los valores false y true. |
-| `fullWidth` | `fullWidth` | VARIANT | `false` (default), `true` | `boolean-changes-look` | Es un true/false que cambia cómo se ve (color, tamaño o ancho): una variante con los valores false y true. |
+| `isLoading` | `isLoading` | VARIANT | `false` (default), `true` | `boolean-changes-look` | Es un true/false que cambia cómo se ve (color, tamaño, ancho o si está activado): una variante con los valores false y true. |
+| `fullWidth` | `fullWidth` | VARIANT | `false` (default), `true` | `boolean-changes-look` | Es un true/false que cambia cómo se ve (color, tamaño, ancho o si está activado): una variante con los valores false y true. |
 | `children` | `children.` | BOOLEAN | — | `optional-text` | Es un texto opcional: un BOOLEAN con el nombre y un punto al final para mostrarlo u ocultarlo, y un TEXT con el nombre. |
 | `children` | `children` | TEXT | — | `optional-text` | Es un texto opcional: un BOOLEAN con el nombre y un punto al final para mostrarlo u ocultarlo, y un TEXT con el nombre. |
 | `aria-label` | — | — | — | `ignore-html-attribute` | Es un atributo de HTML: configura el comportamiento o la accesibilidad en el navegador, no cambia el diseño. |
 | `aria-labelledby` | — | — | — | `ignore-html-attribute` | Es un atributo de HTML: configura el comportamiento o la accesibilidad en el navegador, no cambia el diseño. |
 | `type` | — | — | — | `ignore-html-attribute` | Es un atributo de HTML: configura el comportamiento o la accesibilidad en el navegador, no cambia el diseño. |
-| `disabled` | `disabled` | VARIANT | `false` (default), `true` | `boolean-changes-look` | Es un true/false que cambia cómo se ve (color, tamaño o ancho): una variante con los valores false y true. |
+| `disabled` | `disabled` | VARIANT | `false` (default), `true` | `boolean-changes-look` | Es un true/false que cambia cómo se ve (color, tamaño, ancho o si está activado): una variante con los valores false y true. |
 | `onClick` | — | — | — | `ignore-event` | Es un evento (on…): dice qué hace el código al interactuar, no cómo se ve. |
 | `className` | — | — | — | `ignore-identity` | Es de identificación o de colocación en el código (id, ref, className…): en Figma no tiene equivalente. |
 | — (only in Figma) | `state` | VARIANT | `default` (default), `hover`, `focus`, `pressed` | `figma-only-state` | Los estados que pone el navegador (hover, foco, pulsado) no son props del código: existen solo en Figma, como una variante, en los componentes que los tienen. |
@@ -119,13 +119,13 @@ Todo lo que acaba en Figma (nombres de propiedades, tipos, valores y nombres de 
 | `label` | `label` | TEXT | — | `text` | Es un texto obligatorio: una propiedad TEXT con el nombre de la prop. |
 | `hint` | `hint.` | BOOLEAN | — | `optional-text` | Es un texto opcional: un BOOLEAN con el nombre y un punto al final para mostrarlo u ocultarlo, y un TEXT con el nombre. |
 | `hint` | `hint` | TEXT | — | `optional-text` | Es un texto opcional: un BOOLEAN con el nombre y un punto al final para mostrarlo u ocultarlo, y un TEXT con el nombre. |
-| `invalid` | `invalid` | VARIANT | `false` (default), `true` | `boolean-changes-look` | Es un true/false que cambia cómo se ve (color, tamaño o ancho): una variante con los valores false y true. |
+| `invalid` | `invalid` | VARIANT | `false` (default), `true` | `boolean-changes-look` | Es un true/false que cambia cómo se ve (color, tamaño, ancho o si está activado): una variante con los valores false y true. |
 | `errorMessage` | `errorMessage.` | BOOLEAN | — | `optional-text` | Es un texto opcional: un BOOLEAN con el nombre y un punto al final para mostrarlo u ocultarlo, y un TEXT con el nombre. |
 | `errorMessage` | `errorMessage` | TEXT | — | `optional-text` | Es un texto opcional: un BOOLEAN con el nombre y un punto al final para mostrarlo u ocultarlo, y un TEXT con el nombre. |
 | `iconStart` | `iconStart` | INSTANCE_SWAP | — | `icon` | Es un icono (nombres de docs/prop-map.md): INSTANCE_SWAP para elegir cuál; si es opcional, un BOOLEAN con el mismo nombre y un punto al final para mostrarlo u ocultarlo. |
 | `iconStart` | `iconStart.` | BOOLEAN | — | `icon` | Es un icono (nombres de docs/prop-map.md): INSTANCE_SWAP para elegir cuál; si es opcional, un BOOLEAN con el mismo nombre y un punto al final para mostrarlo u ocultarlo. |
 | `required` | `required` | BOOLEAN | — | `boolean-shows-part` | Es un true/false que solo enseña u oculta una parte (required enseña la marca de obligatorio): BOOLEAN con el mismo nombre. |
-| `disabled` | `disabled` | VARIANT | `false` (default), `true` | `boolean-changes-look` | Es un true/false que cambia cómo se ve (color, tamaño o ancho): una variante con los valores false y true. |
+| `disabled` | `disabled` | VARIANT | `false` (default), `true` | `boolean-changes-look` | Es un true/false que cambia cómo se ve (color, tamaño, ancho o si está activado): una variante con los valores false y true. |
 | `type` | — | — | — | `ignore-html-attribute` | Es un atributo de HTML: configura el comportamiento o la accesibilidad en el navegador, no cambia el diseño. |
 | `value` | — | — | — | `ignore-data` | Es un dato que escribe o recibe quien usa el componente, no una decisión de diseño. |
 | `defaultValue` | — | — | — | `ignore-data` | Es un dato que escribe o recibe quien usa el componente, no una decisión de diseño. |
@@ -148,6 +148,30 @@ Todo lo que acaba en Figma (nombres de propiedades, tipos, valores y nombres de 
 | `hint` | yes |
 | `errorMessage` | yes |
 
+## Switch
+
+| Prop del código | Figma property | Type | Values | Regla | Por qué |
+|---|---|---|---|---|---|
+| `label` | `label` | TEXT | — | `text` | Es un texto obligatorio: una propiedad TEXT con el nombre de la prop. |
+| `checked` | `checked` | VARIANT | `false`, `true` | `boolean-changes-look` | Es un true/false que cambia cómo se ve (color, tamaño, ancho o si está activado): una variante con los valores false y true. |
+| `defaultChecked` | — | — | — | `ignore-data` | Es un dato que escribe o recibe quien usa el componente, no una decisión de diseño. |
+| `onChange` | — | — | — | `ignore-event` | Es un evento (on…): dice qué hace el código al interactuar, no cómo se ve. |
+| `disabled` | `disabled` | VARIANT | `false` (default), `true` | `boolean-changes-look` | Es un true/false que cambia cómo se ve (color, tamaño, ancho o si está activado): una variante con los valores false y true. |
+| `name` | — | — | — | `ignore-data` | Es un dato que escribe o recibe quien usa el componente, no una decisión de diseño. |
+| `id` | — | — | — | `ignore-identity` | Es de identificación o de colocación en el código (id, ref, className…): en Figma no tiene equivalente. |
+| `className` | — | — | — | `ignore-identity` | Es de identificación o de colocación en el código (id, ref, className…): en Figma no tiene equivalente. |
+| — (only in Figma) | `state` | VARIANT | `default` (default), `hover`, `focus`, `pressed` | `figma-only-state` | Los estados que pone el navegador (hover, foco, pulsado) no son props del código: existen solo en Figma, como una variante, en los componentes que los tienen. |
+
+**Layers** (anatomy, en orden):
+
+| Layer | Optional |
+|---|---|
+| `root` | no |
+| `input` | no |
+| `track` | no |
+| `thumb` | no |
+| `label` | no |
+
 ## Textarea
 
 | Prop del código | Figma property | Type | Values | Regla | Por qué |
@@ -155,12 +179,12 @@ Todo lo que acaba en Figma (nombres de propiedades, tipos, valores y nombres de 
 | `label` | `label` | TEXT | — | `text` | Es un texto obligatorio: una propiedad TEXT con el nombre de la prop. |
 | `hint` | `hint.` | BOOLEAN | — | `optional-text` | Es un texto opcional: un BOOLEAN con el nombre y un punto al final para mostrarlo u ocultarlo, y un TEXT con el nombre. |
 | `hint` | `hint` | TEXT | — | `optional-text` | Es un texto opcional: un BOOLEAN con el nombre y un punto al final para mostrarlo u ocultarlo, y un TEXT con el nombre. |
-| `invalid` | `invalid` | VARIANT | `false` (default), `true` | `boolean-changes-look` | Es un true/false que cambia cómo se ve (color, tamaño o ancho): una variante con los valores false y true. |
+| `invalid` | `invalid` | VARIANT | `false` (default), `true` | `boolean-changes-look` | Es un true/false que cambia cómo se ve (color, tamaño, ancho o si está activado): una variante con los valores false y true. |
 | `errorMessage` | `errorMessage.` | BOOLEAN | — | `optional-text` | Es un texto opcional: un BOOLEAN con el nombre y un punto al final para mostrarlo u ocultarlo, y un TEXT con el nombre. |
 | `errorMessage` | `errorMessage` | TEXT | — | `optional-text` | Es un texto opcional: un BOOLEAN con el nombre y un punto al final para mostrarlo u ocultarlo, y un TEXT con el nombre. |
 | `rows` | — | — | — | `ignore-html-attribute` | Es un atributo de HTML: configura el comportamiento o la accesibilidad en el navegador, no cambia el diseño. |
 | `required` | `required` | BOOLEAN | — | `boolean-shows-part` | Es un true/false que solo enseña u oculta una parte (required enseña la marca de obligatorio): BOOLEAN con el mismo nombre. |
-| `disabled` | `disabled` | VARIANT | `false` (default), `true` | `boolean-changes-look` | Es un true/false que cambia cómo se ve (color, tamaño o ancho): una variante con los valores false y true. |
+| `disabled` | `disabled` | VARIANT | `false` (default), `true` | `boolean-changes-look` | Es un true/false que cambia cómo se ve (color, tamaño, ancho o si está activado): una variante con los valores false y true. |
 | `value` | — | — | — | `ignore-data` | Es un dato que escribe o recibe quien usa el componente, no una decisión de diseño. |
 | `defaultValue` | — | — | — | `ignore-data` | Es un dato que escribe o recibe quien usa el componente, no una decisión de diseño. |
 | `onChange` | — | — | — | `ignore-event` | Es un evento (on…): dice qué hace el código al interactuar, no cómo se ve. |

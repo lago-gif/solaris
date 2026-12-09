@@ -173,11 +173,11 @@
     ],
     "notes": [
       "Nombre accesible (regla 3): label es obligatoria y está conectada al interruptor, que el lector anuncia como «<label>, interruptor, activado» o «desactivado».",
-      "Teclado (regla 2): es un <input type=\"checkbox\" role=\"switch\"> nativo, por eso Espacio funciona sin código extra; su historia Teclado debe pasar (Tab en orden, salta el desactivado, Espacio cambia el estado, anillo de foco visible).",
+      "Teclado (regla 2): es un <input type=\"checkbox\" role=\"switch\"> nativo, por eso Espacio funciona sin código extra; su historia Teclado pasa (Tab en orden, salta el desactivado, Espacio cambia el estado, Mayús + Tab vuelve atrás, anillo de foco doble visible).",
       "El color nunca va solo (regla 1): el estado se ve también por la posición de la bolita (izquierda desactivado, derecha activado) y el lector lo anuncia con el rol switch.",
       "Contraste (regla 1): borde del carril desactivado 4,63:1, carril activado 4,73:1 (7,27:1 con hover), bolita 4,73:1 sobre el carril activado y 6,10:1 sobre el desactivado, texto 16,98:1 (7,23:1 con disabled); anillo de foco como el del resto de componentes. npm run contrast no marca fallos.",
       "Lector de pantalla (regla 4): el carril y la bolita son decorativos y están ocultos (aria-hidden).",
-      "El panel Accessibility de Storybook no debe marcar fallos en ninguna de sus historias."
+      "El panel Accessibility de Storybook (axe) no marca fallos en ninguna de sus historias."
     ]
   },
   "usage": {

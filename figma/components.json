@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-09T12:00:00.000Z",
+  "syncedAt": "2026-12-09T12:00:36.000Z",
   "fileKey": "AS8wD1yesyFR18gwpaJ4eZ",
   "components": {
     "Button": {
@@ -76,6 +76,48 @@
           "name": "children",
           "type": "TEXT",
           "default": "Añadir cita"
+        },
+        {
+          "name": "disabled",
+          "type": "VARIANT",
+          "values": [
+            "false",
+            "true"
+          ],
+          "default": "false"
+        },
+        {
+          "name": "state",
+          "type": "VARIANT",
+          "values": [
+            "default",
+            "hover",
+            "focus",
+            "pressed"
+          ],
+          "default": "default"
+        }
+      ]
+    },
+    "Switch": {
+      "key": "19046033d6a3c8744d22c038804db4b857d19fd1",
+      "nodeId": "35:87",
+      "page": "Switch",
+      "file": "src/components/Switch.tsx",
+      "properties": [
+        {
+          "name": "label",
+          "type": "TEXT",
+          "default": "Recordatorio de medicación"
+        },
+        {
+          "name": "checked",
+          "type": "VARIANT",
+          "values": [
+            "false",
+            "true"
+          ],
+          "default": "false"
         },
         {
           "name": "disabled",

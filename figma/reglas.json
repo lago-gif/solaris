@@ -35,7 +35,7 @@
     },
     {
       "id": "ignore-data",
-      "match": { "namePatterns": ["^data-"], "names": ["value", "defaultValue", "name"] },
+      "match": { "namePatterns": ["^data-"], "names": ["value", "defaultValue", "defaultChecked", "name"] },
       "figma": [],
       "why": "Es un dato que escribe o recibe quien usa el componente, no una decisión de diseño."
     },
@@ -68,9 +68,9 @@
     },
     {
       "id": "boolean-changes-look",
-      "match": { "kind": "boolean", "names": ["disabled", "isLoading", "fullWidth", "invalid"] },
+      "match": { "kind": "boolean", "names": ["disabled", "checked", "isLoading", "fullWidth", "invalid"] },
       "figma": [{ "name": "{prop}", "type": "VARIANT", "values": "$booleanValues" }],
-      "why": "Es un true/false que cambia cómo se ve (color, tamaño o ancho): una variante con los valores false y true."
+      "why": "Es un true/false que cambia cómo se ve (color, tamaño, ancho o si está activado): una variante con los valores false y true."
     },
     {
       "id": "text",

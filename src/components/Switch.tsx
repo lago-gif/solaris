@@ -20,7 +20,7 @@ export function Switch({
   const inputId = id ?? generatedId
   // Si quien lo usa no pasa `checked`, el interruptor guarda su propio estado.
   const [innerChecked, setInnerChecked] = useState(defaultChecked)
-  const isChecked = checked ?? innerChecked
+  const estaActivado = checked ?? innerChecked
 
   const handleChange = (event: ChangeEvent<HTMLInputElement>) => {
     setInnerChecked(event.target.checked)
@@ -31,12 +31,12 @@ export function Switch({
   // El hover solo se aplica si no está desactivado.
   const track = disabled
     ? 'bg-switch-track-background-disabled border-switch-track-border-disabled'
-    : isChecked
+    : estaActivado
       ? 'border-switch-track-border-checked bg-switch-track-background-checked group-hover:bg-switch-track-background-checked-hover'
       : 'border-switch-track-border bg-switch-track-background'
   const thumb = disabled
     ? 'bg-switch-thumb-background-disabled'
-    : isChecked
+    : estaActivado
       ? 'bg-switch-thumb-background-checked'
       : 'bg-switch-thumb-background group-hover:bg-switch-thumb-background-hover'
 
@@ -51,7 +51,7 @@ export function Switch({
         id={inputId}
         type="checkbox"
         role="switch"
-        checked={isChecked}
+        checked={estaActivado}
         disabled={disabled}
         onChange={handleChange}
         className="peer sr-only"
@@ -68,7 +68,7 @@ export function Switch({
         <span
           className={[
             'absolute top-switch-thumb-offset left-switch-thumb-offset size-switch-thumb-size rounded-switch-radius',
-            isChecked ? 'translate-x-switch-thumb-travel' : '',
+            estaActivado ? 'translate-x-switch-thumb-travel' : '',
             thumb,
           ].join(' ')}
         />
