@@ -80,7 +80,7 @@
     "intrinsic": [
       {
         "name": "hover",
-        "description": "Al pasar el ratón, el fondo del interruptor se oscurece un paso, activado o no."
+        "description": "Al pasar el ratón, el carril activado se oscurece un paso (marca) y la bolita del desactivado pasa de gris medio a gris oscuro."
       },
       {
         "name": "focus",
@@ -132,12 +132,22 @@
   ],
   "tokens": [
     "component.switch.track.background",
-    "component.switch.track.background.hover",
     "component.switch.track.background.checked",
     "component.switch.track.background.checked.hover",
     "component.switch.track.background.disabled",
+    "component.switch.track.border",
+    "component.switch.track.border.checked",
+    "component.switch.track.border.disabled",
+    "component.switch.track.border-width",
+    "component.switch.track.width",
+    "component.switch.track.height",
     "component.switch.thumb.background",
+    "component.switch.thumb.background.hover",
+    "component.switch.thumb.background.checked",
     "component.switch.thumb.background.disabled",
+    "component.switch.thumb.size",
+    "component.switch.thumb.offset",
+    "component.switch.thumb.travel",
     "component.switch.label.text",
     "component.switch.label.text.disabled",
     "component.switch.label.font-size",
@@ -145,13 +155,9 @@
     "component.switch.border.focus",
     "component.switch.border.focus.inverted",
     "component.switch.border-width.focus",
-    "component.switch.track.width",
-    "component.switch.track.height",
-    "component.switch.thumb.size",
-    "component.switch.thumb.offset",
+    "component.switch.focus-offset",
     "component.switch.radius",
-    "component.switch.gap",
-    "component.switch.focus-offset"
+    "component.switch.gap"
   ],
   "a11y": {
     "role": "switch",
@@ -169,7 +175,7 @@
       "Nombre accesible (regla 3): label es obligatoria y está conectada al interruptor, que el lector anuncia como «<label>, interruptor, activado» o «desactivado».",
       "Teclado (regla 2): es un <input type=\"checkbox\" role=\"switch\"> nativo, por eso Espacio funciona sin código extra; su historia Teclado debe pasar (Tab en orden, salta el desactivado, Espacio cambia el estado, anillo de foco visible).",
       "El color nunca va solo (regla 1): el estado se ve también por la posición de la bolita (izquierda desactivado, derecha activado) y el lector lo anuncia con el rol switch.",
-      "Contraste (regla 1): el carril, la bolita y el anillo de foco necesitan 3:1 con lo que tienen al lado, y el texto 4,5:1; se comprueba con npm run contrast.",
+      "Contraste (regla 1): borde del carril desactivado 4,63:1, carril activado 4,73:1 (7,27:1 con hover), bolita 4,73:1 sobre el carril activado y 6,10:1 sobre el desactivado, texto 16,98:1 (7,23:1 con disabled); anillo de foco como el del resto de componentes. npm run contrast no marca fallos.",
       "Lector de pantalla (regla 4): el carril y la bolita son decorativos y están ocultos (aria-hidden).",
       "El panel Accessibility de Storybook no debe marcar fallos en ninguna de sus historias."
     ]

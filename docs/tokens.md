@@ -8,7 +8,7 @@ Cada token semantic y component tiene una **clase de Tailwind** con su nombre. S
 - **Variable CSS:** el valor real, definido en `src/styles/tokens.css`.
 - **Los estilos de texto** (`typography.*`) se usan con una sola clase que aplica tamaño, interlineado y peso a la vez: `text-heading`.
 - **Los primitivos no tienen clase:** solo los usan los semánticos (ADR-001).
-- **Anillo de foco doble:** `focus-ring-button`, `focus-ring-input`, `focus-ring-textarea`. Junta el color del foco, el anillo claro exterior y el grosor del componente (docs/accesibilidad.md, regla 2).
+- **Anillo de foco doble:** `focus-ring-button`, `focus-ring-input`, `focus-ring-textarea`, `focus-ring-switch`. Junta el color del foco, el anillo claro exterior y el grosor del componente (docs/accesibilidad.md, regla 2).
 
 ## Semánticos
 
@@ -305,3 +305,30 @@ Solo para su componente.
 | `toast.icon-size` | `icon.size.md` | `size-toast-icon-size` | `--component-toast-icon-size` | Icono del aviso. |
 | `toast.icon-stroke` | `icon.stroke` | `stroke-toast-icon-stroke` | `--component-toast-icon-stroke` | Grosor del trazo del icono del aviso. |
 | `toast.elevation` | `elevation.md` | `shadow-toast-elevation` | `--component-toast-elevation` | Sombra que separa el aviso del contenido de debajo. |
+| `switch.track.background` | `color.background.neutral.strong` | `bg-switch-track-background` | `--component-switch-track-background` | Fondo del carril del interruptor desactivado. |
+| `switch.track.background.checked` | `color.background.brand` | `bg-switch-track-background-checked` | `--component-switch-track-background-checked` | Fondo del carril activado. |
+| `switch.track.background.checked.hover` | `color.background.brand.hover` | `bg-switch-track-background-checked-hover` | `--component-switch-track-background-checked-hover` | Fondo del carril activado al pasar el ratón. |
+| `switch.track.background.disabled` | `color.background.neutral.subtle` | `bg-switch-track-background-disabled` | `--component-switch-track-background-disabled` | Fondo del carril con disabled. |
+| `switch.track.border` | `color.border.neutral.strong` | `border-switch-track-border` | `--component-switch-track-border` | Borde del carril desactivado: lo separa del fondo (3:1). |
+| `switch.track.border.checked` | `color.background.transparent` | `border-switch-track-border-checked` | `--component-switch-track-border-checked` | El carril activado no necesita borde: su fondo ya contrasta. |
+| `switch.track.border.disabled` | `color.border.neutral` | `border-switch-track-border-disabled` | `--component-switch-track-border-disabled` | Borde del carril con disabled. |
+| `switch.track.border-width` | `border-width.strong` | `border-width-switch-track-border-width` · `outline-width-switch-track-border-width` | `--component-switch-track-border-width` | Grosor del borde del carril. |
+| `switch.track.width` | `space.3xl` | `w-switch-track-width` | `--component-switch-track-width` | Ancho del carril. |
+| `switch.track.height` | `space.xl` | `p-switch-track-height` | `--component-switch-track-height` | Alto del carril. |
+| `switch.thumb.background` | `color.icon.neutral.subtle` | `bg-switch-thumb-background` | `--component-switch-thumb-background` | Bolita con el interruptor desactivado. |
+| `switch.thumb.background.hover` | `color.icon.neutral` | `bg-switch-thumb-background-hover` | `--component-switch-thumb-background-hover` | Bolita desactivada al pasar el ratón. |
+| `switch.thumb.background.checked` | `color.background.neutral` | `bg-switch-thumb-background-checked` | `--component-switch-thumb-background-checked` | Bolita con el interruptor activado, sobre el fondo de marca. |
+| `switch.thumb.background.disabled` | `color.icon.neutral.subtle` | `bg-switch-thumb-background-disabled` | `--component-switch-thumb-background-disabled` | Bolita con disabled, activada o no. |
+| `switch.thumb.size` | `space.lg` | `p-switch-thumb-size` | `--component-switch-thumb-size` | Diámetro de la bolita. |
+| `switch.thumb.offset` | `space.2xs` | `p-switch-thumb-offset` | `--component-switch-thumb-offset` | Separación entre la bolita y el borde del carril. |
+| `switch.thumb.travel` | `space.xl` | `p-switch-thumb-travel` | `--component-switch-thumb-travel` | Cuánto se desplaza la bolita al activarse. |
+| `switch.label.text` | `color.text.neutral` | `text-switch-label-text` | `--component-switch-label-text` | Texto de la etiqueta. |
+| `switch.label.text.disabled` | `color.text.neutral.subtle` | `text-switch-label-text-disabled` | `--component-switch-label-text-disabled` | Texto de la etiqueta con disabled. |
+| `switch.label.font-size` | `typography.body.font-size` | `text-switch-label-font-size` | `--component-switch-label-font-size` | Tamaño del texto. |
+| `switch.label.line-height` | `typography.body.line-height` | `leading-switch-label-line-height` | `--component-switch-label-line-height` | Interlineado del texto: la altura de la fila sale de aquí, no es fija. |
+| `switch.border.focus` | `color.border.focus` | `outline-switch-border-focus` | `--component-switch-border-focus` | Anillo de color del foco del interruptor. |
+| `switch.border.focus.inverted` | `color.border.focus.inverted` | `outline-switch-border-focus-inverted` | `--component-switch-border-focus-inverted` | Anillo claro exterior del foco. |
+| `switch.border-width.focus` | `border-width.focus` | `border-width-switch-border-width-focus` · `outline-width-switch-border-width-focus` | `--component-switch-border-width-focus` | Grosor del anillo de foco. |
+| `switch.focus-offset` | `space.2xs` | `outline-offset-switch-focus-offset` | `--component-switch-focus-offset` | Separación entre el carril y su anillo de foco. Igual que en el resto de componentes. |
+| `switch.radius` | `radius.full` | `rounded-switch-radius` | `--component-switch-radius` | Carril y bolita completamente redondos. |
+| `switch.gap` | `space.sm` | `gap-switch-gap` | `--component-switch-gap` | Espacio entre el interruptor y su texto. |
