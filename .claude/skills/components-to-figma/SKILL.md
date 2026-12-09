@@ -50,7 +50,9 @@ Todo lo que se crea en Figma se nombra **en inglés**: páginas, marcos, capas, 
 
 ### 4. Texto y variables
 
-- Cada texto usa el **estilo de texto** de Figma al que apunta su token (`typography/label`) o, si el componente tiene estilos propios por tamaño (`button/sm`, `button/md`, `button/lg`), el que le toca por tamaño. Solo si **no hay estilo**, se enlazan las variables sueltas (tamaño, interlineado, peso) y comentas que falta un estilo de tipografía **antes de seguir**, para que yo elija entre crearlo o dejarlo sin estilo.
+- **Cada componente tiene sus propios estilos de texto**, con nombre `<componente>/<papel>` (`button/sm`, `input/label`, `input/field`, `input/hint`, `card/title`, `dialog/description`…). **No se usan los estilos genéricos** (`display`, `heading`, `title`, `body`, `label`, `caption`) dentro de un componente; solo valen para el `Title` y las etiquetas lilas de la cuadrícula, que son del documento.
+- Cómo se crea un estilo propio: **tamaño, interlineado y peso enlazados a los tokens del componente** que existan (`input/font-size`, `card/title/line-height`…). Lo que el componente no tokeniza (por ejemplo, el interlineado de la etiqueta de un Input) se copia del estilo genérico que coincide, con su misma variable, para que el aspecto no cambie. Si ningún estilo genérico coincide (por ejemplo, la ayuda con tamaño `label` y peso normal), se crea con interlineado 150 % sin enlazar y se anota como decisión en la PR.
+- Los estilos nuevos se apuntan en `textStyles` de `figma/variables.json`. Si un componente que ya está en Figma usa un estilo genérico, se sustituye por el suyo (mismo aspecto) y se comprueba con una auditoría de estilos antes de cerrar.
 - **Colores, espacios, radius, sombras y border width enlazados a variables** (los ids están en `figma/variables.json`), nunca valores sueltos. Las medidas de un componente (ancho, alto) no tienen tokens.
 
 ### 5. Cuadrícula de variantes
@@ -133,7 +135,7 @@ Antes de terminar, comprueba y cuenta en el resultado:
 - [ ] Cada propiedad es igual que en el mapa (nombre, tipo, valores y orden), con el valor por defecto de la historia principal.
 - [ ] Ningún texto ni contenido inventado: todo sale de las historias.
 - [ ] Los componentes de dentro son instancias, y los iconos, instancias de la página Icons.
-- [ ] Los textos usan su estilo de texto.
+- [ ] Los textos del componente usan estilos propios (`<componente>/<papel>`), con tamaño, interlineado y peso enlazados a sus tokens, y ninguno usa un estilo genérico.
 - [ ] Ningún valor suelto en el componente: colores, espacios, radius, sombras y border width, enlazados a variables.
 - [ ] Las capas tienen los nombres de `anatomy`, en inglés y camelCase.
 - [ ] La cuadrícula está dentro de un marco con el nombre del componente, con `Title` y `Divider` (sin descripción) y nada fuera del marco.
