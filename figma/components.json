@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-09T12:38:05.000Z",
+  "syncedAt": "2026-12-09T14:31:53Z",
   "fileKey": "AS8wD1yesyFR18gwpaJ4eZ",
   "components": {
     "Button": {
@@ -182,6 +182,150 @@
           "name": "children",
           "type": "TEXT",
           "default": "Tomada"
+        }
+      ]
+    },
+    "Input": {
+      "key": "71e4180825fcddd17013ac4b777be85a86a5b1ff",
+      "nodeId": "43:212",
+      "page": "Input",
+      "file": "src/components/Input.tsx",
+      "properties": [
+        {
+          "name": "label",
+          "type": "TEXT",
+          "default": "Nombre"
+        },
+        {
+          "name": "hint.",
+          "type": "BOOLEAN",
+          "default": false
+        },
+        {
+          "name": "hint",
+          "type": "TEXT",
+          "default": "Como aparece en tu tarjeta"
+        },
+        {
+          "name": "errorMessage.",
+          "type": "BOOLEAN",
+          "default": false
+        },
+        {
+          "name": "errorMessage",
+          "type": "TEXT",
+          "default": "Escribe un correo válido, por ejemplo nombre@correo.com"
+        },
+        {
+          "name": "iconStart",
+          "type": "INSTANCE_SWAP",
+          "default": "Search"
+        },
+        {
+          "name": "iconStart.",
+          "type": "BOOLEAN",
+          "default": false
+        },
+        {
+          "name": "required",
+          "type": "BOOLEAN",
+          "default": false
+        },
+        {
+          "name": "invalid",
+          "type": "VARIANT",
+          "values": [
+            "false",
+            "true"
+          ],
+          "default": "false"
+        },
+        {
+          "name": "disabled",
+          "type": "VARIANT",
+          "values": [
+            "false",
+            "true"
+          ],
+          "default": "false"
+        },
+        {
+          "name": "state",
+          "type": "VARIANT",
+          "values": [
+            "default",
+            "hover",
+            "focus",
+            "pressed"
+          ],
+          "default": "default"
+        }
+      ]
+    },
+    "Textarea": {
+      "key": "f00a60a30018a91a0fba6e3c3cef2cb2aa457fa2",
+      "nodeId": "44:173",
+      "page": "Textarea",
+      "file": "src/components/Textarea.tsx",
+      "properties": [
+        {
+          "name": "label",
+          "type": "TEXT",
+          "default": "Notas de la consulta"
+        },
+        {
+          "name": "hint.",
+          "type": "BOOLEAN",
+          "default": false
+        },
+        {
+          "name": "hint",
+          "type": "TEXT",
+          "default": "Puedes incluir síntomas y desde cuándo los notas."
+        },
+        {
+          "name": "errorMessage.",
+          "type": "BOOLEAN",
+          "default": false
+        },
+        {
+          "name": "errorMessage",
+          "type": "TEXT",
+          "default": "Escribe el motivo para que el médico pueda prepararla."
+        },
+        {
+          "name": "required",
+          "type": "BOOLEAN",
+          "default": false
+        },
+        {
+          "name": "invalid",
+          "type": "VARIANT",
+          "values": [
+            "false",
+            "true"
+          ],
+          "default": "false"
+        },
+        {
+          "name": "disabled",
+          "type": "VARIANT",
+          "values": [
+            "false",
+            "true"
+          ],
+          "default": "false"
+        },
+        {
+          "name": "state",
+          "type": "VARIANT",
+          "values": [
+            "default",
+            "hover",
+            "focus",
+            "pressed"
+          ],
+          "default": "default"
         }
       ]
     }
