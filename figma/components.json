@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-09T15:37:28Z",
+  "syncedAt": "2026-12-09T15:42:18Z",
   "fileKey": "AS8wD1yesyFR18gwpaJ4eZ",
   "components": {
     "Button": {
@@ -366,6 +366,66 @@
             "danger"
           ],
           "default": "neutral"
+        }
+      ]
+    },
+    "Card": {
+      "key": "ddf7e5eadd4bdc55e40d24f958d68b7c5b4df62f",
+      "nodeId": "49:149",
+      "page": "Card",
+      "file": "src/components/Card.tsx",
+      "properties": [
+        {
+          "name": "title.",
+          "type": "BOOLEAN",
+          "default": true
+        },
+        {
+          "name": "title",
+          "type": "TEXT",
+          "default": "Ibuprofeno 600 mg"
+        },
+        {
+          "name": "description.",
+          "type": "BOOLEAN",
+          "default": true
+        },
+        {
+          "name": "description",
+          "type": "TEXT",
+          "default": "1 comprimido cada 8 horas"
+        },
+        {
+          "name": "iconStart",
+          "type": "INSTANCE_SWAP",
+          "default": "Pill"
+        },
+        {
+          "name": "iconStart.",
+          "type": "BOOLEAN",
+          "default": false
+        },
+        {
+          "name": "children",
+          "type": "BOOLEAN",
+          "default": false
+        },
+        {
+          "name": "footer",
+          "type": "BOOLEAN",
+          "default": false
+        },
+        {
+          "name": "headingLevel",
+          "type": "VARIANT",
+          "values": [
+            "2",
+            "3",
+            "4",
+            "5",
+            "6"
+          ],
+          "default": "2"
         }
       ]
     }
