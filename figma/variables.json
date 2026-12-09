@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-06T11:35:23.718Z",
+  "syncedAt": "2026-12-09T12:00:00.000Z",
   "fileKey": "AS8wD1yesyFR18gwpaJ4eZ",
   "tool": "figma-mcp",
   "collections": {
@@ -425,7 +425,10 @@
     "title": "S:4bcff91633f26a099177fcdf91d13f779f0b3c34,",
     "body": "S:0843be3989d8b7ea5ab13439e1dbf4e92d206ed5,",
     "label": "S:f55cad0bfab9ce734282fcfce552cd6a746ba639,",
-    "caption": "S:d2c06fdd6dee58010a4f73f476677d112e5b15cd,"
+    "caption": "S:d2c06fdd6dee58010a4f73f476677d112e5b15cd,",
+    "button/sm": "S:7f30124f4c724b007ca793debd9cfd5365e6d85f,",
+    "button/md": "S:536824c7dfa5b11ab0aa8d5a4cf981b65940d292,",
+    "button/lg": "S:5255e62d312747427fac600843396f4de35ce85e,"
   },
   "effectStyles": {
     "elevation/sm": "S:15c1c0e96e9a95f9513ac8198390dc55a122fdc2,",
@@ -436,6 +439,9 @@
     "toast/elevation": "S:de9324e69172add2f8949dbf51c7f5f0938c69f4,"
   },
   "pages": {
-    "Fundamentos": "8:2"
+    "Cover": "16:2",
+    "Foundations": "8:2",
+    "Icons": "19:2",
+    "Button": "21:3"
   }
 }
