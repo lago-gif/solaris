@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-09T15:42:18Z",
+  "syncedAt": "2026-12-09T15:44:54Z",
   "fileKey": "AS8wD1yesyFR18gwpaJ4eZ",
   "tool": "figma-mcp",
   "collections": {
@@ -482,6 +482,7 @@
     "Input": "43:3",
     "Textarea": "44:3",
     "Toast": "46:4",
-    "Card": "49:3"
+    "Card": "49:3",
+    "Dialog": "50:2"
   }
 }

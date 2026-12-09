@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-09T15:42:18Z",
+  "syncedAt": "2026-12-09T15:44:54Z",
   "fileKey": "AS8wD1yesyFR18gwpaJ4eZ",
   "components": {
     "Button": {
@@ -426,6 +426,39 @@
             "6"
           ],
           "default": "2"
+        }
+      ]
+    },
+    "Dialog": {
+      "key": "11f5e3c29b37f386d9ae25251a06c81c988a655e",
+      "nodeId": "50:3",
+      "page": "Dialog",
+      "file": "src/components/Dialog.tsx",
+      "properties": [
+        {
+          "name": "title",
+          "type": "TEXT",
+          "default": "¿Borrar la nota de la consulta?"
+        },
+        {
+          "name": "description.",
+          "type": "BOOLEAN",
+          "default": true
+        },
+        {
+          "name": "description",
+          "type": "TEXT",
+          "default": "Se borrará la nota del 12 de marzo. No se puede deshacer."
+        },
+        {
+          "name": "children",
+          "type": "BOOLEAN",
+          "default": false
+        },
+        {
+          "name": "footer",
+          "type": "BOOLEAN",
+          "default": true
         }
       ]
     }
