@@ -462,7 +462,15 @@
     "textarea/hint": "S:50066be146500543b42346153d72ca45352d9d44,",
     "toast/text": "S:d2f910483094f5f393394d7eb2ced2f51872333e,",
     "toast/title": "S:4cdc080886d06bce63ced4374564c5cd13c1922f,",
-    "card/description": "S:c22ccb198df50dfbb360c55c065cd479c3604e24,"
+    "card/description": "S:c22ccb198df50dfbb360c55c065cd479c3604e24,",
+    "switch/label": "S:93cf1a864cf758f8e6c904479d584ec230bdda2b,",
+    "input/label": "S:9c1b08c03581d035c1284273f58245f1a0837d44,",
+    "input/field": "S:3c2fd0314ed8c1313c231641af200e22097853b8,",
+    "textarea/label": "S:ebfcef2a1d54acd8dc2f1a5a498487ceabb13c30,",
+    "textarea/field": "S:c54ab5faefe0e152524e52b4641c797dd3252fc5,",
+    "card/title": "S:33571cd19dabd1b58c1edd79db504c2959f53f72,",
+    "dialog/title": "S:5a803ec6468064fd820ab185b65cd8e1472c9ec7,",
+    "dialog/description": "S:2d963995f8d4b2246be655bb0ded9bbeaf0129ec,"
   },
   "effectStyles": {
     "elevation/sm": "S:15c1c0e96e9a95f9513ac8198390dc55a122fdc2,",
