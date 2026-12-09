@@ -3,10 +3,10 @@
 | Componente | Storybook | Solo tokens | Accesibilidad | Contrato | Figma |
 |---|---|---|---|---|---|
 | Button | ✅ | ✅ | ✅ | ✅ | ✅ |
-| Input | ✅ | ✅ | ✅ | ✅ | — |
+| Input | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Card | ✅ | ✅ | ✅ | ✅ | — |
 | Badge | ✅ | ✅ | ✅ | ✅ | ✅ |
-| Textarea | ✅ | ✅ | ✅ | ✅ | — |
+| Textarea | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Dialog | ✅ | ✅ | ✅ | ✅ | — |
 | Toast | ✅ | ✅ | ✅ | ✅ | — |
 | Switch | ✅ | ✅ | ✅ | ✅ | ✅ |
