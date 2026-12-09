@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-09T14:31:53Z",
+  "syncedAt": "2026-12-09T15:37:28Z",
   "fileKey": "AS8wD1yesyFR18gwpaJ4eZ",
   "components": {
     "Button": {
@@ -326,6 +326,46 @@
             "pressed"
           ],
           "default": "default"
+        }
+      ]
+    },
+    "Toast": {
+      "key": "09aa6462621814c09d83e6a56e86073c3e5e5c81",
+      "nodeId": "46:60",
+      "page": "Toast",
+      "file": "src/components/Toast.tsx",
+      "properties": [
+        {
+          "name": "title.",
+          "type": "BOOLEAN",
+          "default": true
+        },
+        {
+          "name": "title",
+          "type": "TEXT",
+          "default": "Nota guardada"
+        },
+        {
+          "name": "children",
+          "type": "BOOLEAN",
+          "default": true
+        },
+        {
+          "name": "close.",
+          "type": "BOOLEAN",
+          "default": false
+        },
+        {
+          "name": "variant",
+          "type": "VARIANT",
+          "values": [
+            "neutral",
+            "info",
+            "success",
+            "warning",
+            "danger"
+          ],
+          "default": "neutral"
         }
       ]
     }

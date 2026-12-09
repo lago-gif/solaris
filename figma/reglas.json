@@ -13,6 +13,12 @@
   },
   "rules": [
     {
+      "id": "optional-close",
+      "match": { "names": ["onClose"], "optional": true },
+      "figma": [{ "name": "close.", "type": "BOOLEAN" }],
+      "why": "Es la acción de cerrar y es opcional: con onClose aparece el botón de cerrar. En Figma, un BOOLEAN para mostrarlo u ocultarlo (si onClose es obligatorio, el botón siempre está y se ignora, como el resto de eventos)."
+    },
+    {
       "id": "ignore-event",
       "match": { "namePatterns": ["^on[A-Z]"] },
       "figma": [],
