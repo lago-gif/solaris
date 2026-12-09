@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-09T12:00:36.000Z",
+  "syncedAt": "2026-12-09T12:38:05.000Z",
   "fileKey": "AS8wD1yesyFR18gwpaJ4eZ",
   "components": {
     "Button": {
@@ -138,6 +138,50 @@
             "pressed"
           ],
           "default": "default"
+        }
+      ]
+    },
+    "Badge": {
+      "key": "ee85d23782b5311a9bda0d669091a6c5058cd49b",
+      "nodeId": "37:56",
+      "page": "Badge",
+      "file": "src/components/Badge.tsx",
+      "properties": [
+        {
+          "name": "variant",
+          "type": "VARIANT",
+          "values": [
+            "neutral",
+            "info",
+            "success",
+            "warning",
+            "danger"
+          ],
+          "default": "neutral"
+        },
+        {
+          "name": "size",
+          "type": "VARIANT",
+          "values": [
+            "sm",
+            "md"
+          ],
+          "default": "sm"
+        },
+        {
+          "name": "iconStart",
+          "type": "INSTANCE_SWAP",
+          "default": "Check"
+        },
+        {
+          "name": "iconStart.",
+          "type": "BOOLEAN",
+          "default": false
+        },
+        {
+          "name": "children",
+          "type": "TEXT",
+          "default": "Tomada"
         }
       ]
     }

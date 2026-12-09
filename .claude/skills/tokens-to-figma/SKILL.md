@@ -98,7 +98,7 @@ Figma solo enlaza el tamaño y el interlineado en píxeles, por eso se convierte
 
 Hay componentes cuyo texto combina el tamaño y el interlineado de un estilo con el peso de otro, y ningún estilo semantic coincide (el `Button`: tamaño de `body` con el peso de `label`). Para que el texto siga a un estilo en Figma, y no quede suelto, crea un estilo por tamaño con el nombre `<componente>/<tamaño>` (`button/sm`, `button/md`, `button/lg`).
 
-- **Cuándo:** el componente tiene en `tokens.json` `font-size` y `line-height` por tamaño y un `font-weight` propio. Hoy solo `button`. Los demás componentes usan los estilos semantic tal cual.
+- **Cuándo:** el componente tiene en `tokens.json` `font-size` y `line-height` por tamaño y un `font-weight` propio. Hoy solo `button`. `badge` también necesita estilos propios (`badge/sm` y `badge/md`: tamaño y peso enlazados a sus variables) pero no tiene token de interlineado: el código hereda 1,5 del texto, así que el estilo lleva un interlineado del 150 % sin enlazar. Los demás componentes usan los estilos semantic tal cual.
 - **Cómo:** igual que los estilos de texto de la sección 5, pero enlazando `font-size`, `line-height` y `font-weight` a las variables del **componente** (`button/font-size/md`, `button/line-height/md`, `button/font-weight`) y `font-family` a `font-family/sans`. No hace falta ningún token nuevo.
 - **Por qué:** si cambia un token del Button (o el estilo en que se apoya), el texto del Button cambia con él, y los tres tamaños mantienen el mismo peso que en el código.
 - **Se guardan** en `textStyles` de `figma/variables.json`, con su nombre completo (`button/md`).
