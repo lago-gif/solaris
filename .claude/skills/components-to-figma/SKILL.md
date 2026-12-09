@@ -50,7 +50,7 @@ Todo lo que se crea en Figma se nombra **en inglés**: páginas, marcos, capas, 
 
 ### 4. Texto y variables
 
-- Cada texto usa el **estilo de texto** de Figma al que apunta su token (`typography/label`). Solo si **no hay estilo**, se enlazan las variables sueltas (tamaño, interlineado, peso) y comentas que falta un estilo de tipografía **antes de seguir**, para que yo elija entre crearlo o dejarlo sin estilo.
+- Cada texto usa el **estilo de texto** de Figma al que apunta su token (`typography/label`) o, si el componente tiene estilos propios por tamaño (`button/sm`, `button/md`, `button/lg`), el que le toca por tamaño. Solo si **no hay estilo**, se enlazan las variables sueltas (tamaño, interlineado, peso) y comentas que falta un estilo de tipografía **antes de seguir**, para que yo elija entre crearlo o dejarlo sin estilo.
 - **Colores, espacios, radius, sombras y border width enlazados a variables** (los ids están en `figma/variables.json`), nunca valores sueltos. Las medidas de un componente (ancho, alto) no tienen tokens.
 
 ### 5. Cuadrícula de variantes

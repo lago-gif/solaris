@@ -94,7 +94,16 @@ Crea un estilo por cada grupo de `semantic.typography` (display, heading, title,
 
 Figma solo enlaza el tamaño y el interlineado en píxeles, por eso se convierten los `rem` del código. La fuente hay que cargarla en Figma antes de crear el estilo; si `Atkinson Hyperlegible Next` no está disponible, dilo en el resultado.
 
-### 6. Página Fundamentos
+### 6. Estilos de texto de componente
+
+Hay componentes cuyo texto combina el tamaño y el interlineado de un estilo con el peso de otro, y ningún estilo semantic coincide (el `Button`: tamaño de `body` con el peso de `label`). Para que el texto siga a un estilo en Figma, y no quede suelto, crea un estilo por tamaño con el nombre `<componente>/<tamaño>` (`button/sm`, `button/md`, `button/lg`).
+
+- **Cuándo:** el componente tiene en `tokens.json` `font-size` y `line-height` por tamaño y un `font-weight` propio. Hoy solo `button`. Los demás componentes usan los estilos semantic tal cual.
+- **Cómo:** igual que los estilos de texto de la sección 5, pero enlazando `font-size`, `line-height` y `font-weight` a las variables del **componente** (`button/font-size/md`, `button/line-height/md`, `button/font-weight`) y `font-family` a `font-family/sans`. No hace falta ningún token nuevo.
+- **Por qué:** si cambia un token del Button (o el estilo en que se apoya), el texto del Button cambia con él, y los tres tamaños mantienen el mismo peso que en el código.
+- **Se guardan** en `textStyles` de `figma/variables.json`, con su nombre completo (`button/md`).
+
+### 7. Página Fundamentos
 
 Crea (o rehaz) una página **Fundamentos** con los tokens documentados de forma visual, sin dibujar a mano nada que ya sea un token: todo enlazado a las variables.
 
@@ -138,6 +147,7 @@ Antes de terminar, comprueba y cuenta en el resultado:
 - [ ] Todas las variables llevan sintaxis de código WEB, y un ejemplo coincide con `theme.css` (`var(--color-background-brand)`).
 - [ ] Las variables `icon` solo tienen `STROKE_COLOR`; las primitivas no se ofrecen en ningún selector.
 - [ ] Los 6 estilos de texto tienen sus 4 propiedades enlazadas, con los tipos y las unidades de la tabla (px, no rem).
+- [ ] Cada componente que lo necesita tiene sus estilos de texto por tamaño (`button/sm`, `button/md`, `button/lg`), enlazados a las variables del componente.
 - [ ] La página Fundamentos existe y sus muestras usan las variables.
 - [ ] `figma/variables.json` existe, es JSON válido y `syncedAt` tiene la fecha de hoy.
 - [ ] Un breakpoint no aparece en Figma.
