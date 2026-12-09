@@ -1,0 +1,103 @@
+{
+  "syncedAt": "2026-12-09T11:20:00.000Z",
+  "fileKey": "AS8wD1yesyFR18gwpaJ4eZ",
+  "components": {
+    "Button": {
+      "key": "aa55380f2e90104b2792ae6d1253b48c76c15667",
+      "nodeId": "26:446",
+      "page": "Button",
+      "file": "src/components/Button.tsx",
+      "properties": [
+        {
+          "name": "variant",
+          "type": "VARIANT",
+          "values": [
+            "primary",
+            "secondary",
+            "ghost",
+            "danger"
+          ],
+          "default": "primary"
+        },
+        {
+          "name": "size",
+          "type": "VARIANT",
+          "values": [
+            "sm",
+            "md",
+            "lg"
+          ],
+          "default": "sm"
+        },
+        {
+          "name": "iconStart",
+          "type": "INSTANCE_SWAP",
+          "default": "Plus"
+        },
+        {
+          "name": "iconStart.",
+          "type": "BOOLEAN",
+          "default": false
+        },
+        {
+          "name": "iconEnd",
+          "type": "INSTANCE_SWAP",
+          "default": "ArrowRight"
+        },
+        {
+          "name": "iconEnd.",
+          "type": "BOOLEAN",
+          "default": false
+        },
+        {
+          "name": "isLoading",
+          "type": "VARIANT",
+          "values": [
+            "false",
+            "true"
+          ],
+          "default": "false"
+        },
+        {
+          "name": "fullWidth",
+          "type": "VARIANT",
+          "values": [
+            "false",
+            "true"
+          ],
+          "default": "false"
+        },
+        {
+          "name": "children.",
+          "type": "BOOLEAN",
+          "default": true
+        },
+        {
+          "name": "children",
+          "type": "TEXT",
+          "default": "Añadir cita"
+        },
+        {
+          "name": "disabled",
+          "type": "VARIANT",
+          "values": [
+            "false",
+            "true"
+          ],
+          "default": "false"
+        },
+        {
+          "name": "state",
+          "type": "VARIANT",
+          "values": [
+            "default",
+            "hover",
+            "focus",
+            "pressed"
+          ],
+          "default": "default"
+        }
+      ]
+    }
+  }
+}

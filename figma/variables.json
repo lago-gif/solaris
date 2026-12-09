@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-06T11:35:23.718Z",
+  "syncedAt": "2026-12-09T11:20:00.000Z",
   "fileKey": "AS8wD1yesyFR18gwpaJ4eZ",
   "tool": "figma-mcp",
   "collections": {
@@ -436,6 +436,9 @@
     "toast/elevation": "S:de9324e69172add2f8949dbf51c7f5f0938c69f4,"
   },
   "pages": {
-    "Fundamentos": "8:2"
+    "Cover": "16:2",
+    "Fundamentos": "8:2",
+    "Icons": "19:2",
+    "Button": "21:3"
   }
 }
