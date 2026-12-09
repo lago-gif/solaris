@@ -19,7 +19,7 @@ Un design system con tokens funciona como una cadena. Primero se **decide** cóm
     ['3 · Traducir', 'Un script convierte los tokens en CSS y en clases de Tailwind', <><C>npm run tokens</C> → <C>src/styles/</C></>, 'Publicar la librería para que otros archivos la usen'],
     ['4 · Usar', 'Los componentes solo usan las clases de sus tokens', <C>src/components/</C>, 'Componentes conectados a variables, sin colores sueltos'],
     ['5 · Ver', 'Este catálogo, con el código real funcionando', 'Storybook', 'El archivo de librería publicado'],
-    ['6 · Reflejar', 'Una skill pasa los tokens a variables, estilos y una página Foundations de Figma. Si no coinciden, se actualiza Figma, no los tokens', <><C>.claude/skills/tokens-to-figma/</C>, <C>figma/</C></>, 'Las variables y los estilos de tu archivo, con los mismos nombres que el código'],
+    ['6 · Reflejar', 'Skills pasan los tokens, los iconos y los componentes a Figma, con sus variables, estilos y propiedades. Si no coinciden, se actualiza Figma, no el código', <><C>.claude/skills/</C> (<C>tokens-to-figma</C>, <C>icons-to-figma</C>, <C>components-to-figma</C>), <C>figma/</C></>, 'Las variables, los iconos y los componentes de tu archivo, con los mismos nombres y propiedades que el código'],
   ]}
 />
 
@@ -90,7 +90,7 @@ En **Fundamentos → Primitivos** y **Fundamentos → Semánticos**, cada token 
   rows={[
     ['Cambiar el color de la marca', <>El primitivo en <C>tokens/tokens.json</C></>, <>Se ejecuta <C>npm run tokens</C>. Todo lo que apunte a la marca cambia solo</>],
     ['Cambiar qué color usa un componente', <>Su token de componente en <C>tokens.json</C></>, <><C>npm run tokens</C>. Solo cambia ese componente</>],
-    ['Añadir un componente nuevo', <>El componente en <C>src/components/</C>, sus tokens, su historia y su fila en <C>docs/componentes.md</C></>, 'Aparece en Storybook y en la página Status'],
+    ['Añadir un componente nuevo', <>Se usa la skill <C>ds-component-creator</C>: contrato, tokens, código, historias, test, Figma y su fila en <C>docs/componentes.md</C>. Una persona aprueba el contrato, los tokens y la vista previa</>, 'Aparece en Storybook y en la página Status, y en Figma con sus propiedades'],
     ['Cambiar una regla (alcance, nombres, niveles)', <>Un ADR nuevo en <C>docs/adr/</C></>, <>Se apunta en <C>AGENTS.md</C> para que la IA lo respete</>],
     ['Que Figma refleje un cambio de tokens', <>Primero <C>tokens/tokens.json</C> y <C>npm run tokens</C>; después la skill <C>tokens-to-figma</C></>, <>Se actualizan las variables de Figma y <C>figma/variables.json</C>, en la misma PR</>],
     ['Que Figma y los tokens no coincidan', 'Figma: se vuelve a sincronizar con la skill. Los tokens no se tocan', <>Manda el código (<C>docs/adr/003-fuente-de-verdad.md</C>)</>],
@@ -121,9 +121,9 @@ El curso tiene **21 clases en 4 bloques**. Cada bloque se apoya en el anterior:
     ['9', 'Prop map', '2. Construye la base', 'Un solo vocabulario de props', '✅ Hecha'],
     ['10', 'Alinear los componentes', '2. Construye la base', 'Cero valores a mano y la librería completa', '✅ Hecha'],
     ['11', 'Reglas críticas', '3. Enseña a Claude', 'AGENTS.md al día y corto, reglas comprobables, quién decide qué y cómo se mantiene', '✅ Hecha'],
-    ['12', 'Tokens a Figma', '3. Enseña a Claude', 'Qué es una skill, y tus variables y su documentación en Figma', '🔄 En curso'],
-    ['13', 'Componentes a Figma', '3. Enseña a Claude', 'Tus componentes en Figma con las mismas propiedades que en el código', '⏳ Pendiente'],
-    ['14', 'Crear un componente', '3. Enseña a Claude', 'Las skills para crear componentes en orden y un Switch creado con ellas', '⏳ Pendiente'],
+    ['12', 'Tokens a Figma', '3. Enseña a Claude', 'Qué es una skill, y tus variables y su documentación en Figma', '✅ Hecha'],
+    ['13', 'Componentes a Figma', '3. Enseña a Claude', 'Tus componentes en Figma con las mismas propiedades que en el código', '✅ Hecha'],
+    ['14', 'Crear un componente', '3. Enseña a Claude', 'Las skills para crear componentes en orden y un Switch creado con ellas', '✅ Hecha'],
     ['15', 'Evals', '4. Conecta, mide y repara', 'Medir con números cuánto acierta Claude, antes y después', '⏳ Pendiente'],
     ['16', 'Check del estado de los componentes', '4. Conecta, mide y repara', 'Reglas que se comprueban solas y el estado de cada componente', '⏳ Pendiente'],
     ['17', 'Métricas y auditoría', '4. Conecta, mide y repara', 'Ver la salud de tu DS en Storybook y auditar cómo se usa de verdad', '⏳ Pendiente'],
@@ -146,6 +146,7 @@ Qué se construyó en cada clase, **qué concepto enseña** y **dónde encaja en
 - **Clases 5 a 7:** se construyó la solución: tokens y accesibilidad.
 - **Clases 8 a 10:** se describió cada componente para que una persona o un agente lo use sin adivinar, y la librería quedó alineada y completa.
 - **Clases 11 y 12:** se enseñó a Claude las reglas del sistema (`AGENTS.md`) y se pasaron los tokens a Figma con una skill.
+- **Clases 13 y 14:** se pasaron los iconos y los componentes a Figma con sus propiedades, y se enseñó a Claude a revisar la accesibilidad y a crear un componente nuevo de principio a fin (con el Switch como prueba).
 
 ### 1 · Repo desde cero · *Prepara y audita*
 
@@ -263,7 +264,7 @@ Qué se construyó en cada clase, **qué concepto enseña** y **dónde encaja en
 
 - **Qué se hizo:**
   - La skill `.claude/skills/tokens-to-figma/SKILL.md`: la receta que sigue Claude para pasar los tokens a Figma.
-  - Se ejecutó contra el archivo Agentic-DS: 3 colecciones con 400 variables (124 primitivas, 80 semánticas y 196 de componente), 6 estilos de texto, 6 de sombra y una página **Fundamentos**.
+  - Se ejecutó contra el archivo Agentic-DS: 3 colecciones con 400 variables (124 primitivas, 80 semánticas y 196 de componente), 6 estilos de texto, 6 de sombra y una página **Foundations**.
   - `figma/variables.json`, el registro de lo que hay en Figma y de cuándo se sincronizó.
   - El [ADR-003](https://github.com/lago-gif/solaris/blob/main/docs/adr/003-fuente-de-verdad.md) y la **quinta regla crítica**: tokens y Figma sin diferencias.
 - **Concepto:** **una skill es una receta escrita para que la siga un agente**, igual que un contrato es la ficha de un componente. Y **la fuente de verdad son los tokens y los contratos**: Figma y Storybook son reflejos.
@@ -271,6 +272,30 @@ Qué se construyó en cada clase, **qué concepto enseña** y **dónde encaja en
   - Cada variable de Figma guarda su nombre del código, así que quien la inspecciona ve el mismo nombre que en el código.
   - Si Figma y los tokens no coinciden, se corrige Figma. Así los cambios van siempre del código al diseño y nunca al revés.
 - **En el mapa:** paso 6 · Reflejar.
+
+### 13 · Componentes a Figma · *Enseña a Claude*
+
+- **Qué se hizo:**
+  - `figma/reglas.json`: las reglas que convierten cada prop del código en una propiedad de Figma (una variante, un booleano, un texto, un cambio de icono o nada), y `npm run figma-map`, que genera `docs/figma-map.md` con el resultado de cada prop de cada componente. Si una prop no encaja en ninguna regla, el script falla y pide declarar una excepción.
+  - Las skills `icons-to-figma` (los 16 iconos que usan los componentes, como componentes de Figma) y `components-to-figma` (un componente, con sus propiedades, sus capas, sus estilos de texto y una cuadrícula de variantes con filas, columnas, etiquetas y corchetes).
+  - **Button** en Figma, con sus tres estilos de texto propios (`button/sm`, `button/md`, `button/lg`), y `figma/components.json`, el registro de lo que hay en Figma. La columna **Figma** de `docs/componentes.md`.
+- **Concepto:** **las props del código y las propiedades de Figma se traducen con reglas escritas**, no a ojo. Así el componente de Figma se puede usar igual que el de código.
+- **Por qué importa:**
+  - Sin reglas, cada componente se traduciría de una manera distinta; con ellas, `disabled` es siempre una variante `false`/`true` y un icono opcional siempre lleva su booleano.
+  - Si algo cambia el aspecto y el mapa no lo resuelve, la skill para y pregunta en lugar de inventar.
+- **En el mapa:** paso 6 · Reflejar, ahora con iconos y componentes.
+
+### 14 · Crear un componente · *Enseña a Claude*
+
+- **Qué se hizo:**
+  - La skill `ds-a11y-checker`: revisa un componente o una pantalla con las 4 reglas de accesibilidad, da un informe por regla con su evidencia y arregla lo que falla.
+  - La skill `ds-component-creator`: crea un componente nuevo en 10 pasos, con **tres paradas** donde una persona aprueba: el contrato, los tokens nuevos y una vista previa.
+  - Un componente nuevo hecho con ellas: **Switch**, con 27 tokens, 6 historias, 14 tests, `checked` como en HTML, y 16 variantes en Figma. `figma/reglas.json` ganó dos reglas (`checked` y `defaultChecked`) y `docs/prop-map.md`, dos nombres.
+- **Concepto:** **un componente nuevo es un proceso con puntos de control**, no un archivo. Claude hace el trabajo y se detiene donde decide una persona.
+- **Por qué importa:**
+  - Aprobar el contrato antes de escribir código evita rehacerlo después; ver la vista previa antes de construir, también.
+  - La accesibilidad se comprueba con la misma receta cada vez: lo que no tiene prueba, no cuenta como ✅.
+- **En el mapa:** los pasos 1 al 6 en un solo flujo: decidir (contrato), definir (tokens), usar (código), ver (historias) y reflejar (Figma).
 
 ## Glosario
 
