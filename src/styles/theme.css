@@ -266,6 +266,30 @@
   --font-weight-toast-title-font-weight: var(--component-toast-title-font-weight);
   --spacing-toast-icon-size: var(--component-toast-icon-size);
   --shadow-toast-elevation: var(--component-toast-elevation);
+  --color-switch-track-background: var(--component-switch-track-background);
+  --color-switch-track-background-checked: var(--component-switch-track-background-checked);
+  --color-switch-track-background-checked-hover: var(--component-switch-track-background-checked-hover);
+  --color-switch-track-background-disabled: var(--component-switch-track-background-disabled);
+  --color-switch-track-border: var(--component-switch-track-border);
+  --color-switch-track-border-checked: var(--component-switch-track-border-checked);
+  --color-switch-track-border-disabled: var(--component-switch-track-border-disabled);
+  --spacing-switch-track-width: var(--component-switch-track-width);
+  --spacing-switch-track-height: var(--component-switch-track-height);
+  --color-switch-thumb-background: var(--component-switch-thumb-background);
+  --color-switch-thumb-background-hover: var(--component-switch-thumb-background-hover);
+  --color-switch-thumb-background-checked: var(--component-switch-thumb-background-checked);
+  --color-switch-thumb-background-disabled: var(--component-switch-thumb-background-disabled);
+  --spacing-switch-thumb-size: var(--component-switch-thumb-size);
+  --spacing-switch-thumb-offset: var(--component-switch-thumb-offset);
+  --spacing-switch-thumb-travel: var(--component-switch-thumb-travel);
+  --color-switch-label-text: var(--component-switch-label-text);
+  --color-switch-label-text-disabled: var(--component-switch-label-text-disabled);
+  --text-switch-label-font-size: var(--component-switch-label-font-size);
+  --leading-switch-label-line-height: var(--component-switch-label-line-height);
+  --color-switch-border-focus: var(--component-switch-border-focus);
+  --color-switch-border-focus-inverted: var(--component-switch-border-focus-inverted);
+  --radius-switch-radius: var(--component-switch-radius);
+  --spacing-switch-gap: var(--component-switch-gap);
 }
 
 /* Grosores de borde y de trazo, separación del foco y anillo de foco doble: Tailwind no tiene variables de tema para ellos. */
@@ -407,6 +431,27 @@
 @utility stroke-toast-icon-stroke {
   stroke-width: var(--component-toast-icon-stroke);
 }
+@utility border-width-switch-track-border-width {
+  border-style: solid; border-width: var(--component-switch-track-border-width);
+}
+@utility border-t-width-switch-track-border-width {
+  border-top-style: solid; border-top-width: var(--component-switch-track-border-width);
+}
+@utility outline-width-switch-track-border-width {
+  outline-style: solid; outline-width: var(--component-switch-track-border-width);
+}
+@utility border-width-switch-border-width-focus {
+  border-style: solid; border-width: var(--component-switch-border-width-focus);
+}
+@utility border-t-width-switch-border-width-focus {
+  border-top-style: solid; border-top-width: var(--component-switch-border-width-focus);
+}
+@utility outline-width-switch-border-width-focus {
+  outline-style: solid; outline-width: var(--component-switch-border-width-focus);
+}
+@utility outline-offset-switch-focus-offset {
+  outline-offset: var(--component-switch-focus-offset);
+}
 @utility focus-ring-button {
   outline: 2px solid transparent;
   box-shadow: 0 0 0 var(--component-button-focus-offset) var(--component-button-border-focus-inverted), 0 0 0 calc(var(--component-button-focus-offset) + var(--component-button-border-width-focus)) var(--component-button-border-focus), 0 0 0 calc(var(--component-button-focus-offset) + var(--component-button-border-width-focus) * 2) var(--component-button-border-focus-inverted);
@@ -418,4 +463,8 @@
 @utility focus-ring-textarea {
   outline: 2px solid transparent;
   box-shadow: 0 0 0 var(--component-textarea-focus-offset) var(--component-textarea-border-focus-inverted), 0 0 0 calc(var(--component-textarea-focus-offset) + var(--component-textarea-border-width-focus)) var(--component-textarea-border-focus), 0 0 0 calc(var(--component-textarea-focus-offset) + var(--component-textarea-border-width-focus) * 2) var(--component-textarea-border-focus-inverted);
+}
+@utility focus-ring-switch {
+  outline: 2px solid transparent;
+  box-shadow: 0 0 0 var(--component-switch-focus-offset) var(--component-switch-border-focus-inverted), 0 0 0 calc(var(--component-switch-focus-offset) + var(--component-switch-border-width-focus)) var(--component-switch-border-focus), 0 0 0 calc(var(--component-switch-focus-offset) + var(--component-switch-border-width-focus) * 2) var(--component-switch-border-focus-inverted);
 }

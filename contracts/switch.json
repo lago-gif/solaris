@@ -1,0 +1,235 @@
+{
+  "$schema": "./contract.schema.json",
+  "name": "Switch",
+  "file": "src/components/Switch.tsx",
+  "import": "import { Switch } from '@/components'",
+  "purpose": "Interruptor para activar o desactivar una opción al momento, con su texto al lado, como los recordatorios de la medicación. El cambio se aplica en cuanto se pulsa, sin botón de guardar.",
+  "neverUseFor": [
+    "Elegir una opción dentro de un formulario que se envía después con un botón: ahí hace falta una casilla, que todavía no existe; pídela al design system.",
+    "Elegir entre más de dos opciones: pide un selector o un grupo de opciones al design system.",
+    "Lanzar una acción (guardar, borrar, enviar): usa Button.",
+    "Mostrar un estado que la persona no puede cambiar: usa Badge."
+  ],
+  "props": [
+    {
+      "name": "label",
+      "type": "string",
+      "default": null,
+      "required": true,
+      "description": "Texto que nombra la opción, siempre visible al lado del interruptor. Obligatorio: es su nombre accesible.",
+      "inherited": false
+    },
+    {
+      "name": "checked",
+      "type": "boolean",
+      "default": null,
+      "required": false,
+      "description": "Si el interruptor está activado, cuando lo controla quien usa el componente (junto con onChange). Es el atributo de HTML.",
+      "inherited": true
+    },
+    {
+      "name": "defaultChecked",
+      "type": "boolean",
+      "default": false,
+      "required": false,
+      "description": "Si empieza activado, cuando no se controla desde fuera.",
+      "inherited": true
+    },
+    {
+      "name": "onChange",
+      "type": "(event) => void",
+      "default": null,
+      "required": false,
+      "description": "Qué pasa al activarlo o desactivarlo. Recibe el evento; el nuevo valor está en event.target.checked.",
+      "inherited": true
+    },
+    {
+      "name": "disabled",
+      "type": "boolean",
+      "default": false,
+      "required": false,
+      "description": "Desactiva el interruptor: no recibe el foco, no se puede cambiar y se pinta en gris.",
+      "inherited": true
+    },
+    {
+      "name": "name",
+      "type": "string",
+      "default": null,
+      "required": false,
+      "description": "Nombre del campo, si el interruptor va dentro de un formulario.",
+      "inherited": true
+    },
+    {
+      "name": "id",
+      "type": "string",
+      "default": "generado",
+      "required": false,
+      "description": "Identificador del interruptor. Si no se pasa, se genera uno para conectar la etiqueta.",
+      "inherited": true
+    },
+    {
+      "name": "className",
+      "type": "string",
+      "default": "",
+      "required": false,
+      "description": "Clases extra para colocarlo. Se aplican al contenedor (interruptor y texto).",
+      "inherited": true
+    }
+  ],
+  "states": {
+    "intrinsic": [
+      {
+        "name": "hover",
+        "description": "Al pasar el ratón, el carril activado se oscurece un paso (marca) y la bolita del desactivado pasa de gris medio a gris oscuro."
+      },
+      {
+        "name": "focus",
+        "description": "Al recibir el foco con el teclado, el interruptor muestra el anillo de foco doble (focus-ring-switch)."
+      }
+    ],
+    "authored": [
+      {
+        "name": "checked",
+        "description": "Activado: el fondo es de la marca y la bolita está a la derecha. Desactivado: el fondo es gris y la bolita está a la izquierda. La posición dice lo mismo que el color."
+      },
+      {
+        "name": "disabled",
+        "description": "Interruptor y texto en gris, cursor no permitido; no recibe el foco. Conserva su posición (activado o no)."
+      }
+    ]
+  },
+  "anatomy": [
+    {
+      "part": "root",
+      "element": "label",
+      "optional": false,
+      "description": "Contenedor: junta el interruptor y el texto, y todo él se puede pulsar."
+    },
+    {
+      "part": "input",
+      "element": "input",
+      "optional": false,
+      "description": "Casilla nativa con role=\"switch\", oculta a la vista pero accesible: recibe el foco y responde a Espacio."
+    },
+    {
+      "part": "track",
+      "element": "span",
+      "optional": false,
+      "description": "El carril del interruptor: pinta el fondo y el anillo de foco. Decorativo; oculto al lector."
+    },
+    {
+      "part": "thumb",
+      "element": "span",
+      "optional": false,
+      "description": "La bolita que se desplaza dentro del carril según esté activado o no. Decorativa; oculta al lector."
+    },
+    {
+      "part": "label",
+      "element": "span",
+      "optional": false,
+      "description": "El texto visible al lado del interruptor."
+    }
+  ],
+  "tokens": [
+    "component.switch.track.background",
+    "component.switch.track.background.checked",
+    "component.switch.track.background.checked.hover",
+    "component.switch.track.background.disabled",
+    "component.switch.track.border",
+    "component.switch.track.border.checked",
+    "component.switch.track.border.disabled",
+    "component.switch.track.border-width",
+    "component.switch.track.width",
+    "component.switch.track.height",
+    "component.switch.thumb.background",
+    "component.switch.thumb.background.hover",
+    "component.switch.thumb.background.checked",
+    "component.switch.thumb.background.disabled",
+    "component.switch.thumb.size",
+    "component.switch.thumb.offset",
+    "component.switch.thumb.travel",
+    "component.switch.label.text",
+    "component.switch.label.text.disabled",
+    "component.switch.label.font-size",
+    "component.switch.label.line-height",
+    "component.switch.border.focus",
+    "component.switch.border.focus.inverted",
+    "component.switch.border-width.focus",
+    "component.switch.focus-offset",
+    "component.switch.radius",
+    "component.switch.gap"
+  ],
+  "a11y": {
+    "role": "switch",
+    "keyboard": [
+      {
+        "key": "Tab",
+        "action": "Lleva el foco al interruptor (y Mayús + Tab, al anterior). Los desactivados se saltan."
+      },
+      {
+        "key": "Espacio",
+        "action": "Lo activa o lo desactiva."
+      }
+    ],
+    "notes": [
+      "Nombre accesible (regla 3): label es obligatoria y está conectada al interruptor, que el lector anuncia como «<label>, interruptor, activado» o «desactivado».",
+      "Teclado (regla 2): es un <input type=\"checkbox\" role=\"switch\"> nativo, por eso Espacio funciona sin código extra; su historia Teclado pasa (Tab en orden, salta el desactivado, Espacio cambia el estado, Mayús + Tab vuelve atrás, anillo de foco doble visible).",
+      "El color nunca va solo (regla 1): el estado se ve también por la posición de la bolita (izquierda desactivado, derecha activado) y el lector lo anuncia con el rol switch.",
+      "Contraste (regla 1): borde del carril desactivado 4,63:1, carril activado 4,73:1 (7,27:1 con hover), bolita 4,73:1 sobre el carril activado y 6,10:1 sobre el desactivado, texto 16,98:1 (7,23:1 con disabled); anillo de foco como el del resto de componentes. npm run contrast no marca fallos.",
+      "Lector de pantalla (regla 4): el carril y la bolita son decorativos y están ocultos (aria-hidden).",
+      "El panel Accessibility de Storybook (axe) no marca fallos en ninguna de sus historias."
+    ]
+  },
+  "usage": {
+    "scope": "general"
+  },
+  "governance": {
+    "mayExtendLocally": [
+      "Su posición y margen en la pantalla, con className.",
+      "El texto de la etiqueta."
+    ],
+    "mustEscalateToDS": [
+      "Tamaños o estilos nuevos del interruptor.",
+      "Una casilla o cualquier otro control de opciones.",
+      "Cambiar sus tokens, sus colores o su anillo de foco."
+    ]
+  },
+  "guidelines": {
+    "do": [
+      "Úsalo solo cuando el cambio se aplica al momento, sin botón de guardar.",
+      "Escribe la etiqueta como la opción en positivo, que dice qué pasa al activarlo (\"Recordatorio de medicación\").",
+      "Si hay varios interruptores seguidos, ponlos en una lista, uno por línea, con su etiqueta a la derecha."
+    ],
+    "dont": [
+      "No cambies el texto de la etiqueta según el estado (\"Activar\" / \"Desactivar\"): el interruptor ya dice cómo está.",
+      "No lo uses para acciones que no se pueden deshacer: pide confirmación con un Dialog y usa Button.",
+      "No lo dejes sin etiqueta ni la sustituyas por un texto suelto al lado: va dentro de label."
+    ],
+    "combinations": [
+      {
+        "with": "Card",
+        "how": "Una Card puede reunir varios interruptores de una misma categoría, por ejemplo todos los recordatorios."
+      },
+      {
+        "with": "Toast",
+        "how": "Si el cambio puede fallar al guardarse, avisa con un Toast y devuelve el interruptor a su posición anterior."
+      }
+    ]
+  },
+  "content": {
+    "rules": [
+      "label: un nombre corto de la opción, en positivo y sin verbos de acción (\"Recordatorio de medicación\", \"Avisos de citas\").",
+      "No incluyas el estado en el texto (\"activado\", \"sí/no\"): lo dice el propio interruptor."
+    ],
+    "examples": [
+      {
+        "do": "Recordatorio de medicación",
+        "dont": "Activar el recordatorio de medicación"
+      },
+      {
+        "do": "Avisos de citas",
+        "dont": "Pulsa para recibir avisos"
+      }
+    ]
+  }
+}

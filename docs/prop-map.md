@@ -21,10 +21,11 @@ Fuente: los props de `src/components/*.tsx` y sus contratos en `contracts/*.json
 | `onClick` | `onPress`, `onTap`, `handleClick`, `onAction` | El de HTML. Las props de evento empiezan por `on`; `handle…` es el nombre de la función de dentro, no de la prop. |
 | `onSubmit` | `onSend`, `onSave`, `handleSubmit` | El de HTML, para formularios. |
 | `onChange` | `onInput`, `onValueChange`, `onUpdate` | El de HTML: recibe el evento, no el valor suelto. |
-| `label` | `title` (en campos), `name`, `caption`, `text` | Texto visible que nombra un campo. Obligatorio en los campos. |
+| `label` | `title` (en campos), `name`, `caption`, `text` | Texto visible que nombra un campo. Obligatorio en los campos y en Switch, donde va dentro del propio componente, al lado del interruptor. |
 | `children` | `text`, `content`, `label` (en botones y etiquetas) | Lo que va dentro: el texto de Button y de Badge, el contenido de Card. |
 | `iconStart` | `iconPosition`, `leftIcon`, `startIcon`, `iconLeft`, `icon` + `iconPosition="left"` | Icono **delante** del texto. `start` y no `left`: en idiomas que se leen de derecha a izquierda, delante está a la derecha. Recibe un icono de Tabler. |
 | `iconEnd` | `iconPosition`, `rightIcon`, `endIcon`, `iconRight`, `icon` + `iconPosition="right"` | Icono **detrás** del texto. Un componente puede llevar `iconStart` e `iconEnd` a la vez. |
+| `checked` | `isChecked`, `isOn`, `on`, `selected`, `active`, `value` (para el estado) | Booleana: si un Switch está activado. Sin `is`, porque es el atributo de HTML de las casillas. Con `defaultChecked` si no lo controla quien lo usa, y `onChange` para cambiarlo. |
 | `open` | `isOpen`, `visible`, `show`, `isVisible` | Booleana: si un Dialog está abierto. Sin `is`, porque es el atributo de HTML del `<dialog>`. |
 | `onClose` | `onDismiss`, `onHide`, `onCancel`, `onRequestClose` | Se llama al cerrarse un Dialog o un Toast, por cualquier vía. Es el evento de HTML del `<dialog>`. |
 | `footer` | `actions`, `buttons`, `bottom` | Zona inferior libre, normalmente con botones ya montados (Card y Dialog). |
@@ -68,6 +69,7 @@ Reglas de los valores:
 | `title` | Tooltip nativo de HTML. Excepción (ADR-002): en los componentes con encabezado visible, como Card, `title` es el texto del encabezado. |
 | `id`, `htmlFor`, `className`, `style` | Los de React para HTML. |
 | `placeholder`, `required`, `readOnly`, `autoComplete`, `inputMode` | Comportamiento nativo de los campos. |
+| `checked`, `defaultChecked` | Estado de las casillas y los interruptores. |
 | `disabled`, `onClick`, `onChange`, `onSubmit` | Ya están en el vocabulario precisamente porque son de HTML. |
 | `aria-*`, `role`, `tabIndex` | Accesibilidad: el lector de pantalla los lee con ese nombre exacto. |
 | `href`, `target`, `rel` | Enlaces. |

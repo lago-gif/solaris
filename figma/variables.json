@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-09T12:00:00.000Z",
+  "syncedAt": "2026-12-09T12:00:36.000Z",
   "fileKey": "AS8wD1yesyFR18gwpaJ4eZ",
   "tool": "figma-mcp",
   "collections": {
@@ -415,7 +415,34 @@
         "toast/line-height": "6:96",
         "toast/title/font-weight": "6:97",
         "toast/icon-size": "6:98",
-        "toast/icon-stroke": "6:99"
+        "toast/icon-stroke": "6:99",
+        "switch/track/background": "34:2",
+        "switch/track/background/checked": "34:3",
+        "switch/track/background/checked/hover": "34:4",
+        "switch/track/background/disabled": "34:5",
+        "switch/track/border": "34:6",
+        "switch/track/border/checked": "34:7",
+        "switch/track/border/disabled": "34:8",
+        "switch/track/border-width": "34:9",
+        "switch/track/width": "34:10",
+        "switch/track/height": "34:11",
+        "switch/thumb/background": "34:12",
+        "switch/thumb/background/hover": "34:13",
+        "switch/thumb/background/checked": "34:14",
+        "switch/thumb/background/disabled": "34:15",
+        "switch/thumb/size": "34:16",
+        "switch/thumb/offset": "34:17",
+        "switch/thumb/travel": "34:18",
+        "switch/label/text": "34:19",
+        "switch/label/text/disabled": "34:20",
+        "switch/label/font-size": "34:21",
+        "switch/label/line-height": "34:22",
+        "switch/border/focus": "34:23",
+        "switch/border/focus/inverted": "34:24",
+        "switch/border-width/focus": "34:25",
+        "switch/focus-offset": "34:26",
+        "switch/radius": "34:27",
+        "switch/gap": "34:28"
       }
     }
   },
@@ -442,6 +469,7 @@
     "Cover": "16:2",
     "Foundations": "8:2",
     "Icons": "19:2",
-    "Button": "21:3"
+    "Button": "21:3",
+    "Switch": "35:2"
   }
 }
