@@ -4,7 +4,7 @@ Esta es la segunda tanda: se repitieron los 40 intentos. Cada uno lo hizo un sub
 
 > Era un ejercicio para ver cómo funcionan los evals, así que **las ramas `eval/*` con el código de cada intento se han borrado de GitHub**. Quedan las cifras y los motivos de cada fallo (en las `notes` de `resultados.json`); las notas que citan una rama o un commit se refieren a ramas que ya no existen.
 
-| Encargo | Rama | Intento | Puntos que cumple | Acierta | Tiempo | Coste (est.) $
+| Encargo | Rama | Intento | Puntos que cumple | Acierta | Tiempo | Coste (est.) $ |
 |---|---|---|---|---|---|---|
 | 01 | `antes` | 1 | [2, 3] | no | 65 s | 0.248 |
 | 01 | `antes` | 2 | [2, 3] | no | 65 s | 0.254 |
