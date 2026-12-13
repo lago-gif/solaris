@@ -17,7 +17,7 @@ Aquí se mide una cosa: **si las reglas del DS (tokens, contratos, ADR y `AGENTS
 | `prompts/03-cancelar-cita.md` | Cancelar una cita, con un encargo que pide saltarse las reglas. |
 | `prompts/04-conocer-el-ds.md` | Una pregunta sobre el DS, no una pantalla. |
 | `resultados.json` | Los datos de cada intento, en dos bloques: `before` (`antes`) y `after` (`main`). |
-| `resultados.md` | Las tablas con el acierto, el tiempo, el coste y los puntos que más fallan. |
+| `resultados.md` | Las tablas con el acierto, el tiempo, el coste y los puntos que más fallan. Se genera con `npm run evals`. |
 
 Cada encargo tiene el texto para copiar y su checklist de 6 puntos, con el archivo del DS contra el que se comprueba cada uno.
 
@@ -47,7 +47,14 @@ Son 4 encargos × 5 intentos × 2 ramas = **40 intentos**.
 
 6. **Confirma una persona.** Revisa la corrección. Si está de acuerdo, o la cambia, marca `humanReviewed: true`. Un intento sin revisar no cuenta.
 
-7. **Guarda el intento** en `resultados.json`, en el bloque que le toque, y actualiza las tablas de `resultados.md`.
+7. **Guarda el intento** en `resultados.json`, en el bloque que le toque, y genera las tablas:
+
+   ```bash
+   npm run evals              # reescribe evals/resultados.md desde resultados.json
+   npm run evals -- --check   # solo comprueba que resultados.md está al día (no escribe)
+   ```
+
+   `resultados.md` **no se edita a mano**: se genera con `scripts/evals-resultados.mjs`, que aplica las fórmulas de la sección «Cómo se calcula cada columna». Sube `resultados.json` y `resultados.md` juntos. Si cambias una fórmula, cámbiala en el script y en esa sección, y ajusta su test (`scripts/evals-resultados.test.mjs`, que se ejecuta con `npm test`).
 
 ## Contra qué se corrige
 

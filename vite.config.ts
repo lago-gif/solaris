@@ -25,7 +25,7 @@ export default defineConfig({
   // Tests de lógica (npm test): un archivo *.test.tsx junto a cada componente, en un navegador simulado (jsdom).
   test: {
     environment: 'jsdom',
-    include: ['src/**/*.test.{ts,tsx}'],
+    include: ['src/**/*.test.{ts,tsx}', 'scripts/**/*.test.mjs'],
     setupFiles: ['./src/test/setup.ts'],
   },
 })
