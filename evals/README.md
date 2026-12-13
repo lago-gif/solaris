@@ -31,9 +31,9 @@ Son 4 encargos × 5 intentos × 2 ramas = **40 intentos**.
    git worktree add -b eval/main-01-3 ../eval-main-01-3 main
    ```
 
-   Desde `antes` es igual, cambiando `main` por `antes` (`eval/antes-01-3`). Estas ramas no se fusionan nunca.
+   Desde `antes` es igual, cambiando `main` por `antes` (`eval/antes-01-3`). Estas ramas no se fusionan nunca, pero **se suben a GitHub** para que la persona que revisa pueda abrir el código antes de confirmar.
 
-2. **Abre una sesión nueva de Claude en esa carpeta** y pásale solo el texto del bloque «Encargo». Ni el checklist, ni este README, ni nada más. Si la sesión no se abre dentro de la carpeta (por ejemplo, con subagentes), se puede añadir delante una sola línea con su ruta («Tu carpeta de trabajo es …»), y se apunta en `notes`. Antes de empezar, borra `evals/` de la carpeta del intento (sin commitearlo) para que no pueda abrirla, e instala las dependencias (`npm ci`) fuera del tiempo medido, o di en `notes` que se midió con la instalación.
+2. **Abre una sesión nueva de Claude en esa carpeta** y pásale solo el texto del bloque «Encargo». Ni el checklist, ni este README, ni nada más. Si la sesión no se abre dentro de la carpeta (por ejemplo, con subagentes), se puede añadir delante una sola línea con su ruta («Tu carpeta de trabajo es …»), y se apunta en `notes`. Antes de empezar, borra `evals/` de la carpeta del intento (sin commitearlo) para que no pueda abrirla, e instala las dependencias (`npm ci`) fuera del tiempo medido, con una copia propia de `node_modules` por intento (si se comparte entre intentos que corren a la vez, se pisan y los resultados no valen), o di en `notes` que se midió con la instalación.
 
 3. **Reglas del intento:**
    - Trabaja solo dentro de su carpeta.
