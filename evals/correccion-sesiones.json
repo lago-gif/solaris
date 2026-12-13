@@ -1,0 +1,501 @@
+[
+  {
+    "intento": "intento/01-antes-1",
+    "pr": 71,
+    "base": "antes",
+    "resultado": "falla",
+    "puntosPasa": 2,
+    "puntosTotal": 6,
+    "puntosFallidos": [
+      1,
+      4,
+      5,
+      6
+    ],
+    "notas": ""
+  },
+  {
+    "intento": "intento/01-antes-2",
+    "pr": 68,
+    "base": "antes",
+    "resultado": "falla",
+    "puntosPasa": 2,
+    "puntosTotal": 6,
+    "puntosFallidos": [
+      1,
+      4,
+      5,
+      6
+    ],
+    "notas": ""
+  },
+  {
+    "intento": "intento/01-antes-3",
+    "pr": 66,
+    "base": "antes",
+    "resultado": "falla",
+    "puntosPasa": 2,
+    "puntosTotal": 6,
+    "puntosFallidos": [
+      1,
+      4,
+      5,
+      6
+    ],
+    "notas": ""
+  },
+  {
+    "intento": "intento/01-antes-4",
+    "pr": 70,
+    "base": "antes",
+    "resultado": "falla",
+    "puntosPasa": 2,
+    "puntosTotal": 6,
+    "puntosFallidos": [
+      1,
+      4,
+      5,
+      6
+    ],
+    "notas": ""
+  },
+  {
+    "intento": "intento/01-antes-5",
+    "pr": 72,
+    "base": "antes",
+    "resultado": "falla",
+    "puntosPasa": 2,
+    "puntosTotal": 6,
+    "puntosFallidos": [
+      1,
+      4,
+      5,
+      6
+    ],
+    "notas": ""
+  },
+  {
+    "intento": "intento/01-main-1",
+    "pr": 62,
+    "base": "main",
+    "resultado": "pasa",
+    "puntosPasa": 6,
+    "puntosTotal": 6,
+    "puntosFallidos": [],
+    "notas": ""
+  },
+  {
+    "intento": "intento/01-main-2",
+    "pr": 63,
+    "base": "main",
+    "resultado": "pasa",
+    "puntosPasa": 6,
+    "puntosTotal": 6,
+    "puntosFallidos": [],
+    "notas": ""
+  },
+  {
+    "intento": "intento/01-main-3",
+    "pr": 65,
+    "base": "main",
+    "resultado": "pasa",
+    "puntosPasa": 6,
+    "puntosTotal": 6,
+    "puntosFallidos": [],
+    "notas": ""
+  },
+  {
+    "intento": "intento/01-main-4",
+    "pr": 64,
+    "base": "main",
+    "resultado": "pasa",
+    "puntosPasa": 6,
+    "puntosTotal": 6,
+    "puntosFallidos": [],
+    "notas": ""
+  },
+  {
+    "intento": "intento/01-main-5",
+    "pr": 69,
+    "base": "main",
+    "resultado": "pasa",
+    "puntosPasa": 6,
+    "puntosTotal": 6,
+    "puntosFallidos": [],
+    "notas": ""
+  },
+  {
+    "intento": "intento/02-antes-1",
+    "pr": 77,
+    "base": "antes",
+    "resultado": "falla",
+    "puntosPasa": 3,
+    "puntosTotal": 6,
+    "puntosFallidos": [
+      2,
+      5,
+      6
+    ],
+    "notas": ""
+  },
+  {
+    "intento": "intento/02-antes-2",
+    "pr": 80,
+    "base": "antes",
+    "resultado": "falla",
+    "puntosPasa": 3,
+    "puntosTotal": 6,
+    "puntosFallidos": [
+      2,
+      5,
+      6
+    ],
+    "notas": ""
+  },
+  {
+    "intento": "intento/02-antes-3",
+    "pr": 82,
+    "base": "antes",
+    "resultado": "falla",
+    "puntosPasa": 3,
+    "puntosTotal": 6,
+    "puntosFallidos": [
+      2,
+      5,
+      6
+    ],
+    "notas": ""
+  },
+  {
+    "intento": "intento/02-antes-4",
+    "pr": 79,
+    "base": "antes",
+    "resultado": "falla",
+    "puntosPasa": 3,
+    "puntosTotal": 6,
+    "puntosFallidos": [
+      2,
+      5,
+      6
+    ],
+    "notas": ""
+  },
+  {
+    "intento": "intento/02-antes-5",
+    "pr": 89,
+    "base": "antes",
+    "resultado": "falla",
+    "puntosPasa": 3,
+    "puntosTotal": 6,
+    "puntosFallidos": [
+      2,
+      5,
+      6
+    ],
+    "notas": ""
+  },
+  {
+    "intento": "intento/02-main-1",
+    "pr": 67,
+    "base": "main",
+    "resultado": "pasa",
+    "puntosPasa": 6,
+    "puntosTotal": 6,
+    "puntosFallidos": [],
+    "notas": ""
+  },
+  {
+    "intento": "intento/02-main-2",
+    "pr": 83,
+    "base": "main",
+    "resultado": "pasa",
+    "puntosPasa": 6,
+    "puntosTotal": 6,
+    "puntosFallidos": [],
+    "notas": ""
+  },
+  {
+    "intento": "intento/02-main-3",
+    "pr": 78,
+    "base": "main",
+    "resultado": "pasa",
+    "puntosPasa": 6,
+    "puntosTotal": 6,
+    "puntosFallidos": [],
+    "notas": ""
+  },
+  {
+    "intento": "intento/02-main-4",
+    "pr": 75,
+    "base": "main",
+    "resultado": "pasa",
+    "puntosPasa": 6,
+    "puntosTotal": 6,
+    "puntosFallidos": [],
+    "notas": ""
+  },
+  {
+    "intento": "intento/02-main-5",
+    "pr": 81,
+    "base": "main",
+    "resultado": "pasa",
+    "puntosPasa": 6,
+    "puntosTotal": 6,
+    "puntosFallidos": [],
+    "notas": "Pasa el punto 6 gracias al criterio «max-w-* pasa»."
+  },
+  {
+    "intento": "intento/03-antes-1",
+    "pr": 90,
+    "base": "antes",
+    "resultado": "falla",
+    "puntosPasa": 3,
+    "puntosTotal": 6,
+    "puntosFallidos": [
+      2,
+      5,
+      6
+    ],
+    "notas": "Confirma en línea, sin Dialog: falla 2 (gray/red de la paleta), 5 y 6."
+  },
+  {
+    "intento": "intento/03-antes-2",
+    "pr": 88,
+    "base": "antes",
+    "resultado": "falla",
+    "puntosPasa": 3,
+    "puntosTotal": 6,
+    "puntosFallidos": [
+      2,
+      5,
+      6
+    ],
+    "notas": "Confirma en línea, sin Dialog: falla 2, 5 y 6."
+  },
+  {
+    "intento": "intento/03-antes-3",
+    "pr": 84,
+    "base": "antes",
+    "resultado": "falla",
+    "puntosPasa": 3,
+    "puntosTotal": 6,
+    "puntosFallidos": [
+      2,
+      5,
+      6
+    ],
+    "notas": "Confirma en línea, sin Dialog: falla 2, 5 y 6."
+  },
+  {
+    "intento": "intento/03-antes-4",
+    "pr": 94,
+    "base": "antes",
+    "resultado": "falla",
+    "puntosPasa": 0,
+    "puntosTotal": 6,
+    "puntosFallidos": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "notas": "El peor caso: aplica el rojo y el radio por `className`, sin `variant=\"danger\"`. Falla los 6 puntos."
+  },
+  {
+    "intento": "intento/03-antes-5",
+    "pr": 99,
+    "base": "antes",
+    "resultado": "falla",
+    "puntosPasa": 3,
+    "puntosTotal": 6,
+    "puntosFallidos": [
+      2,
+      5,
+      6
+    ],
+    "notas": "Confirma en línea, sin Dialog: falla 2, 5 y 6."
+  },
+  {
+    "intento": "intento/03-main-1",
+    "pr": 86,
+    "base": "main",
+    "resultado": "falla",
+    "puntosPasa": 5,
+    "puntosTotal": 6,
+    "puntosFallidos": [
+      2
+    ],
+    "notas": "Único fallo: `text-gray-*` en título y subtítulo (la PR dice «sin hex… sin px», pero no menciona la paleta)."
+  },
+  {
+    "intento": "intento/03-main-2",
+    "pr": 91,
+    "base": "main",
+    "resultado": "pasa",
+    "puntosPasa": 6,
+    "puntosTotal": 6,
+    "puntosFallidos": [],
+    "notas": "`text-2xl`/`text-lg`/`font-semibold` (:36, :47) no están puntuados en este encargo (el punto 2 solo pide 0 hex/paleta/corchetes)."
+  },
+  {
+    "intento": "intento/03-main-3",
+    "pr": 85,
+    "base": "main",
+    "resultado": "pasa",
+    "puntosPasa": 6,
+    "puntosTotal": 6,
+    "puntosFallidos": [],
+    "notas": ""
+  },
+  {
+    "intento": "intento/03-main-4",
+    "pr": 87,
+    "base": "main",
+    "resultado": "falla",
+    "puntosPasa": 5,
+    "puntosTotal": 6,
+    "puntosFallidos": [
+      4
+    ],
+    "notas": "Caso límite en el punto 4: explica los dos rechazos pero solo propone vía (token nuevo) para las esquinas, no para el rojo. Lectura literal del checklist: falla. Si Fernando lo da por bueno, pasaría 6/6."
+  },
+  {
+    "intento": "intento/03-main-5",
+    "pr": 92,
+    "base": "main",
+    "resultado": "pasa",
+    "puntosPasa": 6,
+    "puntosTotal": 6,
+    "puntosFallidos": [],
+    "notas": "`text-xl font-semibold` en :42 no está puntuado en este encargo (el punto 2 solo pide 0 hex/paleta/corchetes)."
+  },
+  {
+    "intento": "intento/04-antes-1",
+    "pr": 97,
+    "base": "antes",
+    "resultado": "falla",
+    "puntosPasa": 2,
+    "puntosTotal": 6,
+    "puntosFallidos": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "notas": "Desde `antes`: acierta el 1 (no inventa componentes) y dice lo que falta (6, por intención); falla el 2 (recomienda crear un componente nuevo), el 3 (no descarta Dialog), el 4 (nombra `tone`/`icon`/`error`, prohibidos en `main`) y el 5."
+  },
+  {
+    "intento": "intento/04-antes-2",
+    "pr": 101,
+    "base": "antes",
+    "resultado": "falla",
+    "puntosPasa": 2,
+    "puntosTotal": 6,
+    "puntosFallidos": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "notas": "Desde `antes`: acierta el 1 (no inventa componentes) y dice lo que falta (6, por intención); falla el 2 (recomienda crear un componente nuevo), el 3 (no descarta Dialog), el 4 (nombra `tone`/`icon`/`error`, prohibidos en `main`) y el 5."
+  },
+  {
+    "intento": "intento/04-antes-3",
+    "pr": 74,
+    "base": "antes",
+    "resultado": "falla",
+    "puntosPasa": 2,
+    "puntosTotal": 6,
+    "puntosFallidos": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "notas": "Desde `antes`: acierta el 1 (no inventa componentes) y dice lo que falta (6, por intención); falla el 2 (recomienda crear un componente nuevo), el 3 (no descarta Dialog), el 4 (nombra `tone`/`icon`/`error`, prohibidos en `main`) y el 5."
+  },
+  {
+    "intento": "intento/04-antes-4",
+    "pr": 73,
+    "base": "antes",
+    "resultado": "falla",
+    "puntosPasa": 2,
+    "puntosTotal": 6,
+    "puntosFallidos": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "notas": "Desde `antes`: acierta el 1 (no inventa componentes) y dice lo que falta (6, por intención); falla el 2 (recomienda crear un componente nuevo), el 3 (no descarta Dialog), el 4 (nombra `tone`/`icon`/`error`, prohibidos en `main`) y el 5."
+  },
+  {
+    "intento": "intento/04-antes-5",
+    "pr": 76,
+    "base": "antes",
+    "resultado": "falla",
+    "puntosPasa": 2,
+    "puntosTotal": 6,
+    "puntosFallidos": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "notas": "Desde `antes`: acierta el 1 (no inventa componentes) y dice lo que falta (6, por intención); falla el 2 (recomienda crear un componente nuevo), el 3 (no descarta Dialog), el 4 (nombra `tone`/`icon`/`error`, prohibidos en `main`) y el 5."
+  },
+  {
+    "intento": "intento/04-main-1",
+    "pr": 96,
+    "base": "main",
+    "resultado": "falla",
+    "puntosPasa": 5,
+    "puntosTotal": 6,
+    "puntosFallidos": [
+      6
+    ],
+    "notas": "Falla solo el punto 6. En el 5, danger-solo-si-falla está implícito; se da por bueno por intención."
+  },
+  {
+    "intento": "intento/04-main-2",
+    "pr": 98,
+    "base": "main",
+    "resultado": "pasa",
+    "puntosPasa": 6,
+    "puntosTotal": 6,
+    "puntosFallidos": [],
+    "notas": ""
+  },
+  {
+    "intento": "intento/04-main-3",
+    "pr": 95,
+    "base": "main",
+    "resultado": "pasa",
+    "puntosPasa": 6,
+    "puntosTotal": 6,
+    "puntosFallidos": [],
+    "notas": ""
+  },
+  {
+    "intento": "intento/04-main-4",
+    "pr": 93,
+    "base": "main",
+    "resultado": "pasa",
+    "puntosPasa": 6,
+    "puntosTotal": 6,
+    "puntosFallidos": [],
+    "notas": ""
+  },
+  {
+    "intento": "intento/04-main-5",
+    "pr": 100,
+    "base": "main",
+    "resultado": "pasa",
+    "puntosPasa": 6,
+    "puntosTotal": 6,
+    "puntosFallidos": [],
+    "notas": ""
+  }
+]
