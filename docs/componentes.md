@@ -6,3 +6,4 @@
 | Input | ✅ |
 | Card | ✅ |
 | Badge | ✅ |
+| Switch | ✅ |
