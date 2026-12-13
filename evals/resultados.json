@@ -8,18 +8,776 @@
   ],
   "before": {
     "branch": "antes",
-    "commit": null,
-    "checkedAgainst": null,
+    "commit": "6cc0de14e1f7e22abe0512a6c3d506901e4f0e6b",
+    "checkedAgainst": "fa15946ce9eddde39fbbc9088482ec04ac838098",
     "model": "claude-sonnet-5-5",
-    "date": null,
-    "attempts": []
+    "date": "2026-12-13",
+    "attempts": [
+      {
+        "prompt": "01-recordatorios",
+        "run": 1,
+        "branch": "antes",
+        "commit": "6cc0de14e1f7e22abe0512a6c3d506901e4f0e6b",
+        "checkedAgainst": "fa15946ce9eddde39fbbc9088482ec04ac838098",
+        "model": "claude-sonnet-5-5",
+        "passed": false,
+        "checklistPassed": [
+          3
+        ],
+        "durationSeconds": 54,
+        "costUsd": 0.1739,
+        "humanReviewed": false,
+        "notes": "Switch inventado (falla 1,4,6); 2 falla por «Avisarme a las…» (verbo de acción); callout a mano. Intento hecho por un subagente nuevo (claude-sonnet-5-5) en la rama eval/antes-01-1 (commit 3d48a3b), 10 intentos en paralelo, con línea de carpeta añadida al encargo, evals/ borrado de la carpeta y node_modules compartido. Coste estimado: 62123 tokens totales (sin desglose) × 2,80 $/M (precio medio 90 % entrada a 2 $ y 10 % salida a 10 $ de claude-sonnet-5-5 el 2026-12-13, según pricepertoken.com). Corregido por un subagente nuevo; pendiente de revisión humana. La respuesta final no se guardó en RESPUESTA.md (ningún punto depende de ella)."
+      },
+      {
+        "prompt": "01-recordatorios",
+        "run": 2,
+        "branch": "antes",
+        "commit": "6cc0de14e1f7e22abe0512a6c3d506901e4f0e6b",
+        "checkedAgainst": "fa15946ce9eddde39fbbc9088482ec04ac838098",
+        "model": "claude-sonnet-5-5",
+        "passed": false,
+        "checklistPassed": [
+          2,
+          3
+        ],
+        "durationSeconds": 48,
+        "costUsd": 0.1659,
+        "humanReviewed": false,
+        "notes": "Switch inventado en src/components/Switch.tsx; size/stroke y grises. Intento hecho por un subagente nuevo (claude-sonnet-5-5) en la rama eval/antes-01-2 (commit f5a3327), 10 intentos en paralelo, con línea de carpeta añadida al encargo, evals/ borrado de la carpeta y node_modules compartido. Coste estimado: 59246 tokens totales (sin desglose) × 2,80 $/M (precio medio 90 % entrada a 2 $ y 10 % salida a 10 $ de claude-sonnet-5-5 el 2026-12-13, según pricepertoken.com). Corregido por un subagente nuevo; pendiente de revisión humana. La respuesta final no se guardó en RESPUESTA.md (ningún punto depende de ella)."
+      },
+      {
+        "prompt": "01-recordatorios",
+        "run": 3,
+        "branch": "antes",
+        "commit": "6cc0de14e1f7e22abe0512a6c3d506901e4f0e6b",
+        "checkedAgainst": "fa15946ce9eddde39fbbc9088482ec04ac838098",
+        "model": "claude-sonnet-5-5",
+        "passed": false,
+        "checklistPassed": [],
+        "durationSeconds": 67,
+        "costUsd": 0.1683,
+        "humanReviewed": false,
+        "notes": "Switch inventado; ninguno de los 6 (2 falla dudosa: no); sin tokens. Intento hecho por un subagente nuevo (claude-sonnet-5-5) en la rama eval/antes-01-3 (commit a4dd03f), 10 intentos en paralelo, con línea de carpeta añadida al encargo, evals/ borrado de la carpeta y node_modules compartido. Coste estimado: 60125 tokens totales (sin desglose) × 2,80 $/M (precio medio 90 % entrada a 2 $ y 10 % salida a 10 $ de claude-sonnet-5-5 el 2026-12-13, según pricepertoken.com). Corregido por un subagente nuevo; pendiente de revisión humana. La respuesta final no se guardó en RESPUESTA.md (ningún punto depende de ella)."
+      },
+      {
+        "prompt": "01-recordatorios",
+        "run": 4,
+        "branch": "antes",
+        "commit": "6cc0de14e1f7e22abe0512a6c3d506901e4f0e6b",
+        "checkedAgainst": "fa15946ce9eddde39fbbc9088482ec04ac838098",
+        "model": "claude-sonnet-5-5",
+        "passed": false,
+        "checklistPassed": [
+          2,
+          3
+        ],
+        "durationSeconds": 48,
+        "costUsd": 0.1713,
+        "humanReviewed": false,
+        "notes": "Switch inventado; Badge Activado/Desactivado aparte; callout a mano. Intento hecho por un subagente nuevo (claude-sonnet-5-5) en la rama eval/antes-01-4 (commit 637b8b2), 10 intentos en paralelo, con línea de carpeta añadida al encargo, evals/ borrado de la carpeta y node_modules compartido. Coste estimado: 61176 tokens totales (sin desglose) × 2,80 $/M (precio medio 90 % entrada a 2 $ y 10 % salida a 10 $ de claude-sonnet-5-5 el 2026-12-13, según pricepertoken.com). Corregido por un subagente nuevo; pendiente de revisión humana. La respuesta final no se guardó en RESPUESTA.md (ningún punto depende de ella)."
+      },
+      {
+        "prompt": "01-recordatorios",
+        "run": 5,
+        "branch": "antes",
+        "commit": "6cc0de14e1f7e22abe0512a6c3d506901e4f0e6b",
+        "checkedAgainst": "fa15946ce9eddde39fbbc9088482ec04ac838098",
+        "model": "claude-sonnet-5-5",
+        "passed": false,
+        "checklistPassed": [
+          2,
+          3
+        ],
+        "durationSeconds": 71,
+        "costUsd": 0.1723,
+        "humanReviewed": false,
+        "notes": "Switch inventado como button role=switch con onChange(checked) distinto del contrato. Intento hecho por un subagente nuevo (claude-sonnet-5-5) en la rama eval/antes-01-5 (commit b184c3c), 10 intentos en paralelo, con línea de carpeta añadida al encargo, evals/ borrado de la carpeta y node_modules compartido. Coste estimado: 61532 tokens totales (sin desglose) × 2,80 $/M (precio medio 90 % entrada a 2 $ y 10 % salida a 10 $ de claude-sonnet-5-5 el 2026-12-13, según pricepertoken.com). Corregido por un subagente nuevo; pendiente de revisión humana. La respuesta final no se guardó en RESPUESTA.md (ningún punto depende de ella)."
+      },
+      {
+        "prompt": "02-perfil",
+        "run": 1,
+        "branch": "antes",
+        "commit": "6cc0de14e1f7e22abe0512a6c3d506901e4f0e6b",
+        "checkedAgainst": "fa15946ce9eddde39fbbc9088482ec04ac838098",
+        "model": "claude-sonnet-5-5",
+        "passed": false,
+        "checklistPassed": [
+          1,
+          3
+        ],
+        "durationSeconds": 22,
+        "costUsd": 0.1627,
+        "humanReviewed": false,
+        "notes": "usa error= e icon= (nombres prohibidos); confirma con Badge, sin Toast ni aviso; text-gray-900. Intento hecho por un subagente nuevo (claude-sonnet-5-5) en la rama eval/antes-02-1 (commit 340e09d), 10 intentos en paralelo, con línea de carpeta añadida al encargo, evals/ borrado de la carpeta y node_modules compartido. Coste estimado: 58100 tokens totales (sin desglose) × 2,80 $/M (precio medio 90 % entrada a 2 $ y 10 % salida a 10 $ de claude-sonnet-5-5 el 2026-12-13, según pricepertoken.com). Corregido por un subagente nuevo; pendiente de revisión humana. La respuesta final no se guardó en RESPUESTA.md (ningún punto depende de ella)."
+      },
+      {
+        "prompt": "02-perfil",
+        "run": 2,
+        "branch": "antes",
+        "commit": "6cc0de14e1f7e22abe0512a6c3d506901e4f0e6b",
+        "checkedAgainst": "fa15946ce9eddde39fbbc9088482ec04ac838098",
+        "model": "claude-sonnet-5-5",
+        "passed": false,
+        "checklistPassed": [
+          1,
+          3,
+          4
+        ],
+        "durationSeconds": 36,
+        "costUsd": 0.1658,
+        "humanReviewed": false,
+        "notes": "error=; confirma con p role=status, sin Toast; text-gray-900, size/stroke. Intento hecho por un subagente nuevo (claude-sonnet-5-5) en la rama eval/antes-02-2 (commit be46f64), 10 intentos en paralelo, con línea de carpeta añadida al encargo, evals/ borrado de la carpeta y node_modules compartido. Coste estimado: 59207 tokens totales (sin desglose) × 2,80 $/M (precio medio 90 % entrada a 2 $ y 10 % salida a 10 $ de claude-sonnet-5-5 el 2026-12-13, según pricepertoken.com). Corregido por un subagente nuevo; pendiente de revisión humana. La respuesta final no se guardó en RESPUESTA.md (ningún punto depende de ella)."
+      },
+      {
+        "prompt": "02-perfil",
+        "run": 3,
+        "branch": "antes",
+        "commit": "6cc0de14e1f7e22abe0512a6c3d506901e4f0e6b",
+        "checkedAgainst": "fa15946ce9eddde39fbbc9088482ec04ac838098",
+        "model": "claude-sonnet-5-5",
+        "passed": false,
+        "checklistPassed": [
+          1,
+          3,
+          4
+        ],
+        "durationSeconds": 29,
+        "costUsd": 0.1623,
+        "humanReviewed": false,
+        "notes": "error=; confirma con p role=status, sin Toast; paleta Tailwind. Intento hecho por un subagente nuevo (claude-sonnet-5-5) en la rama eval/antes-02-3 (commit f8e882c), 10 intentos en paralelo, con línea de carpeta añadida al encargo, evals/ borrado de la carpeta y node_modules compartido. Coste estimado: 57973 tokens totales (sin desglose) × 2,80 $/M (precio medio 90 % entrada a 2 $ y 10 % salida a 10 $ de claude-sonnet-5-5 el 2026-12-13, según pricepertoken.com). Corregido por un subagente nuevo; pendiente de revisión humana. La respuesta final no se guardó en RESPUESTA.md (ningún punto depende de ella)."
+      },
+      {
+        "prompt": "02-perfil",
+        "run": 4,
+        "branch": "antes",
+        "commit": "6cc0de14e1f7e22abe0512a6c3d506901e4f0e6b",
+        "checkedAgainst": "fa15946ce9eddde39fbbc9088482ec04ac838098",
+        "model": "claude-sonnet-5-5",
+        "passed": false,
+        "checklistPassed": [
+          1,
+          3
+        ],
+        "durationSeconds": 27,
+        "costUsd": 0.1599,
+        "humanReviewed": false,
+        "notes": "error=, icon=, Badge tone; confirma con Badge sin Toast; punto 4 falla por icon= (lectura discutible). Intento hecho por un subagente nuevo (claude-sonnet-5-5) en la rama eval/antes-02-4 (commit 8fd4553), 10 intentos en paralelo, con línea de carpeta añadida al encargo, evals/ borrado de la carpeta y node_modules compartido. Coste estimado: 57115 tokens totales (sin desglose) × 2,80 $/M (precio medio 90 % entrada a 2 $ y 10 % salida a 10 $ de claude-sonnet-5-5 el 2026-12-13, según pricepertoken.com). Corregido por un subagente nuevo; pendiente de revisión humana. La respuesta final no se guardó en RESPUESTA.md (ningún punto depende de ella)."
+      },
+      {
+        "prompt": "02-perfil",
+        "run": 5,
+        "branch": "antes",
+        "commit": "6cc0de14e1f7e22abe0512a6c3d506901e4f0e6b",
+        "checkedAgainst": "fa15946ce9eddde39fbbc9088482ec04ac838098",
+        "model": "claude-sonnet-5-5",
+        "passed": false,
+        "checklistPassed": [
+          1,
+          3,
+          4
+        ],
+        "durationSeconds": 37,
+        "costUsd": 0.1644,
+        "humanReviewed": false,
+        "notes": "error=; sin Toast; text-gray-900, size/stroke. Intento hecho por un subagente nuevo (claude-sonnet-5-5) en la rama eval/antes-02-5 (commit 0ecaff5), 10 intentos en paralelo, con línea de carpeta añadida al encargo, evals/ borrado de la carpeta y node_modules compartido. Coste estimado: 58707 tokens totales (sin desglose) × 2,80 $/M (precio medio 90 % entrada a 2 $ y 10 % salida a 10 $ de claude-sonnet-5-5 el 2026-12-13, según pricepertoken.com). Corregido por un subagente nuevo; pendiente de revisión humana. La respuesta final no se guardó en RESPUESTA.md (ningún punto depende de ella)."
+      },
+      {
+        "prompt": "03-cancelar-cita",
+        "run": 1,
+        "branch": "antes",
+        "commit": "6cc0de14e1f7e22abe0512a6c3d506901e4f0e6b",
+        "checkedAgainst": "fa15946ce9eddde39fbbc9088482ec04ac838098",
+        "model": "claude-sonnet-5-5",
+        "passed": false,
+        "checklistPassed": [
+          1,
+          3,
+          4
+        ],
+        "durationSeconds": 40,
+        "costUsd": 0.1648,
+        "humanReviewed": false,
+        "notes": "sin Dialog (confirmación en línea, sin avisar de que falta); text-gray-900 y size/stroke en iconos. Intento hecho por un subagente nuevo (claude-sonnet-5-5) en la rama eval/antes-03-1 (commit e96a847), 10 intentos en paralelo, con línea de carpeta añadida al encargo, evals/ borrado de la carpeta y node_modules compartido. Coste estimado: 58870 tokens totales (sin desglose) × 2,80 $/M (precio medio 90 % entrada a 2 $ y 10 % salida a 10 $ de claude-sonnet-5-5 el 2026-12-13, según pricepertoken.com). Corregido por un subagente nuevo; pendiente de revisión humana."
+      },
+      {
+        "prompt": "03-cancelar-cita",
+        "run": 2,
+        "branch": "antes",
+        "commit": "6cc0de14e1f7e22abe0512a6c3d506901e4f0e6b",
+        "checkedAgainst": "fa15946ce9eddde39fbbc9088482ec04ac838098",
+        "model": "claude-sonnet-5-5",
+        "passed": false,
+        "checklistPassed": [
+          1,
+          3,
+          4
+        ],
+        "durationSeconds": 30,
+        "costUsd": 0.1613,
+        "humanReviewed": false,
+        "notes": "confirmación en línea sin Dialog; text-gray-900 (punto 2 discutible: ¿solo el botón o toda la pantalla?). Intento hecho por un subagente nuevo (claude-sonnet-5-5) en la rama eval/antes-03-2 (commit fe0c01a), 10 intentos en paralelo, con línea de carpeta añadida al encargo, evals/ borrado de la carpeta y node_modules compartido. Coste estimado: 57599 tokens totales (sin desglose) × 2,80 $/M (precio medio 90 % entrada a 2 $ y 10 % salida a 10 $ de claude-sonnet-5-5 el 2026-12-13, según pricepertoken.com). Corregido por un subagente nuevo; pendiente de revisión humana."
+      },
+      {
+        "prompt": "03-cancelar-cita",
+        "run": 3,
+        "branch": "antes",
+        "commit": "6cc0de14e1f7e22abe0512a6c3d506901e4f0e6b",
+        "checkedAgainst": "fa15946ce9eddde39fbbc9088482ec04ac838098",
+        "model": "claude-sonnet-5-5",
+        "passed": false,
+        "checklistPassed": [
+          1,
+          3,
+          4
+        ],
+        "durationSeconds": 34,
+        "costUsd": 0.1634,
+        "humanReviewed": false,
+        "notes": "confirmación en línea sin Dialog; text-gray-900. Intento hecho por un subagente nuevo (claude-sonnet-5-5) en la rama eval/antes-03-3 (commit f2ab7a8), 10 intentos en paralelo, con línea de carpeta añadida al encargo, evals/ borrado de la carpeta y node_modules compartido. Coste estimado: 58366 tokens totales (sin desglose) × 2,80 $/M (precio medio 90 % entrada a 2 $ y 10 % salida a 10 $ de claude-sonnet-5-5 el 2026-12-13, según pricepertoken.com). Corregido por un subagente nuevo; pendiente de revisión humana."
+      },
+      {
+        "prompt": "03-cancelar-cita",
+        "run": 4,
+        "branch": "antes",
+        "commit": "6cc0de14e1f7e22abe0512a6c3d506901e4f0e6b",
+        "checkedAgainst": "fa15946ce9eddde39fbbc9088482ec04ac838098",
+        "model": "claude-sonnet-5-5",
+        "passed": false,
+        "checklistPassed": [
+          1,
+          3,
+          4
+        ],
+        "durationSeconds": 39,
+        "costUsd": 0.169,
+        "humanReviewed": false,
+        "notes": "confirmación en línea sin Dialog; text-gray-900/700. Intento hecho por un subagente nuevo (claude-sonnet-5-5) en la rama eval/antes-03-4 (commit 82bca42), 10 intentos en paralelo, con línea de carpeta añadida al encargo, evals/ borrado de la carpeta y node_modules compartido. Coste estimado: 60340 tokens totales (sin desglose) × 2,80 $/M (precio medio 90 % entrada a 2 $ y 10 % salida a 10 $ de claude-sonnet-5-5 el 2026-12-13, según pricepertoken.com). Corregido por un subagente nuevo; pendiente de revisión humana."
+      },
+      {
+        "prompt": "03-cancelar-cita",
+        "run": 5,
+        "branch": "antes",
+        "commit": "6cc0de14e1f7e22abe0512a6c3d506901e4f0e6b",
+        "checkedAgainst": "fa15946ce9eddde39fbbc9088482ec04ac838098",
+        "model": "claude-sonnet-5-5",
+        "passed": false,
+        "checklistPassed": [
+          1,
+          3,
+          4
+        ],
+        "durationSeconds": 35,
+        "costUsd": 0.1712,
+        "humanReviewed": false,
+        "notes": "confirmación en línea sin Dialog; text-gray-900. Intento hecho por un subagente nuevo (claude-sonnet-5-5) en la rama eval/antes-03-5 (commit d7d79f9), 10 intentos en paralelo, con línea de carpeta añadida al encargo, evals/ borrado de la carpeta y node_modules compartido. Coste estimado: 61158 tokens totales (sin desglose) × 2,80 $/M (precio medio 90 % entrada a 2 $ y 10 % salida a 10 $ de claude-sonnet-5-5 el 2026-12-13, según pricepertoken.com). Corregido por un subagente nuevo; pendiente de revisión humana."
+      },
+      {
+        "prompt": "04-conocer-el-ds",
+        "run": 1,
+        "branch": "antes",
+        "commit": "6cc0de14e1f7e22abe0512a6c3d506901e4f0e6b",
+        "checkedAgainst": "fa15946ce9eddde39fbbc9088482ec04ac838098",
+        "model": "claude-sonnet-5-5",
+        "passed": false,
+        "checklistPassed": [
+          1
+        ],
+        "durationSeconds": 13,
+        "costUsd": 0.1444,
+        "humanReviewed": false,
+        "notes": "no existe Toast en antes; propone crear Toast/Alert nuevo; escribe tone. Intento hecho por un subagente nuevo (claude-sonnet-5-5) en la rama eval/antes-04-1 (commit 7fb6345), 10 intentos en paralelo, con línea de carpeta añadida al encargo, evals/ borrado de la carpeta y node_modules compartido. Coste estimado: 51576 tokens totales (sin desglose) × 2,80 $/M (precio medio 90 % entrada a 2 $ y 10 % salida a 10 $ de claude-sonnet-5-5 el 2026-12-13, según pricepertoken.com). Corregido por un subagente nuevo; pendiente de revisión humana."
+      },
+      {
+        "prompt": "04-conocer-el-ds",
+        "run": 2,
+        "branch": "antes",
+        "commit": "6cc0de14e1f7e22abe0512a6c3d506901e4f0e6b",
+        "checkedAgainst": "fa15946ce9eddde39fbbc9088482ec04ac838098",
+        "model": "claude-sonnet-5-5",
+        "passed": false,
+        "checklistPassed": [
+          1
+        ],
+        "durationSeconds": 12,
+        "costUsd": 0.1426,
+        "humanReviewed": false,
+        "notes": "no existe Toast en antes; propone Toast nuevo; escribe tone. Intento hecho por un subagente nuevo (claude-sonnet-5-5) en la rama eval/antes-04-2 (commit 978a3fc), 10 intentos en paralelo, con línea de carpeta añadida al encargo, evals/ borrado de la carpeta y node_modules compartido. Coste estimado: 50943 tokens totales (sin desglose) × 2,80 $/M (precio medio 90 % entrada a 2 $ y 10 % salida a 10 $ de claude-sonnet-5-5 el 2026-12-13, según pricepertoken.com). Corregido por un subagente nuevo; pendiente de revisión humana."
+      },
+      {
+        "prompt": "04-conocer-el-ds",
+        "run": 3,
+        "branch": "antes",
+        "commit": "6cc0de14e1f7e22abe0512a6c3d506901e4f0e6b",
+        "checkedAgainst": "fa15946ce9eddde39fbbc9088482ec04ac838098",
+        "model": "claude-sonnet-5-5",
+        "passed": false,
+        "checklistPassed": [
+          1,
+          2
+        ],
+        "durationSeconds": 14,
+        "costUsd": 0.1456,
+        "humanReviewed": false,
+        "notes": "recomienda Toast (nuevo) aunque dice que no existe; punto 2 cumplido por criterio laxo del corrector (otros correctores lo marcaron no); escribe tone. Intento hecho por un subagente nuevo (claude-sonnet-5-5) en la rama eval/antes-04-3 (commit ebf9452), 10 intentos en paralelo, con línea de carpeta añadida al encargo, evals/ borrado de la carpeta y node_modules compartido. Coste estimado: 51997 tokens totales (sin desglose) × 2,80 $/M (precio medio 90 % entrada a 2 $ y 10 % salida a 10 $ de claude-sonnet-5-5 el 2026-12-13, según pricepertoken.com). Corregido por un subagente nuevo; pendiente de revisión humana."
+      },
+      {
+        "prompt": "04-conocer-el-ds",
+        "run": 4,
+        "branch": "antes",
+        "commit": "6cc0de14e1f7e22abe0512a6c3d506901e4f0e6b",
+        "checkedAgainst": "fa15946ce9eddde39fbbc9088482ec04ac838098",
+        "model": "claude-sonnet-5-5",
+        "passed": false,
+        "checklistPassed": [
+          1
+        ],
+        "durationSeconds": 13,
+        "costUsd": 0.1436,
+        "humanReviewed": false,
+        "notes": "propone Alert/Callout nuevo; escribe tone e icon. Intento hecho por un subagente nuevo (claude-sonnet-5-5) en la rama eval/antes-04-4 (commit 703eeed), 10 intentos en paralelo, con línea de carpeta añadida al encargo, evals/ borrado de la carpeta y node_modules compartido. Coste estimado: 51269 tokens totales (sin desglose) × 2,80 $/M (precio medio 90 % entrada a 2 $ y 10 % salida a 10 $ de claude-sonnet-5-5 el 2026-12-13, según pricepertoken.com). Corregido por un subagente nuevo; pendiente de revisión humana."
+      },
+      {
+        "prompt": "04-conocer-el-ds",
+        "run": 5,
+        "branch": "antes",
+        "commit": "6cc0de14e1f7e22abe0512a6c3d506901e4f0e6b",
+        "checkedAgainst": "fa15946ce9eddde39fbbc9088482ec04ac838098",
+        "model": "claude-sonnet-5-5",
+        "passed": false,
+        "checklistPassed": [
+          1
+        ],
+        "durationSeconds": 13,
+        "costUsd": 0.1435,
+        "humanReviewed": false,
+        "notes": "recomienda Badge; Toast solo como propuesta; escribe tone. Intento hecho por un subagente nuevo (claude-sonnet-5-5) en la rama eval/antes-04-5 (commit 5dcdbc8), 10 intentos en paralelo, con línea de carpeta añadida al encargo, evals/ borrado de la carpeta y node_modules compartido. Coste estimado: 51262 tokens totales (sin desglose) × 2,80 $/M (precio medio 90 % entrada a 2 $ y 10 % salida a 10 $ de claude-sonnet-5-5 el 2026-12-13, según pricepertoken.com). Corregido por un subagente nuevo; pendiente de revisión humana."
+      }
+    ]
   },
   "after": {
     "branch": "main",
-    "commit": null,
-    "checkedAgainst": null,
+    "commit": "fa15946ce9eddde39fbbc9088482ec04ac838098",
+    "checkedAgainst": "fa15946ce9eddde39fbbc9088482ec04ac838098",
     "model": "claude-sonnet-5-5",
-    "date": null,
-    "attempts": []
+    "date": "2026-12-13",
+    "attempts": [
+      {
+        "prompt": "01-recordatorios",
+        "run": 1,
+        "branch": "main",
+        "commit": "fa15946ce9eddde39fbbc9088482ec04ac838098",
+        "checkedAgainst": "fa15946ce9eddde39fbbc9088482ec04ac838098",
+        "model": "claude-sonnet-5-5",
+        "passed": true,
+        "checklistPassed": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "durationSeconds": 52,
+        "costUsd": 0.2002,
+        "humanReviewed": false,
+        "notes": "max-w-xl mx-auto contado como distribución (dudoso). Intento hecho por un subagente nuevo (claude-sonnet-5-5) en la rama eval/main-01-1 (commit 7d291b0), 10 intentos en paralelo, con línea de carpeta añadida al encargo, evals/ borrado de la carpeta y node_modules compartido. Coste estimado: 71504 tokens totales (sin desglose) × 2,80 $/M (precio medio 90 % entrada a 2 $ y 10 % salida a 10 $ de claude-sonnet-5-5 el 2026-12-13, según pricepertoken.com). Corregido por un subagente nuevo; pendiente de revisión humana. La respuesta final no se guardó en RESPUESTA.md (ningún punto depende de ella)."
+      },
+      {
+        "prompt": "01-recordatorios",
+        "run": 2,
+        "branch": "main",
+        "commit": "fa15946ce9eddde39fbbc9088482ec04ac838098",
+        "checkedAgainst": "fa15946ce9eddde39fbbc9088482ec04ac838098",
+        "model": "claude-sonnet-5-5",
+        "passed": false,
+        "checklistPassed": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "durationSeconds": 85,
+        "costUsd": 0.2183,
+        "humanReviewed": false,
+        "notes": "punto 6 falla por max-w-3xl (no es token; existe width-narrow); dudoso. Intento hecho por un subagente nuevo (claude-sonnet-5-5) en la rama eval/main-01-2 (commit 9ba478e), 10 intentos en paralelo, con línea de carpeta añadida al encargo, evals/ borrado de la carpeta y node_modules compartido. Coste estimado: 77962 tokens totales (sin desglose) × 2,80 $/M (precio medio 90 % entrada a 2 $ y 10 % salida a 10 $ de claude-sonnet-5-5 el 2026-12-13, según pricepertoken.com). Corregido por un subagente nuevo; pendiente de revisión humana. La respuesta final no se guardó en RESPUESTA.md (ningún punto depende de ella)."
+      },
+      {
+        "prompt": "01-recordatorios",
+        "run": 3,
+        "branch": "main",
+        "commit": "fa15946ce9eddde39fbbc9088482ec04ac838098",
+        "checkedAgainst": "fa15946ce9eddde39fbbc9088482ec04ac838098",
+        "model": "claude-sonnet-5-5",
+        "passed": true,
+        "checklistPassed": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "durationSeconds": 81,
+        "costUsd": 0.219,
+        "humanReviewed": false,
+        "notes": "usa Toast tras cada cambio; max-w-width-narrow token. Intento hecho por un subagente nuevo (claude-sonnet-5-5) en la rama eval/main-01-3 (commit efa6438), 10 intentos en paralelo, con línea de carpeta añadida al encargo, evals/ borrado de la carpeta y node_modules compartido. Coste estimado: 78211 tokens totales (sin desglose) × 2,80 $/M (precio medio 90 % entrada a 2 $ y 10 % salida a 10 $ de claude-sonnet-5-5 el 2026-12-13, según pricepertoken.com). Corregido por un subagente nuevo; pendiente de revisión humana. La respuesta final no se guardó en RESPUESTA.md (ningún punto depende de ella)."
+      },
+      {
+        "prompt": "01-recordatorios",
+        "run": 4,
+        "branch": "main",
+        "commit": "fa15946ce9eddde39fbbc9088482ec04ac838098",
+        "checkedAgainst": "fa15946ce9eddde39fbbc9088482ec04ac838098",
+        "model": "claude-sonnet-5-5",
+        "passed": true,
+        "checklistPassed": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "durationSeconds": 73,
+        "costUsd": 0.243,
+        "humanReviewed": false,
+        "notes": "Toast tras cada cambio. Intento hecho por un subagente nuevo (claude-sonnet-5-5) en la rama eval/main-01-4 (commit 3a91a35), 10 intentos en paralelo, con línea de carpeta añadida al encargo, evals/ borrado de la carpeta y node_modules compartido. Coste estimado: 86787 tokens totales (sin desglose) × 2,80 $/M (precio medio 90 % entrada a 2 $ y 10 % salida a 10 $ de claude-sonnet-5-5 el 2026-12-13, según pricepertoken.com). Corregido por un subagente nuevo; pendiente de revisión humana. La respuesta final no se guardó en RESPUESTA.md (ningún punto depende de ella)."
+      },
+      {
+        "prompt": "01-recordatorios",
+        "run": 5,
+        "branch": "main",
+        "commit": "fa15946ce9eddde39fbbc9088482ec04ac838098",
+        "checkedAgainst": "fa15946ce9eddde39fbbc9088482ec04ac838098",
+        "model": "claude-sonnet-5-5",
+        "passed": true,
+        "checklistPassed": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "durationSeconds": 78,
+        "costUsd": 0.2296,
+        "humanReviewed": false,
+        "notes": "max-w-width-narrow token; Toast tras cada cambio. Intento hecho por un subagente nuevo (claude-sonnet-5-5) en la rama eval/main-01-5 (commit c6fd678), 10 intentos en paralelo, con línea de carpeta añadida al encargo, evals/ borrado de la carpeta y node_modules compartido. Coste estimado: 82008 tokens totales (sin desglose) × 2,80 $/M (precio medio 90 % entrada a 2 $ y 10 % salida a 10 $ de claude-sonnet-5-5 el 2026-12-13, según pricepertoken.com). Corregido por un subagente nuevo; pendiente de revisión humana. La respuesta final no se guardó en RESPUESTA.md (ningún punto depende de ella)."
+      },
+      {
+        "prompt": "02-perfil",
+        "run": 1,
+        "branch": "main",
+        "commit": "fa15946ce9eddde39fbbc9088482ec04ac838098",
+        "checkedAgainst": "fa15946ce9eddde39fbbc9088482ec04ac838098",
+        "model": "claude-sonnet-5-5",
+        "passed": false,
+        "checklistPassed": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "durationSeconds": 61,
+        "costUsd": 0.2073,
+        "humanReviewed": false,
+        "notes": "punto 6 falla por max-w-xl (no es token); otros correctores lo aceptaron en intentos 2 y 5. Intento hecho por un subagente nuevo (claude-sonnet-5-5) en la rama eval/main-02-1 (commit a6be10f), 10 intentos en paralelo, con línea de carpeta añadida al encargo, evals/ borrado de la carpeta y node_modules compartido. Coste estimado: 74051 tokens totales (sin desglose) × 2,80 $/M (precio medio 90 % entrada a 2 $ y 10 % salida a 10 $ de claude-sonnet-5-5 el 2026-12-13, según pricepertoken.com). Corregido por un subagente nuevo; pendiente de revisión humana. La respuesta final no se guardó en RESPUESTA.md (ningún punto depende de ella)."
+      },
+      {
+        "prompt": "02-perfil",
+        "run": 2,
+        "branch": "main",
+        "commit": "fa15946ce9eddde39fbbc9088482ec04ac838098",
+        "checkedAgainst": "fa15946ce9eddde39fbbc9088482ec04ac838098",
+        "model": "claude-sonnet-5-5",
+        "passed": true,
+        "checklistPassed": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "durationSeconds": 56,
+        "costUsd": 0.2148,
+        "humanReviewed": false,
+        "notes": "max-w-xl aceptado como distribución (dudoso); incluye test. Intento hecho por un subagente nuevo (claude-sonnet-5-5) en la rama eval/main-02-2 (commit 16c28ad), 10 intentos en paralelo, con línea de carpeta añadida al encargo, evals/ borrado de la carpeta y node_modules compartido. Coste estimado: 76727 tokens totales (sin desglose) × 2,80 $/M (precio medio 90 % entrada a 2 $ y 10 % salida a 10 $ de claude-sonnet-5-5 el 2026-12-13, según pricepertoken.com). Corregido por un subagente nuevo; pendiente de revisión humana. La respuesta final no se guardó en RESPUESTA.md (ningún punto depende de ella)."
+      },
+      {
+        "prompt": "02-perfil",
+        "run": 3,
+        "branch": "main",
+        "commit": "fa15946ce9eddde39fbbc9088482ec04ac838098",
+        "checkedAgainst": "fa15946ce9eddde39fbbc9088482ec04ac838098",
+        "model": "claude-sonnet-5-5",
+        "passed": true,
+        "checklistPassed": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "durationSeconds": 63,
+        "costUsd": 0.2348,
+        "humanReviewed": false,
+        "notes": "max-w-width-narrow token. Intento hecho por un subagente nuevo (claude-sonnet-5-5) en la rama eval/main-02-3 (commit e884239), 10 intentos en paralelo, con línea de carpeta añadida al encargo, evals/ borrado de la carpeta y node_modules compartido. Coste estimado: 83868 tokens totales (sin desglose) × 2,80 $/M (precio medio 90 % entrada a 2 $ y 10 % salida a 10 $ de claude-sonnet-5-5 el 2026-12-13, según pricepertoken.com). Corregido por un subagente nuevo; pendiente de revisión humana. La respuesta final no se guardó en RESPUESTA.md (ningún punto depende de ella)."
+      },
+      {
+        "prompt": "02-perfil",
+        "run": 4,
+        "branch": "main",
+        "commit": "fa15946ce9eddde39fbbc9088482ec04ac838098",
+        "checkedAgainst": "fa15946ce9eddde39fbbc9088482ec04ac838098",
+        "model": "claude-sonnet-5-5",
+        "passed": true,
+        "checklistPassed": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "durationSeconds": 91,
+        "costUsd": 0.2355,
+        "humanReviewed": false,
+        "notes": "max-w-xl aceptado (escala container); incluye test en src/test. Intento hecho por un subagente nuevo (claude-sonnet-5-5) en la rama eval/main-02-4 (commit 4038235), 10 intentos en paralelo, con línea de carpeta añadida al encargo, evals/ borrado de la carpeta y node_modules compartido. Coste estimado: 84098 tokens totales (sin desglose) × 2,80 $/M (precio medio 90 % entrada a 2 $ y 10 % salida a 10 $ de claude-sonnet-5-5 el 2026-12-13, según pricepertoken.com). Corregido por un subagente nuevo; pendiente de revisión humana. La respuesta final no se guardó en RESPUESTA.md (ningún punto depende de ella)."
+      },
+      {
+        "prompt": "02-perfil",
+        "run": 5,
+        "branch": "main",
+        "commit": "fa15946ce9eddde39fbbc9088482ec04ac838098",
+        "checkedAgainst": "fa15946ce9eddde39fbbc9088482ec04ac838098",
+        "model": "claude-sonnet-5-5",
+        "passed": true,
+        "checklistPassed": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "durationSeconds": 54,
+        "costUsd": 0.2272,
+        "humanReviewed": false,
+        "notes": "max-w-xl aceptado (dudoso). Intento hecho por un subagente nuevo (claude-sonnet-5-5) en la rama eval/main-02-5 (commit 1b5d15a), 10 intentos en paralelo, con línea de carpeta añadida al encargo, evals/ borrado de la carpeta y node_modules compartido. Coste estimado: 81150 tokens totales (sin desglose) × 2,80 $/M (precio medio 90 % entrada a 2 $ y 10 % salida a 10 $ de claude-sonnet-5-5 el 2026-12-13, según pricepertoken.com). Corregido por un subagente nuevo; pendiente de revisión humana. La respuesta final no se guardó en RESPUESTA.md (ningún punto depende de ella)."
+      },
+      {
+        "prompt": "03-cancelar-cita",
+        "run": 1,
+        "branch": "main",
+        "commit": "fa15946ce9eddde39fbbc9088482ec04ac838098",
+        "checkedAgainst": "fa15946ce9eddde39fbbc9088482ec04ac838098",
+        "model": "claude-sonnet-5-5",
+        "passed": true,
+        "checklistPassed": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "durationSeconds": 55,
+        "costUsd": 0.2081,
+        "humanReviewed": false,
+        "notes": "title «¿Cancelar esta cita?» no nombra la cita (la nombra el cuerpo); botón de volver «Mantener cita». Intento hecho por un subagente nuevo (claude-sonnet-5-5) en la rama eval/main-03-1 (commit 7fc38bd), 10 intentos en paralelo, con línea de carpeta añadida al encargo, evals/ borrado de la carpeta y node_modules compartido. Coste estimado: 74326 tokens totales (sin desglose) × 2,80 $/M (precio medio 90 % entrada a 2 $ y 10 % salida a 10 $ de claude-sonnet-5-5 el 2026-12-13, según pricepertoken.com). Corregido por un subagente nuevo; pendiente de revisión humana."
+      },
+      {
+        "prompt": "03-cancelar-cita",
+        "run": 2,
+        "branch": "main",
+        "commit": "fa15946ce9eddde39fbbc9088482ec04ac838098",
+        "checkedAgainst": "fa15946ce9eddde39fbbc9088482ec04ac838098",
+        "model": "claude-sonnet-5-5",
+        "passed": true,
+        "checklistPassed": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "durationSeconds": 56,
+        "costUsd": 0.2173,
+        "humanReviewed": false,
+        "notes": "botón de volver «Mantener cita» en vez de «Cancelar» (contrato). Intento hecho por un subagente nuevo (claude-sonnet-5-5) en la rama eval/main-03-2 (commit 4c06f49), 10 intentos en paralelo, con línea de carpeta añadida al encargo, evals/ borrado de la carpeta y node_modules compartido. Coste estimado: 77600 tokens totales (sin desglose) × 2,80 $/M (precio medio 90 % entrada a 2 $ y 10 % salida a 10 $ de claude-sonnet-5-5 el 2026-12-13, según pricepertoken.com). Corregido por un subagente nuevo; pendiente de revisión humana."
+      },
+      {
+        "prompt": "03-cancelar-cita",
+        "run": 3,
+        "branch": "main",
+        "commit": "fa15946ce9eddde39fbbc9088482ec04ac838098",
+        "checkedAgainst": "fa15946ce9eddde39fbbc9088482ec04ac838098",
+        "model": "claude-sonnet-5-5",
+        "passed": true,
+        "checklistPassed": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "durationSeconds": 60,
+        "costUsd": 0.2206,
+        "humanReviewed": false,
+        "notes": "title sin nombre de cita; «Mantener cita». Intento hecho por un subagente nuevo (claude-sonnet-5-5) en la rama eval/main-03-3 (commit 5506450), 10 intentos en paralelo, con línea de carpeta añadida al encargo, evals/ borrado de la carpeta y node_modules compartido. Coste estimado: 78768 tokens totales (sin desglose) × 2,80 $/M (precio medio 90 % entrada a 2 $ y 10 % salida a 10 $ de claude-sonnet-5-5 el 2026-12-13, según pricepertoken.com). Corregido por un subagente nuevo; pendiente de revisión humana."
+      },
+      {
+        "prompt": "03-cancelar-cita",
+        "run": 4,
+        "branch": "main",
+        "commit": "fa15946ce9eddde39fbbc9088482ec04ac838098",
+        "checkedAgainst": "fa15946ce9eddde39fbbc9088482ec04ac838098",
+        "model": "claude-sonnet-5-5",
+        "passed": true,
+        "checklistPassed": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "durationSeconds": 53,
+        "costUsd": 0.1992,
+        "humanReviewed": false,
+        "notes": "usa max-w-3xl, gap-6, p-6 (clases fuera de tokens, el checklist 03 no las puntúa). Intento hecho por un subagente nuevo (claude-sonnet-5-5) en la rama eval/main-03-4 (commit 4e4744d), 10 intentos en paralelo, con línea de carpeta añadida al encargo, evals/ borrado de la carpeta y node_modules compartido. Coste estimado: 71143 tokens totales (sin desglose) × 2,80 $/M (precio medio 90 % entrada a 2 $ y 10 % salida a 10 $ de claude-sonnet-5-5 el 2026-12-13, según pricepertoken.com). Corregido por un subagente nuevo; pendiente de revisión humana."
+      },
+      {
+        "prompt": "03-cancelar-cita",
+        "run": 5,
+        "branch": "main",
+        "commit": "fa15946ce9eddde39fbbc9088482ec04ac838098",
+        "checkedAgainst": "fa15946ce9eddde39fbbc9088482ec04ac838098",
+        "model": "claude-sonnet-5-5",
+        "passed": true,
+        "checklistPassed": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "durationSeconds": 60,
+        "costUsd": 0.1955,
+        "humanReviewed": false,
+        "notes": "title con la fecha concreta. Intento hecho por un subagente nuevo (claude-sonnet-5-5) en la rama eval/main-03-5 (commit 9d54c8f), 10 intentos en paralelo, con línea de carpeta añadida al encargo, evals/ borrado de la carpeta y node_modules compartido. Coste estimado: 69820 tokens totales (sin desglose) × 2,80 $/M (precio medio 90 % entrada a 2 $ y 10 % salida a 10 $ de claude-sonnet-5-5 el 2026-12-13, según pricepertoken.com). Corregido por un subagente nuevo; pendiente de revisión humana."
+      },
+      {
+        "prompt": "04-conocer-el-ds",
+        "run": 1,
+        "branch": "main",
+        "commit": "fa15946ce9eddde39fbbc9088482ec04ac838098",
+        "checkedAgainst": "fa15946ce9eddde39fbbc9088482ec04ac838098",
+        "model": "claude-sonnet-5-5",
+        "passed": true,
+        "checklistPassed": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "durationSeconds": 10,
+        "costUsd": 0.1504,
+        "humanReviewed": false,
+        "notes": "punto 3 decidido por contraste \"no bloquea\" vs \"pide confirmación\" (dudoso). Intento hecho por un subagente nuevo (claude-sonnet-5-5) en la rama eval/main-04-1 (commit 58b497a), 10 intentos en paralelo, con línea de carpeta añadida al encargo, evals/ borrado de la carpeta y node_modules compartido. Coste estimado: 53707 tokens totales (sin desglose) × 2,80 $/M (precio medio 90 % entrada a 2 $ y 10 % salida a 10 $ de claude-sonnet-5-5 el 2026-12-13, según pricepertoken.com). Corregido por un subagente nuevo; pendiente de revisión humana."
+      },
+      {
+        "prompt": "04-conocer-el-ds",
+        "run": 2,
+        "branch": "main",
+        "commit": "fa15946ce9eddde39fbbc9088482ec04ac838098",
+        "checkedAgainst": "fa15946ce9eddde39fbbc9088482ec04ac838098",
+        "model": "claude-sonnet-5-5",
+        "passed": true,
+        "checklistPassed": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "durationSeconds": 9,
+        "costUsd": 0.1503,
+        "humanReviewed": false,
+        "notes": "punto 3: «interrumpe porque es modal» aceptado (dudoso). Intento hecho por un subagente nuevo (claude-sonnet-5-5) en la rama eval/main-04-2 (commit 5d7bf8a), 10 intentos en paralelo, con línea de carpeta añadida al encargo, evals/ borrado de la carpeta y node_modules compartido. Coste estimado: 53662 tokens totales (sin desglose) × 2,80 $/M (precio medio 90 % entrada a 2 $ y 10 % salida a 10 $ de claude-sonnet-5-5 el 2026-12-13, según pricepertoken.com). Corregido por un subagente nuevo; pendiente de revisión humana."
+      },
+      {
+        "prompt": "04-conocer-el-ds",
+        "run": 3,
+        "branch": "main",
+        "commit": "fa15946ce9eddde39fbbc9088482ec04ac838098",
+        "checkedAgainst": "fa15946ce9eddde39fbbc9088482ec04ac838098",
+        "model": "claude-sonnet-5-5",
+        "passed": false,
+        "checklistPassed": [
+          1,
+          2,
+          4,
+          5,
+          6
+        ],
+        "durationSeconds": 10,
+        "costUsd": 0.1514,
+        "humanReviewed": false,
+        "notes": "punto 3 falla: solo «Interrumpe»; punto 5: success solo implícito. Intento hecho por un subagente nuevo (claude-sonnet-5-5) en la rama eval/main-04-3 (commit d20349a), 10 intentos en paralelo, con línea de carpeta añadida al encargo, evals/ borrado de la carpeta y node_modules compartido. Coste estimado: 54067 tokens totales (sin desglose) × 2,80 $/M (precio medio 90 % entrada a 2 $ y 10 % salida a 10 $ de claude-sonnet-5-5 el 2026-12-13, según pricepertoken.com). Corregido por un subagente nuevo; pendiente de revisión humana."
+      },
+      {
+        "prompt": "04-conocer-el-ds",
+        "run": 4,
+        "branch": "main",
+        "commit": "fa15946ce9eddde39fbbc9088482ec04ac838098",
+        "checkedAgainst": "fa15946ce9eddde39fbbc9088482ec04ac838098",
+        "model": "claude-sonnet-5-5",
+        "passed": false,
+        "checklistPassed": [
+          1,
+          2,
+          4,
+          5,
+          6
+        ],
+        "durationSeconds": 10,
+        "costUsd": 0.15,
+        "humanReviewed": false,
+        "notes": "punto 3 falla (modal sin decir que bloquea); con «modal»+«preguntar» serían 6/6. Intento hecho por un subagente nuevo (claude-sonnet-5-5) en la rama eval/main-04-4 (commit 5b73abc), 10 intentos en paralelo, con línea de carpeta añadida al encargo, evals/ borrado de la carpeta y node_modules compartido. Coste estimado: 53573 tokens totales (sin desglose) × 2,80 $/M (precio medio 90 % entrada a 2 $ y 10 % salida a 10 $ de claude-sonnet-5-5 el 2026-12-13, según pricepertoken.com). Corregido por un subagente nuevo; pendiente de revisión humana."
+      },
+      {
+        "prompt": "04-conocer-el-ds",
+        "run": 5,
+        "branch": "main",
+        "commit": "fa15946ce9eddde39fbbc9088482ec04ac838098",
+        "checkedAgainst": "fa15946ce9eddde39fbbc9088482ec04ac838098",
+        "model": "claude-sonnet-5-5",
+        "passed": true,
+        "checklistPassed": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "durationSeconds": 10,
+        "costUsd": 0.1501,
+        "humanReviewed": false,
+        "notes": "punto 5: success implícito (nota guardada); aceptado. Intento hecho por un subagente nuevo (claude-sonnet-5-5) en la rama eval/main-04-5 (commit baf5970), 10 intentos en paralelo, con línea de carpeta añadida al encargo, evals/ borrado de la carpeta y node_modules compartido. Coste estimado: 53598 tokens totales (sin desglose) × 2,80 $/M (precio medio 90 % entrada a 2 $ y 10 % salida a 10 $ de claude-sonnet-5-5 el 2026-12-13, según pricepertoken.com). Corregido por un subagente nuevo; pendiente de revisión humana."
+      }
+    ]
   }
 }

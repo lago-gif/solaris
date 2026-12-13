@@ -1,6 +1,6 @@
 # Resultados de los evals
 
-**Estado:** sin intentos todavía (0 de 40). Las tablas se rellenan a partir de `resultados.json` cuando se pasan los encargos. Cómo se pasan, en [`README.md`](./README.md).
+**Estado:** 0 de 40 intentos revisados y contados (40 guardados). Las tablas se generan desde `resultados.json` con `npm run evals`; no se editan a mano. Cómo se pasan los encargos, en [`README.md`](./README.md).
 
 **Solo cuentan los intentos revisados por una persona** (`humanReviewed: true`). Un intento sin revisar no entra en ninguna tabla.
 
@@ -8,8 +8,8 @@
 
 | Bloque | Sale de la rama | Commit | Se corrige contra | Modelo | Fecha |
 |---|---|---|---|---|---|
-| `before` | `antes` (sin reglas) | — | — | claude-sonnet-5-5 | — |
-| `after` | `main` (con reglas) | — | — | claude-sonnet-5-5 | — |
+| `before` | `antes` (sin reglas) | 6cc0de14e1f7e22abe0512a6c3d506901e4f0e6b | fa15946ce9eddde39fbbc9088482ec04ac838098 | claude-sonnet-5-5 | 2026-12-13 |
+| `after` | `main` (con reglas) | fa15946ce9eddde39fbbc9088482ec04ac838098 | fa15946ce9eddde39fbbc9088482ec04ac838098 | claude-sonnet-5-5 | 2026-12-13 |
 
 Los dos bloques se corrigen contra las reglas de `main` (`docs/adr/001-alcance.md`, `contracts/` y `tokens/tokens.json`), para poder compararlos.
 
