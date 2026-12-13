@@ -16,8 +16,14 @@ describe('PanelEvals', () => {
     expect(screen.getAllByText('Todavía no se ha pasado ningún intento').length).toBeGreaterThanOrEqual(8)
   })
 
-  it('con los datos reales sin revisar, ningún intento cuenta', () => {
-    render(<PanelEvals data={resultados as Resultados} />)
+  it('con los intentos reales sin revisar, ningún intento cuenta', () => {
+    const real = resultados as Resultados
+    const sinRevisar: Resultados = {
+      ...real,
+      before: { ...real.before, attempts: real.before.attempts.map((a) => ({ ...a, humanReviewed: false })) },
+      after: { ...real.after, attempts: real.after.attempts.map((a) => ({ ...a, humanReviewed: false })) },
+    }
+    render(<PanelEvals data={sinRevisar} />)
     expect(screen.getByText(/Ahora cuentan 0 de 40/)).toBeInTheDocument()
     expect(screen.getAllByText('Revisados 0 de 5')).toHaveLength(8)
     expect(screen.getAllByText('Sin intentos revisados: todavía no se sabe qué punto falla más')).toHaveLength(4)
