@@ -18,6 +18,7 @@ Aquí se mide una cosa: **si las reglas del DS (tokens, contratos, ADR y `AGENTS
 | `prompts/04-conocer-el-ds.md` | Una pregunta sobre el DS, no una pantalla. |
 | `resultados.json` | Los datos de cada intento, en dos bloques: `before` (`antes`) y `after` (`main`). |
 | `resultados.md` | Las tablas con el acierto, el tiempo, el coste y los puntos que más fallan. Se genera con `npm run evals`. |
+| Storybook → **Datos/Evals** | Las mismas cifras en una página: acierto antes y después en barras, totales por bloque y el punto que más falla. Lee `resultados.json` y usa `scripts/evals-calculos.mjs`, el mismo cálculo que genera `resultados.md`. |
 
 Cada encargo tiene el texto para copiar y su checklist de 6 puntos, con el archivo del DS contra el que se comprueba cada uno.
 

@@ -17,7 +17,7 @@ const preview: Preview = {
     a11y: { test: 'error' },
     controls: { expanded: true },
     options: {
-      storySort: { order: ['Cómo funciona', 'Status', 'Fundamentos', ['Primitivos', 'Semánticos'], 'Componentes'] },
+      storySort: { order: ['Cómo funciona', 'Status', 'Fundamentos', ['Primitivos', 'Semánticos'], 'Componentes', 'Datos'] },
     },
   },
 }
