@@ -84,6 +84,7 @@ Las que un script no puede comprobar del todo: las de cada componente, en `guide
 - `npm test`: los tests de lógica de cada componente.
 - `npm run tokens`: genera el CSS y `docs/tokens.md` desde `tokens.json`; con `-- --check` solo comprueba que están al día.
 - `npm run contrast`: comprueba el contraste de los colores y escribe `docs/contraste.md`.
+- `npm run evals`: genera `evals/resultados.md` desde `evals/resultados.json`; con `-- --check` solo comprueba que está al día.
 
 ## Errores típicos
 
