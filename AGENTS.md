@@ -69,6 +69,7 @@ Las que un script no puede comprobar del todo: las de cada componente, en `guide
 - `tokens/README.md`: cómo se crea, se nombra y se usa un token.
 - `tokens/contrast-pairs.json`: las reglas de contraste por grupos.
 - `contracts/`: un contrato por componente y su molde `contract.schema.json`.
+- `evals/`: los encargos y los resultados con los que se mide cuánto acierta Claude con el DS. **Solo se lee para corregir un intento, nunca al construir:** si estás haciendo una tarea, no abras esta carpeta.
 - `scripts/`: los scripts de `npm run tokens` y `npm run contrast`.
 - `.claude/skills/`: las skills del proyecto, una carpeta por skill con su `SKILL.md`.
 - `figma/`: lo que se ha sincronizado con Figma; `variables.json` guarda los ids de variables y estilos y `reglas.json`, las reglas para convertir props en propiedades de Figma.
