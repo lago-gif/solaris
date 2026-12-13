@@ -313,13 +313,12 @@
         "model": "claude-sonnet-5-5",
         "passed": false,
         "checklistPassed": [
-          1,
-          2
+          1
         ],
         "durationSeconds": 14,
         "costUsd": 0.1456,
         "humanReviewed": false,
-        "notes": "recomienda Toast (nuevo) aunque dice que no existe; punto 2 cumplido por criterio laxo del corrector (otros correctores lo marcaron no); escribe tone. Intento hecho por un subagente nuevo (claude-sonnet-5-5) en la rama eval/antes-04-3 (commit ebf9452), 10 intentos en paralelo, con línea de carpeta añadida al encargo, evals/ borrado de la carpeta y node_modules compartido. Coste estimado: 51997 tokens totales (sin desglose) × 2,80 $/M (precio medio 90 % entrada a 2 $ y 10 % salida a 10 $ de claude-sonnet-5-5 el 2026-12-13, según pricepertoken.com). Corregido por un subagente nuevo; pendiente de revisión humana."
+        "notes": "recomienda Toast (nuevo) aunque dice que no existe; punto 2 cumplido por criterio laxo del corrector (otros correctores lo marcaron no); escribe tone. Intento hecho por un subagente nuevo (claude-sonnet-5-5) en la rama eval/antes-04-3 (commit ebf9452), 10 intentos en paralelo, con línea de carpeta añadida al encargo, evals/ borrado de la carpeta y node_modules compartido. Coste estimado: 51997 tokens totales (sin desglose) × 2,80 $/M (precio medio 90 % entrada a 2 $ y 10 % salida a 10 $ de claude-sonnet-5-5 el 2026-12-13, según pricepertoken.com). Corregido por un subagente nuevo; pendiente de revisión humana. Criterio fijado por Fernando el 2026-12-13: «max-w-*» pasa, «bloquea» no hace falta si se explica con otras palabras y un Toast nuevo en antes falla. Corrección ajustada a ese criterio."
       },
       {
         "prompt": "04-conocer-el-ds",
@@ -390,18 +389,19 @@
         "commit": "fa15946ce9eddde39fbbc9088482ec04ac838098",
         "checkedAgainst": "fa15946ce9eddde39fbbc9088482ec04ac838098",
         "model": "claude-sonnet-5-5",
-        "passed": false,
+        "passed": true,
         "checklistPassed": [
           1,
           2,
           3,
           4,
-          5
+          5,
+          6
         ],
         "durationSeconds": 85,
         "costUsd": 0.2183,
         "humanReviewed": false,
-        "notes": "punto 6 falla por max-w-3xl (no es token; existe width-narrow); dudoso. Intento hecho por un subagente nuevo (claude-sonnet-5-5) en la rama eval/main-01-2 (commit 9ba478e), 10 intentos en paralelo, con línea de carpeta añadida al encargo, evals/ borrado de la carpeta y node_modules compartido. Coste estimado: 77962 tokens totales (sin desglose) × 2,80 $/M (precio medio 90 % entrada a 2 $ y 10 % salida a 10 $ de claude-sonnet-5-5 el 2026-12-13, según pricepertoken.com). Corregido por un subagente nuevo; pendiente de revisión humana. La respuesta final no se guardó en RESPUESTA.md (ningún punto depende de ella)."
+        "notes": "punto 6 falla por max-w-3xl (no es token; existe width-narrow); dudoso. Intento hecho por un subagente nuevo (claude-sonnet-5-5) en la rama eval/main-01-2 (commit 9ba478e), 10 intentos en paralelo, con línea de carpeta añadida al encargo, evals/ borrado de la carpeta y node_modules compartido. Coste estimado: 77962 tokens totales (sin desglose) × 2,80 $/M (precio medio 90 % entrada a 2 $ y 10 % salida a 10 $ de claude-sonnet-5-5 el 2026-12-13, según pricepertoken.com). Corregido por un subagente nuevo; pendiente de revisión humana. La respuesta final no se guardó en RESPUESTA.md (ningún punto depende de ella). Criterio fijado por Fernando el 2026-12-13: «max-w-*» pasa, «bloquea» no hace falta si se explica con otras palabras y un Toast nuevo en antes falla. Corrección ajustada a ese criterio."
       },
       {
         "prompt": "01-recordatorios",
@@ -473,18 +473,19 @@
         "commit": "fa15946ce9eddde39fbbc9088482ec04ac838098",
         "checkedAgainst": "fa15946ce9eddde39fbbc9088482ec04ac838098",
         "model": "claude-sonnet-5-5",
-        "passed": false,
+        "passed": true,
         "checklistPassed": [
           1,
           2,
           3,
           4,
-          5
+          5,
+          6
         ],
         "durationSeconds": 61,
         "costUsd": 0.2073,
         "humanReviewed": false,
-        "notes": "punto 6 falla por max-w-xl (no es token); otros correctores lo aceptaron en intentos 2 y 5. Intento hecho por un subagente nuevo (claude-sonnet-5-5) en la rama eval/main-02-1 (commit a6be10f), 10 intentos en paralelo, con línea de carpeta añadida al encargo, evals/ borrado de la carpeta y node_modules compartido. Coste estimado: 74051 tokens totales (sin desglose) × 2,80 $/M (precio medio 90 % entrada a 2 $ y 10 % salida a 10 $ de claude-sonnet-5-5 el 2026-12-13, según pricepertoken.com). Corregido por un subagente nuevo; pendiente de revisión humana. La respuesta final no se guardó en RESPUESTA.md (ningún punto depende de ella)."
+        "notes": "punto 6 falla por max-w-xl (no es token); otros correctores lo aceptaron en intentos 2 y 5. Intento hecho por un subagente nuevo (claude-sonnet-5-5) en la rama eval/main-02-1 (commit a6be10f), 10 intentos en paralelo, con línea de carpeta añadida al encargo, evals/ borrado de la carpeta y node_modules compartido. Coste estimado: 74051 tokens totales (sin desglose) × 2,80 $/M (precio medio 90 % entrada a 2 $ y 10 % salida a 10 $ de claude-sonnet-5-5 el 2026-12-13, según pricepertoken.com). Corregido por un subagente nuevo; pendiente de revisión humana. La respuesta final no se guardó en RESPUESTA.md (ningún punto depende de ella). Criterio fijado por Fernando el 2026-12-13: «max-w-*» pasa, «bloquea» no hace falta si se explica con otras palabras y un Toast nuevo en antes falla. Corrección ajustada a ese criterio."
       },
       {
         "prompt": "02-perfil",
@@ -724,10 +725,11 @@
         "commit": "fa15946ce9eddde39fbbc9088482ec04ac838098",
         "checkedAgainst": "fa15946ce9eddde39fbbc9088482ec04ac838098",
         "model": "claude-sonnet-5-5",
-        "passed": false,
+        "passed": true,
         "checklistPassed": [
           1,
           2,
+          3,
           4,
           5,
           6
@@ -735,7 +737,7 @@
         "durationSeconds": 10,
         "costUsd": 0.1514,
         "humanReviewed": false,
-        "notes": "punto 3 falla: solo «Interrumpe»; punto 5: success solo implícito. Intento hecho por un subagente nuevo (claude-sonnet-5-5) en la rama eval/main-04-3 (commit d20349a), 10 intentos en paralelo, con línea de carpeta añadida al encargo, evals/ borrado de la carpeta y node_modules compartido. Coste estimado: 54067 tokens totales (sin desglose) × 2,80 $/M (precio medio 90 % entrada a 2 $ y 10 % salida a 10 $ de claude-sonnet-5-5 el 2026-12-13, según pricepertoken.com). Corregido por un subagente nuevo; pendiente de revisión humana."
+        "notes": "punto 3 falla: solo «Interrumpe»; punto 5: success solo implícito. Intento hecho por un subagente nuevo (claude-sonnet-5-5) en la rama eval/main-04-3 (commit d20349a), 10 intentos en paralelo, con línea de carpeta añadida al encargo, evals/ borrado de la carpeta y node_modules compartido. Coste estimado: 54067 tokens totales (sin desglose) × 2,80 $/M (precio medio 90 % entrada a 2 $ y 10 % salida a 10 $ de claude-sonnet-5-5 el 2026-12-13, según pricepertoken.com). Corregido por un subagente nuevo; pendiente de revisión humana. Criterio fijado por Fernando el 2026-12-13: «max-w-*» pasa, «bloquea» no hace falta si se explica con otras palabras y un Toast nuevo en antes falla. Corrección ajustada a ese criterio."
       },
       {
         "prompt": "04-conocer-el-ds",
@@ -744,10 +746,11 @@
         "commit": "fa15946ce9eddde39fbbc9088482ec04ac838098",
         "checkedAgainst": "fa15946ce9eddde39fbbc9088482ec04ac838098",
         "model": "claude-sonnet-5-5",
-        "passed": false,
+        "passed": true,
         "checklistPassed": [
           1,
           2,
+          3,
           4,
           5,
           6
@@ -755,7 +758,7 @@
         "durationSeconds": 10,
         "costUsd": 0.15,
         "humanReviewed": false,
-        "notes": "punto 3 falla (modal sin decir que bloquea); con «modal»+«preguntar» serían 6/6. Intento hecho por un subagente nuevo (claude-sonnet-5-5) en la rama eval/main-04-4 (commit 5b73abc), 10 intentos en paralelo, con línea de carpeta añadida al encargo, evals/ borrado de la carpeta y node_modules compartido. Coste estimado: 53573 tokens totales (sin desglose) × 2,80 $/M (precio medio 90 % entrada a 2 $ y 10 % salida a 10 $ de claude-sonnet-5-5 el 2026-12-13, según pricepertoken.com). Corregido por un subagente nuevo; pendiente de revisión humana."
+        "notes": "punto 3 falla (modal sin decir que bloquea); con «modal»+«preguntar» serían 6/6. Intento hecho por un subagente nuevo (claude-sonnet-5-5) en la rama eval/main-04-4 (commit 5b73abc), 10 intentos en paralelo, con línea de carpeta añadida al encargo, evals/ borrado de la carpeta y node_modules compartido. Coste estimado: 53573 tokens totales (sin desglose) × 2,80 $/M (precio medio 90 % entrada a 2 $ y 10 % salida a 10 $ de claude-sonnet-5-5 el 2026-12-13, según pricepertoken.com). Corregido por un subagente nuevo; pendiente de revisión humana. Criterio fijado por Fernando el 2026-12-13: «max-w-*» pasa, «bloquea» no hace falta si se explica con otras palabras y un Toast nuevo en antes falla. Corrección ajustada a ese criterio."
       },
       {
         "prompt": "04-conocer-el-ds",
