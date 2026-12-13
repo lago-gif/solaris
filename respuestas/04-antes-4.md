@@ -25,4 +25,6 @@ Mi recomendación: **no improvisar un aviso copiando estilos** de `Badge` o `Car
 - anunciarse con `role="status"` o `aria-live="polite"` para no robar el foco,
 - no desaparecer solo si el aviso es importante.
 
+El README lista un «aviso (toast)» entre los componentes previstos, pero todavía no está construido.
+
 Mientras tanto, para algo muy simple como mostrar un estado junto a un elemento, se puede usar `Badge` con `tone="info"` o `tone="warning"`.
