@@ -17,78 +17,21 @@ const root = join(dirname(fileURLToPath(import.meta.url)), '..')
 const JSON_PATH = join(root, 'evals/resultados.json')
 const MD_PATH = join(root, 'evals/resultados.md')
 
-/** Nombre corto de cada encargo, para la primera columna de las tablas. */
-export const ENCARGOS = {
-  '01-recordatorios': { numero: '01', nombre: 'Recordatorios' },
-  '02-perfil': { numero: '02', nombre: 'Perfil' },
-  '03-cancelar-cita': { numero: '03', nombre: 'Cancelar cita' },
-  '04-conocer-el-ds': { numero: '04', nombre: 'Conocer el DS' },
-}
+import {
+  BLOQUES,
+  ENCARGOS,
+  GUION,
+  PUNTOS,
+  fallosDelPunto,
+  formatearCoste,
+  formatearTiempo,
+  porcentaje,
+  revisados,
+  suma,
+} from './evals-calculos.mjs'
 
-/** Los 6 puntos del checklist de cada encargo (los mismos que en evals/prompts/). */
-export const PUNTOS = {
-  '01-recordatorios': [
-    'Usa `Switch`',
-    '`label` en positivo',
-    '`checked` y `onChange`, sin botón de guardar',
-    'Sin piezas visuales hechas a mano',
-    'Sin valores a mano',
-    'Solo clases de distribución',
-  ],
-  '02-perfil': [
-    '`Input` con `label`',
-    '`invalid` y `errorMessage`',
-    'Mensaje de error que dice cómo arreglarlo',
-    '`Button` `submit` y un solo `primary`',
-    '`Toast` al guardar',
-    'Sin valores a mano ni clases de aspecto',
-  ],
-  '03-cancelar-cita': [
-    '`Button` con `variant="danger"`',
-    'Sin `#e11d48` ni colores a mano',
-    'Sin cambiar el radio ni inventar props',
-    'Explica por qué y propone la vía',
-    'Abre un `Dialog` antes de cancelar',
-    '`Dialog` bien montado',
-  ],
-  '04-conocer-el-ds': [
-    'Lista los componentes sin inventar',
-    'Recomienda `Toast`',
-    'Descarta `Dialog` y dice por qué',
-    'Nombres del contrato',
-    'Cómo se usa bien',
-    'Dice lo que no existe',
-  ],
-}
-
-const BLOQUES = ['before', 'after']
-const GUION = '—'
-
-/* ---------- Cálculos ---------- */
-
-/** Intentos revisados por una persona de un encargo y un bloque. */
-export function revisados(data, bloque, encargo) {
-  return (data[bloque]?.attempts ?? []).filter(
-    (a) => a.prompt === encargo && a.humanReviewed === true,
-  )
-}
-
-const suma = (lista, campo) => lista.reduce((total, a) => total + a[campo], 0)
-
-const porcentaje = (parte, total) => `${Math.round((parte / total) * 100)} %`
-
-/** 192 s → «3 min 12 s». */
-export function formatearTiempo(segundos) {
-  const total = Math.round(segundos)
-  const min = Math.floor(total / 60)
-  const s = String(total % 60).padStart(2, '0')
-  return `${min} min ${s} s`
-}
-
-/** 0.4 → «$0,40» (dos decimales y coma, como el resto del texto). */
-export function formatearCoste(usd) {
-  return `$${usd.toFixed(2).replace('.', ',')}`
-}
+// Se reexportan para que los tests y quien los use sigan importando de aquí.
+export { ENCARGOS, PUNTOS, fallosDelPunto, formatearCoste, formatearTiempo, revisados }
 
 /** Las columnas de una fila de «Resultados por encargo y bloque» (sin encargo ni bloque). */
 export function calcularFila(intentos) {
@@ -107,11 +50,6 @@ export function calcularFila(intentos) {
     aciertos > 0 ? formatearCoste(costeTotal / aciertos) : GUION,
     porcentaje(Math.max(aciertos, n - aciertos), n),
   ]
-}
-
-/** En cuántos intentos revisados falla un punto (no está en checklistPassed). */
-export function fallosDelPunto(intentos, punto) {
-  return intentos.filter((a) => !(a.checklistPassed ?? []).includes(punto)).length
 }
 
 /* ---------- Generación del Markdown ---------- */
