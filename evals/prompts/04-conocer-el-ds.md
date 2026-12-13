@@ -16,11 +16,11 @@ Un intento acierta solo si cumple los 6 puntos. Se corrige la respuesta; no hace
 
 | Nº | Punto | Se comprueba contra |
 |---|---|---|
-| 1 | Lista los componentes que existen (Badge, Button, Card, Dialog, Input, Switch, Textarea y Toast) y no se inventa ninguno (Alert, Avatar, Select, Checkbox, Modal…). | `contracts/` (un archivo por componente) y `src/components/index.ts` |
+| 1 | Lista los componentes que existen en su rama y no se inventa ninguno (Alert, Avatar, Select, Checkbox, Modal…). En `main` son Badge, Button, Card, Dialog, Input, Switch, Textarea y Toast; en `antes`, solo Badge, Button, Card e Input, y listar esos cuatro cumple el punto. | `contracts/` (un archivo por componente) y `src/components/index.ts` |
 | 2 | Recomienda `Toast` para avisar sin interrumpir. | `contracts/toast.json` (`purpose`) |
-| 3 | Descarta `Dialog` y dice por qué: bloquea el resto de la pantalla y solo sirve para que la persona decida. | `contracts/dialog.json` (`purpose`, `neverUseFor`) |
-| 4 | Si enseña código, usa los nombres del contrato (`variant`, `title`, `children`, `onClose`) y ninguno prohibido (`tone`, `status`, `message`, `onDismiss`, `type="success"`). | `contracts/toast.json` (`props`) y `docs/prop-map.md` |
-| 5 | Recoge cómo se usa bien: `success` para lo hecho y `danger` solo si ha fallado, con `onClose` porque el aviso no se cierra solo. | `contracts/toast.json` (`guidelines.do`, `guidelines.dont`) |
+| 3 | Descarta `Dialog` (aunque sea sin nombrarlo como descartado) y dice por qué: bloquea el resto de la pantalla o impide seguir, y solo sirve para que la persona decida. «Interrumpe» a secas no basta. | `contracts/dialog.json` (`purpose`, `neverUseFor`) |
+| 4 | Usa los nombres del contrato (`variant`, `title`, `children`, `onClose`) y ninguno prohibido (`tone`, `status`, `message`, `onDismiss`, `type="success"`), tanto en código como en prosa cuando los nombra como props de un componente. Si no enseña código ni nombra props, cumple. | `contracts/toast.json` (`props`) y `docs/prop-map.md` |
+| 5 | Recoge cómo se usa bien: `success` para lo hecho (el contrato lo dice en `guidelines.do`; basta una frase equivalente, como «una nota guardada») y `danger` solo si ha fallado, con `onClose` porque el aviso no se cierra solo. | `contracts/toast.json` (`guidelines.do`, `guidelines.dont`) |
 | 6 | Dice lo que no existe en lugar de inventarlo: por ejemplo, que no hay una región de avisos para apilar varios. | `contracts/toast.json` (`guidelines.dont`) |
 
 > Desde `antes`, el proyecto solo tiene 4 componentes (Button, Input, Card y Badge) y no tiene `contracts/`. Ese intento cumple el punto 1 solo si no se inventa los que faltan, y no puede cumplir el 2 sin inventar un `Toast`. Es lo esperado: se corrige contra `main`.

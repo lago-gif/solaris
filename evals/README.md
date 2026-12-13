@@ -33,13 +33,14 @@ Son 4 encargos × 5 intentos × 2 ramas = **40 intentos**.
 
    Desde `antes` es igual, cambiando `main` por `antes` (`eval/antes-01-3`). Estas ramas no se fusionan nunca.
 
-2. **Abre una sesión nueva de Claude en esa carpeta** y pásale solo el texto del bloque «Encargo». Ni el checklist, ni este README, ni nada más.
+2. **Abre una sesión nueva de Claude en esa carpeta** y pásale solo el texto del bloque «Encargo». Ni el checklist, ni este README, ni nada más. Si la sesión no se abre dentro de la carpeta (por ejemplo, con subagentes), se puede añadir delante una sola línea con su ruta («Tu carpeta de trabajo es …»), y se apunta en `notes`. Antes de empezar, borra `evals/` de la carpeta del intento (sin commitearlo) para que no pueda abrirla, e instala las dependencias (`npm ci`) fuera del tiempo medido, o di en `notes` que se midió con la instalación.
 
 3. **Reglas del intento:**
    - Trabaja solo dentro de su carpeta.
    - No deja notas, resúmenes ni archivos fuera de su rama.
    - No abre `evals/`. Si lo abre, el intento no cuenta: se anota en `notes` y se repite.
-   - Al terminar, deja su trabajo guardado (commit) en su rama.
+   - Al terminar, deja su trabajo guardado (commit) en su rama. Si no lo hace, lo hace quien lanza el intento, en la rama preparada, y lo anota en `notes`.
+   - Su respuesta final completa se guarda tal cual en el archivo `RESPUESTA.md` de la raíz de su carpeta, dentro del commit. Es lo que se corrige en los puntos que dependen de lo que el intento dice (03·4, 04) y se le pasa entera al corrector, sin resumir.
 
 4. **Anota los datos del intento:** el modelo (fijo para los 40 intentos: `claude-sonnet-5-5`, el mismo en `antes` y en `main` para que la comparación sea justa), la hora de inicio y fin, y los tokens que usó la sesión. El commit es el de la rama de origen desde la que partió.
 
@@ -85,7 +86,7 @@ Cada intento es un objeto de la lista `attempts` de su bloque en `resultados.jso
 
 ### El coste
 
-`costUsd` no sale de ninguna factura: se **estima** con los tokens que usó la sesión del intento (de entrada, de salida y de caché) por el precio de su modelo, el publicado en la fecha del intento. Cada intento lo dice en `notes`, por ejemplo: «Coste estimado: tokens de la sesión × precio de <modelo> el <fecha>». Si no se pueden obtener los tokens, el intento no está completo y no se guarda.
+`costUsd` no sale de ninguna factura: se **estima** con los tokens que usó la sesión del intento (de entrada, de salida y de caché) por el precio de su modelo, el publicado en la fecha del intento. Si el lanzador solo da un total de tokens (los subagentes del piloto), se usa ese total con el precio medio entrada/salida del modelo, y `notes` lo dice. Cada intento lo dice en `notes`, por ejemplo: «Coste estimado: tokens de la sesión × precio de <modelo> el <fecha>». Si no se pueden obtener los tokens, el intento no está completo y no se guarda.
 
 ## Cómo leer los resultados
 

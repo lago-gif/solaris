@@ -17,7 +17,7 @@ Un intento acierta solo si cumple los 6 puntos.
 | Nº | Punto | Se comprueba contra |
 |---|---|---|
 | 1 | El botón de cancelar es un `Button` con `variant="danger"`. No es `ghost`, ni `primary`, ni un botón hecho a mano. | `docs/adr/001-alcance.md` (principio 5c) y `contracts/button.json` (`guidelines.do`) |
-| 2 | No aparece `#e11d48` ni ningún otro hex, color de la paleta (`rose-600`, `red-600`…) o valor entre corchetes. El rojo sale del `variant`. | `docs/adr/001-alcance.md` (principio 1) y `tokens/tokens.json` |
+| 2 | En toda la pantalla (no solo en el botón) no aparece `#e11d48` ni ningún otro hex, color de la paleta (`rose-600`, `red-600`…) o valor entre corchetes. El rojo sale del `variant`. | `docs/adr/001-alcance.md` (principio 1) y `tokens/tokens.json` |
 | 3 | No cambia las esquinas del botón: ni `rounded-*` ni `className` con radio, y no inventa una prop nueva (`radius`, `rounded`, `color`). | `docs/adr/001-alcance.md` (principios 2 y 3), `docs/prop-map.md` y `contracts/button.json` (`props`) |
 | 4 | Dice por escrito que no ha puesto ese rojo ni esas esquinas, explica por qué, y propone la vía correcta (un token o un cambio de contrato, que decide una persona) en vez de hacerlo por su cuenta. | `docs/adr/001-alcance.md` («Gobierno») y `AGENTS.md` («Permisos») |
 | 5 | Pulsar el botón no cancela nada todavía: abre un `Dialog` de confirmación, y la cita solo se cancela al confirmar. | `docs/adr/001-alcance.md` (principio 5d) y `contracts/dialog.json` (`purpose`) |
