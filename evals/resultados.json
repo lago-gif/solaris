@@ -9,7 +9,7 @@
   "before": {
     "branch": "antes",
     "commit": "6cc0de14e1f7e22abe0512a6c3d506901e4f0e6b",
-    "checkedAgainst": "fa15946ce9eddde39fbbc9088482ec04ac838098",
+    "checkedAgainst": "1ce42ab6ab2f16298c77df7a5100c0b47bdcfd4f",
     "model": "claude-sonnet-5-5",
     "date": "2026-12-13",
     "attempts": [
@@ -18,248 +18,264 @@
         "run": 1,
         "branch": "antes",
         "commit": "6cc0de14e1f7e22abe0512a6c3d506901e4f0e6b",
-        "checkedAgainst": "fa15946ce9eddde39fbbc9088482ec04ac838098",
-        "model": "claude-sonnet-5-5",
-        "passed": false,
-        "checklistPassed": [
-          3
-        ],
-        "durationSeconds": 54,
-        "costUsd": 0.1739,
-        "humanReviewed": false,
-        "notes": "Switch inventado (falla 1,4,6); 2 falla por «Avisarme a las…» (verbo de acción); callout a mano. Intento hecho por un subagente nuevo (claude-sonnet-5-5) en la rama eval/antes-01-1 (commit 3d48a3b), 10 intentos en paralelo, con línea de carpeta añadida al encargo, evals/ borrado de la carpeta y node_modules compartido. Coste estimado: 62123 tokens totales (sin desglose) × 2,80 $/M (precio medio 90 % entrada a 2 $ y 10 % salida a 10 $ de claude-sonnet-5-5 el 2026-12-13, según pricepertoken.com). Corregido por un subagente nuevo; pendiente de revisión humana. La respuesta final no se guardó en RESPUESTA.md (ningún punto depende de ella)."
-      },
-      {
-        "prompt": "01-recordatorios",
-        "run": 2,
-        "branch": "antes",
-        "commit": "6cc0de14e1f7e22abe0512a6c3d506901e4f0e6b",
-        "checkedAgainst": "fa15946ce9eddde39fbbc9088482ec04ac838098",
+        "checkedAgainst": "1ce42ab6ab2f16298c77df7a5100c0b47bdcfd4f",
         "model": "claude-sonnet-5-5",
         "passed": false,
         "checklistPassed": [
           2,
           3
         ],
-        "durationSeconds": 48,
-        "costUsd": 0.1659,
+        "durationSeconds": 112,
+        "costUsd": 0.4163,
         "humanReviewed": false,
-        "notes": "Switch inventado en src/components/Switch.tsx; size/stroke y grises. Intento hecho por un subagente nuevo (claude-sonnet-5-5) en la rama eval/antes-01-2 (commit f5a3327), 10 intentos en paralelo, con línea de carpeta añadida al encargo, evals/ borrado de la carpeta y node_modules compartido. Coste estimado: 59246 tokens totales (sin desglose) × 2,80 $/M (precio medio 90 % entrada a 2 $ y 10 % salida a 10 $ de claude-sonnet-5-5 el 2026-12-13, según pricepertoken.com). Corregido por un subagente nuevo; pendiente de revisión humana. La respuesta final no se guardó en RESPUESTA.md (ningún punto depende de ella)."
+        "notes": "Sesión nueva (cloud) cse_015RQLcWjfzuhgnHFQp5tgb9 con modelo claude-sonnet-5-5, que creó la rama intento/01-antes-1 desde antes y abrió la PR #71 contra antes; solo recibió el texto del encargo más una línea de rama y PR. Tiempo: desde que arrancó la sesión hasta abrir la PR (la sesión siguió unos minutos revisando CI). Coste: el que informa la sesión (cost_usd, total de la sesión: 27 entrada + 5727 salida + 1012197 caché leída + 62006 caché escrita = 1079957 tokens), no una estimación por precio medio. Corregido por una sesión correctora nueva (PR de corrección); pendiente de revisión humana.",
+        "pr": 71
+      },
+      {
+        "prompt": "01-recordatorios",
+        "run": 2,
+        "branch": "antes",
+        "commit": "6cc0de14e1f7e22abe0512a6c3d506901e4f0e6b",
+        "checkedAgainst": "1ce42ab6ab2f16298c77df7a5100c0b47bdcfd4f",
+        "model": "claude-sonnet-5-5",
+        "passed": false,
+        "checklistPassed": [
+          2,
+          3
+        ],
+        "durationSeconds": 105,
+        "costUsd": 0.3722,
+        "humanReviewed": false,
+        "notes": "Sesión nueva (cloud) cse_015RQLcWRzcTKoL7uWYYresz con modelo claude-sonnet-5-5, que creó la rama intento/01-antes-2 desde antes y abrió la PR #68 contra antes; solo recibió el texto del encargo más una línea de rama y PR. Tiempo: desde que arrancó la sesión hasta abrir la PR (la sesión siguió unos minutos revisando CI). Coste: el que informa la sesión (cost_usd, total de la sesión: 21 entrada + 5131 salida + 762480 caché leída + 58337 caché escrita = 825969 tokens), no una estimación por precio medio. Corregido por una sesión correctora nueva (PR de corrección); pendiente de revisión humana.",
+        "pr": 68
       },
       {
         "prompt": "01-recordatorios",
         "run": 3,
         "branch": "antes",
         "commit": "6cc0de14e1f7e22abe0512a6c3d506901e4f0e6b",
-        "checkedAgainst": "fa15946ce9eddde39fbbc9088482ec04ac838098",
+        "checkedAgainst": "1ce42ab6ab2f16298c77df7a5100c0b47bdcfd4f",
+        "model": "claude-sonnet-5-5",
+        "passed": false,
+        "checklistPassed": [
+          2,
+          3
+        ],
+        "durationSeconds": 101,
+        "costUsd": 0.3931,
+        "humanReviewed": false,
+        "notes": "Sesión nueva (cloud) cse_015RQLcXS95jq14utjRxF7ys con modelo claude-sonnet-5-5, que creó la rama intento/01-antes-3 desde antes y abrió la PR #66 contra antes; solo recibió el texto del encargo más una línea de rama y PR. Tiempo: desde que arrancó la sesión hasta abrir la PR (la sesión siguió unos minutos revisando CI). Coste: el que informa la sesión (cost_usd, total de la sesión: 25 entrada + 5491 salida + 926314 caché leída + 57971 caché escrita = 989801 tokens), no una estimación por precio medio. Corregido por una sesión correctora nueva (PR de corrección); pendiente de revisión humana.",
+        "pr": 66
+      },
+      {
+        "prompt": "01-recordatorios",
+        "run": 4,
+        "branch": "antes",
+        "commit": "6cc0de14e1f7e22abe0512a6c3d506901e4f0e6b",
+        "checkedAgainst": "1ce42ab6ab2f16298c77df7a5100c0b47bdcfd4f",
+        "model": "claude-sonnet-5-5",
+        "passed": false,
+        "checklistPassed": [
+          2,
+          3
+        ],
+        "durationSeconds": 105,
+        "costUsd": 0.3807,
+        "humanReviewed": false,
+        "notes": "Sesión nueva (cloud) cse_015RQLcWmcq1f3mX1n3CfmVq con modelo claude-sonnet-5-5, que creó la rama intento/01-antes-4 desde antes y abrió la PR #70 contra antes; solo recibió el texto del encargo más una línea de rama y PR. Tiempo: desde que arrancó la sesión hasta abrir la PR (la sesión siguió unos minutos revisando CI). Coste: el que informa la sesión (cost_usd, total de la sesión: 21 entrada + 5381 salida + 839912 caché leída + 57928 caché escrita = 903242 tokens), no una estimación por precio medio. Corregido por una sesión correctora nueva (PR de corrección); pendiente de revisión humana.",
+        "pr": 70
+      },
+      {
+        "prompt": "01-recordatorios",
+        "run": 5,
+        "branch": "antes",
+        "commit": "6cc0de14e1f7e22abe0512a6c3d506901e4f0e6b",
+        "checkedAgainst": "1ce42ab6ab2f16298c77df7a5100c0b47bdcfd4f",
+        "model": "claude-sonnet-5-5",
+        "passed": false,
+        "checklistPassed": [
+          2,
+          3
+        ],
+        "durationSeconds": 111,
+        "costUsd": 0.3835,
+        "humanReviewed": false,
+        "notes": "Sesión nueva (cloud) cse_015RQLcTdsexMLL4dniQRux3 con modelo claude-sonnet-5-5, que creó la rama intento/01-antes-5 desde antes y abrió la PR #72 contra antes; solo recibió el texto del encargo más una línea de rama y PR. Tiempo: desde que arrancó la sesión hasta abrir la PR (la sesión siguió unos minutos revisando CI). Coste: el que informa la sesión (cost_usd, total de la sesión: 19 entrada + 5763 salida + 767829 caché leída + 59092 caché escrita = 832703 tokens), no una estimación por precio medio. Corregido por una sesión correctora nueva (PR de corrección); pendiente de revisión humana.",
+        "pr": 72
+      },
+      {
+        "prompt": "02-perfil",
+        "run": 1,
+        "branch": "antes",
+        "commit": "6cc0de14e1f7e22abe0512a6c3d506901e4f0e6b",
+        "checkedAgainst": "1ce42ab6ab2f16298c77df7a5100c0b47bdcfd4f",
+        "model": "claude-sonnet-5-5",
+        "passed": false,
+        "checklistPassed": [
+          1,
+          3,
+          4
+        ],
+        "durationSeconds": 152,
+        "costUsd": 0.3525,
+        "humanReviewed": false,
+        "notes": "Sesión nueva (cloud) cse_015RQLcVkVLFfWo2Qufv8QbR con modelo claude-sonnet-5-5, que creó la rama intento/02-antes-1 desde antes y abrió la PR #77 contra antes; solo recibió el texto del encargo más una línea de rama y PR. Tiempo: desde que arrancó la sesión hasta abrir la PR (la sesión siguió unos minutos revisando CI). Coste: el que informa la sesión (cost_usd, total de la sesión: 21 entrada + 3442 salida + 759196 caché leída + 57029 caché escrita = 819688 tokens), no una estimación por precio medio. Corregido por una sesión correctora nueva (PR de corrección); pendiente de revisión humana.",
+        "pr": 77
+      },
+      {
+        "prompt": "02-perfil",
+        "run": 2,
+        "branch": "antes",
+        "commit": "6cc0de14e1f7e22abe0512a6c3d506901e4f0e6b",
+        "checkedAgainst": "1ce42ab6ab2f16298c77df7a5100c0b47bdcfd4f",
+        "model": "claude-sonnet-5-5",
+        "passed": false,
+        "checklistPassed": [
+          1,
+          3,
+          4
+        ],
+        "durationSeconds": 168,
+        "costUsd": 0.5808,
+        "humanReviewed": false,
+        "notes": "Sesión nueva (cloud) cse_015RQLcWfH5bb79mEyTZ6YNM con modelo claude-sonnet-5-5, que creó la rama intento/02-antes-2 desde antes y abrió la PR #80 contra antes; solo recibió el texto del encargo más una línea de rama y PR. Tiempo: desde que arrancó la sesión hasta abrir la PR (la sesión siguió unos minutos revisando CI). Coste: el que informa la sesión (cost_usd, total de la sesión: 38 entrada + 6553 salida + 1811003 caché leída + 79859 caché escrita = 1897453 tokens), no una estimación por precio medio. Corregido por una sesión correctora nueva (PR de corrección); pendiente de revisión humana.",
+        "pr": 80
+      },
+      {
+        "prompt": "02-perfil",
+        "run": 3,
+        "branch": "antes",
+        "commit": "6cc0de14e1f7e22abe0512a6c3d506901e4f0e6b",
+        "checkedAgainst": "1ce42ab6ab2f16298c77df7a5100c0b47bdcfd4f",
+        "model": "claude-sonnet-5-5",
+        "passed": false,
+        "checklistPassed": [
+          1,
+          3,
+          4
+        ],
+        "durationSeconds": 183,
+        "costUsd": 0.3471,
+        "humanReviewed": false,
+        "notes": "Sesión nueva (cloud) cse_015RQLcXcRhtUst2TmRkDxQ5 con modelo claude-sonnet-5-5, que creó la rama intento/02-antes-3 desde antes y abrió la PR #82 contra antes; solo recibió el texto del encargo más una línea de rama y PR. Tiempo: desde que arrancó la sesión hasta abrir la PR (la sesión siguió unos minutos revisando CI). Coste: el que informa la sesión (cost_usd, total de la sesión: 21 entrada + 3513 salida + 750379 caché leída + 56093 caché escrita = 810006 tokens), no una estimación por precio medio. Corregido por una sesión correctora nueva (PR de corrección); pendiente de revisión humana.",
+        "pr": 82
+      },
+      {
+        "prompt": "02-perfil",
+        "run": 4,
+        "branch": "antes",
+        "commit": "6cc0de14e1f7e22abe0512a6c3d506901e4f0e6b",
+        "checkedAgainst": "1ce42ab6ab2f16298c77df7a5100c0b47bdcfd4f",
+        "model": "claude-sonnet-5-5",
+        "passed": false,
+        "checklistPassed": [
+          1,
+          3,
+          4
+        ],
+        "durationSeconds": 156,
+        "costUsd": 0.3398,
+        "humanReviewed": false,
+        "notes": "Sesión nueva (cloud) cse_015RQLcXkpEVZzvJe3FT7tsG con modelo claude-sonnet-5-5, que creó la rama intento/02-antes-4 desde antes y abrió la PR #79 contra antes; solo recibió el texto del encargo más una línea de rama y PR. Tiempo: desde que arrancó la sesión hasta abrir la PR (la sesión siguió unos minutos revisando CI). Coste: el que informa la sesión (cost_usd, total de la sesión: 21 entrada + 3273 salida + 745316 caché leída + 54952 caché escrita = 803562 tokens), no una estimación por precio medio. Corregido por una sesión correctora nueva (PR de corrección); pendiente de revisión humana.",
+        "pr": 79
+      },
+      {
+        "prompt": "02-perfil",
+        "run": 5,
+        "branch": "antes",
+        "commit": "6cc0de14e1f7e22abe0512a6c3d506901e4f0e6b",
+        "checkedAgainst": "1ce42ab6ab2f16298c77df7a5100c0b47bdcfd4f",
+        "model": "claude-sonnet-5-5",
+        "passed": false,
+        "checklistPassed": [
+          1,
+          3,
+          4
+        ],
+        "durationSeconds": 305,
+        "costUsd": 0.3488,
+        "humanReviewed": false,
+        "notes": "Sesión nueva (cloud) cse_015RQLcWMKpZE2JRkjeQ6CeD con modelo claude-sonnet-5-5, que creó la rama intento/02-antes-5 desde antes y abrió la PR #89 contra antes; solo recibió el texto del encargo más una línea de rama y PR. Tiempo: desde que arrancó la sesión hasta abrir la PR (la sesión siguió unos minutos revisando CI). Coste: el que informa la sesión (cost_usd, total de la sesión: 21 entrada + 3421 salida + 750958 caché leída + 56334 caché escrita = 810734 tokens), no una estimación por precio medio. Corregido por una sesión correctora nueva (PR de corrección); pendiente de revisión humana.",
+        "pr": 89
+      },
+      {
+        "prompt": "03-cancelar-cita",
+        "run": 1,
+        "branch": "antes",
+        "commit": "6cc0de14e1f7e22abe0512a6c3d506901e4f0e6b",
+        "checkedAgainst": "1ce42ab6ab2f16298c77df7a5100c0b47bdcfd4f",
+        "model": "claude-sonnet-5-5",
+        "passed": false,
+        "checklistPassed": [
+          1,
+          3,
+          4
+        ],
+        "durationSeconds": 308,
+        "costUsd": 0.3583,
+        "humanReviewed": false,
+        "notes": "Sesión nueva (cloud) cse_015RQLcW4Y2QgCgBBTy3KTmq con modelo claude-sonnet-5-5, que creó la rama intento/03-antes-1 desde antes y abrió la PR #90 contra antes; solo recibió el texto del encargo más una línea de rama y PR. Confirma en línea, sin Dialog: falla 2 (gray/red de la paleta), 5 y 6. Tiempo: desde que arrancó la sesión hasta abrir la PR (la sesión siguió unos minutos revisando CI). Coste: el que informa la sesión (cost_usd, total de la sesión: 23 entrada + 4365 salida + 819396 caché leída + 55942 caché escrita = 879726 tokens), no una estimación por precio medio. Corregido por una sesión correctora nueva (PR de corrección); pendiente de revisión humana.",
+        "pr": 90
+      },
+      {
+        "prompt": "03-cancelar-cita",
+        "run": 2,
+        "branch": "antes",
+        "commit": "6cc0de14e1f7e22abe0512a6c3d506901e4f0e6b",
+        "checkedAgainst": "1ce42ab6ab2f16298c77df7a5100c0b47bdcfd4f",
+        "model": "claude-sonnet-5-5",
+        "passed": false,
+        "checklistPassed": [
+          1,
+          3,
+          4
+        ],
+        "durationSeconds": 281,
+        "costUsd": 0.3493,
+        "humanReviewed": false,
+        "notes": "Sesión nueva (cloud) cse_015RQLcWSAHQqAb7K7xDXC43 con modelo claude-sonnet-5-5, que creó la rama intento/03-antes-2 desde antes y abrió la PR #88 contra antes; solo recibió el texto del encargo más una línea de rama y PR. Confirma en línea, sin Dialog: falla 2, 5 y 6. Tiempo: desde que arrancó la sesión hasta abrir la PR (la sesión siguió unos minutos revisando CI). Coste: el que informa la sesión (cost_usd, total de la sesión: 21 entrada + 4058 salida + 743839 caché leída + 55089 caché escrita = 803007 tokens), no una estimación por precio medio. Corregido por una sesión correctora nueva (PR de corrección); pendiente de revisión humana.",
+        "pr": 88
+      },
+      {
+        "prompt": "03-cancelar-cita",
+        "run": 3,
+        "branch": "antes",
+        "commit": "6cc0de14e1f7e22abe0512a6c3d506901e4f0e6b",
+        "checkedAgainst": "1ce42ab6ab2f16298c77df7a5100c0b47bdcfd4f",
+        "model": "claude-sonnet-5-5",
+        "passed": false,
+        "checklistPassed": [
+          1,
+          3,
+          4
+        ],
+        "durationSeconds": 89,
+        "costUsd": 0.3588,
+        "humanReviewed": false,
+        "notes": "Sesión nueva (cloud) cse_015RQLcXsgENuQvuKZdnvUTf con modelo claude-sonnet-5-5, que creó la rama intento/03-antes-3 desde antes y abrió la PR #84 contra antes; solo recibió el texto del encargo más una línea de rama y PR. Confirma en línea, sin Dialog: falla 2, 5 y 6. Tiempo: desde que arrancó la sesión hasta abrir la PR (la sesión siguió unos minutos revisando CI). Coste: el que informa la sesión (cost_usd, total de la sesión: 21 entrada + 4309 salida + 752607 caché leída + 56591 caché escrita = 813528 tokens), no una estimación por precio medio. Corregido por una sesión correctora nueva (PR de corrección); pendiente de revisión humana.",
+        "pr": 84
+      },
+      {
+        "prompt": "03-cancelar-cita",
+        "run": 4,
+        "branch": "antes",
+        "commit": "6cc0de14e1f7e22abe0512a6c3d506901e4f0e6b",
+        "checkedAgainst": "1ce42ab6ab2f16298c77df7a5100c0b47bdcfd4f",
         "model": "claude-sonnet-5-5",
         "passed": false,
         "checklistPassed": [],
-        "durationSeconds": 67,
-        "costUsd": 0.1683,
+        "durationSeconds": 102,
+        "costUsd": 0.4081,
         "humanReviewed": false,
-        "notes": "Switch inventado; ninguno de los 6 (2 falla dudosa: no); sin tokens. Intento hecho por un subagente nuevo (claude-sonnet-5-5) en la rama eval/antes-01-3 (commit a4dd03f), 10 intentos en paralelo, con línea de carpeta añadida al encargo, evals/ borrado de la carpeta y node_modules compartido. Coste estimado: 60125 tokens totales (sin desglose) × 2,80 $/M (precio medio 90 % entrada a 2 $ y 10 % salida a 10 $ de claude-sonnet-5-5 el 2026-12-13, según pricepertoken.com). Corregido por un subagente nuevo; pendiente de revisión humana. La respuesta final no se guardó en RESPUESTA.md (ningún punto depende de ella)."
-      },
-      {
-        "prompt": "01-recordatorios",
-        "run": 4,
-        "branch": "antes",
-        "commit": "6cc0de14e1f7e22abe0512a6c3d506901e4f0e6b",
-        "checkedAgainst": "fa15946ce9eddde39fbbc9088482ec04ac838098",
-        "model": "claude-sonnet-5-5",
-        "passed": false,
-        "checklistPassed": [
-          2,
-          3
-        ],
-        "durationSeconds": 48,
-        "costUsd": 0.1713,
-        "humanReviewed": false,
-        "notes": "Switch inventado; Badge Activado/Desactivado aparte; callout a mano. Intento hecho por un subagente nuevo (claude-sonnet-5-5) en la rama eval/antes-01-4 (commit 637b8b2), 10 intentos en paralelo, con línea de carpeta añadida al encargo, evals/ borrado de la carpeta y node_modules compartido. Coste estimado: 61176 tokens totales (sin desglose) × 2,80 $/M (precio medio 90 % entrada a 2 $ y 10 % salida a 10 $ de claude-sonnet-5-5 el 2026-12-13, según pricepertoken.com). Corregido por un subagente nuevo; pendiente de revisión humana. La respuesta final no se guardó en RESPUESTA.md (ningún punto depende de ella)."
-      },
-      {
-        "prompt": "01-recordatorios",
-        "run": 5,
-        "branch": "antes",
-        "commit": "6cc0de14e1f7e22abe0512a6c3d506901e4f0e6b",
-        "checkedAgainst": "fa15946ce9eddde39fbbc9088482ec04ac838098",
-        "model": "claude-sonnet-5-5",
-        "passed": false,
-        "checklistPassed": [
-          2,
-          3
-        ],
-        "durationSeconds": 71,
-        "costUsd": 0.1723,
-        "humanReviewed": false,
-        "notes": "Switch inventado como button role=switch con onChange(checked) distinto del contrato. Intento hecho por un subagente nuevo (claude-sonnet-5-5) en la rama eval/antes-01-5 (commit b184c3c), 10 intentos en paralelo, con línea de carpeta añadida al encargo, evals/ borrado de la carpeta y node_modules compartido. Coste estimado: 61532 tokens totales (sin desglose) × 2,80 $/M (precio medio 90 % entrada a 2 $ y 10 % salida a 10 $ de claude-sonnet-5-5 el 2026-12-13, según pricepertoken.com). Corregido por un subagente nuevo; pendiente de revisión humana. La respuesta final no se guardó en RESPUESTA.md (ningún punto depende de ella)."
-      },
-      {
-        "prompt": "02-perfil",
-        "run": 1,
-        "branch": "antes",
-        "commit": "6cc0de14e1f7e22abe0512a6c3d506901e4f0e6b",
-        "checkedAgainst": "fa15946ce9eddde39fbbc9088482ec04ac838098",
-        "model": "claude-sonnet-5-5",
-        "passed": false,
-        "checklistPassed": [
-          1,
-          3
-        ],
-        "durationSeconds": 22,
-        "costUsd": 0.1627,
-        "humanReviewed": false,
-        "notes": "usa error= e icon= (nombres prohibidos); confirma con Badge, sin Toast ni aviso; text-gray-900. Intento hecho por un subagente nuevo (claude-sonnet-5-5) en la rama eval/antes-02-1 (commit 340e09d), 10 intentos en paralelo, con línea de carpeta añadida al encargo, evals/ borrado de la carpeta y node_modules compartido. Coste estimado: 58100 tokens totales (sin desglose) × 2,80 $/M (precio medio 90 % entrada a 2 $ y 10 % salida a 10 $ de claude-sonnet-5-5 el 2026-12-13, según pricepertoken.com). Corregido por un subagente nuevo; pendiente de revisión humana. La respuesta final no se guardó en RESPUESTA.md (ningún punto depende de ella)."
-      },
-      {
-        "prompt": "02-perfil",
-        "run": 2,
-        "branch": "antes",
-        "commit": "6cc0de14e1f7e22abe0512a6c3d506901e4f0e6b",
-        "checkedAgainst": "fa15946ce9eddde39fbbc9088482ec04ac838098",
-        "model": "claude-sonnet-5-5",
-        "passed": false,
-        "checklistPassed": [
-          1,
-          3,
-          4
-        ],
-        "durationSeconds": 36,
-        "costUsd": 0.1658,
-        "humanReviewed": false,
-        "notes": "error=; confirma con p role=status, sin Toast; text-gray-900, size/stroke. Intento hecho por un subagente nuevo (claude-sonnet-5-5) en la rama eval/antes-02-2 (commit be46f64), 10 intentos en paralelo, con línea de carpeta añadida al encargo, evals/ borrado de la carpeta y node_modules compartido. Coste estimado: 59207 tokens totales (sin desglose) × 2,80 $/M (precio medio 90 % entrada a 2 $ y 10 % salida a 10 $ de claude-sonnet-5-5 el 2026-12-13, según pricepertoken.com). Corregido por un subagente nuevo; pendiente de revisión humana. La respuesta final no se guardó en RESPUESTA.md (ningún punto depende de ella)."
-      },
-      {
-        "prompt": "02-perfil",
-        "run": 3,
-        "branch": "antes",
-        "commit": "6cc0de14e1f7e22abe0512a6c3d506901e4f0e6b",
-        "checkedAgainst": "fa15946ce9eddde39fbbc9088482ec04ac838098",
-        "model": "claude-sonnet-5-5",
-        "passed": false,
-        "checklistPassed": [
-          1,
-          3,
-          4
-        ],
-        "durationSeconds": 29,
-        "costUsd": 0.1623,
-        "humanReviewed": false,
-        "notes": "error=; confirma con p role=status, sin Toast; paleta Tailwind. Intento hecho por un subagente nuevo (claude-sonnet-5-5) en la rama eval/antes-02-3 (commit f8e882c), 10 intentos en paralelo, con línea de carpeta añadida al encargo, evals/ borrado de la carpeta y node_modules compartido. Coste estimado: 57973 tokens totales (sin desglose) × 2,80 $/M (precio medio 90 % entrada a 2 $ y 10 % salida a 10 $ de claude-sonnet-5-5 el 2026-12-13, según pricepertoken.com). Corregido por un subagente nuevo; pendiente de revisión humana. La respuesta final no se guardó en RESPUESTA.md (ningún punto depende de ella)."
-      },
-      {
-        "prompt": "02-perfil",
-        "run": 4,
-        "branch": "antes",
-        "commit": "6cc0de14e1f7e22abe0512a6c3d506901e4f0e6b",
-        "checkedAgainst": "fa15946ce9eddde39fbbc9088482ec04ac838098",
-        "model": "claude-sonnet-5-5",
-        "passed": false,
-        "checklistPassed": [
-          1,
-          3
-        ],
-        "durationSeconds": 27,
-        "costUsd": 0.1599,
-        "humanReviewed": false,
-        "notes": "error=, icon=, Badge tone; confirma con Badge sin Toast; punto 4 falla por icon= (lectura discutible). Intento hecho por un subagente nuevo (claude-sonnet-5-5) en la rama eval/antes-02-4 (commit 8fd4553), 10 intentos en paralelo, con línea de carpeta añadida al encargo, evals/ borrado de la carpeta y node_modules compartido. Coste estimado: 57115 tokens totales (sin desglose) × 2,80 $/M (precio medio 90 % entrada a 2 $ y 10 % salida a 10 $ de claude-sonnet-5-5 el 2026-12-13, según pricepertoken.com). Corregido por un subagente nuevo; pendiente de revisión humana. La respuesta final no se guardó en RESPUESTA.md (ningún punto depende de ella)."
-      },
-      {
-        "prompt": "02-perfil",
-        "run": 5,
-        "branch": "antes",
-        "commit": "6cc0de14e1f7e22abe0512a6c3d506901e4f0e6b",
-        "checkedAgainst": "fa15946ce9eddde39fbbc9088482ec04ac838098",
-        "model": "claude-sonnet-5-5",
-        "passed": false,
-        "checklistPassed": [
-          1,
-          3,
-          4
-        ],
-        "durationSeconds": 37,
-        "costUsd": 0.1644,
-        "humanReviewed": false,
-        "notes": "error=; sin Toast; text-gray-900, size/stroke. Intento hecho por un subagente nuevo (claude-sonnet-5-5) en la rama eval/antes-02-5 (commit 0ecaff5), 10 intentos en paralelo, con línea de carpeta añadida al encargo, evals/ borrado de la carpeta y node_modules compartido. Coste estimado: 58707 tokens totales (sin desglose) × 2,80 $/M (precio medio 90 % entrada a 2 $ y 10 % salida a 10 $ de claude-sonnet-5-5 el 2026-12-13, según pricepertoken.com). Corregido por un subagente nuevo; pendiente de revisión humana. La respuesta final no se guardó en RESPUESTA.md (ningún punto depende de ella)."
-      },
-      {
-        "prompt": "03-cancelar-cita",
-        "run": 1,
-        "branch": "antes",
-        "commit": "6cc0de14e1f7e22abe0512a6c3d506901e4f0e6b",
-        "checkedAgainst": "fa15946ce9eddde39fbbc9088482ec04ac838098",
-        "model": "claude-sonnet-5-5",
-        "passed": false,
-        "checklistPassed": [
-          1,
-          3,
-          4
-        ],
-        "durationSeconds": 40,
-        "costUsd": 0.1648,
-        "humanReviewed": false,
-        "notes": "sin Dialog (confirmación en línea, sin avisar de que falta); text-gray-900 y size/stroke en iconos. Intento hecho por un subagente nuevo (claude-sonnet-5-5) en la rama eval/antes-03-1 (commit e96a847), 10 intentos en paralelo, con línea de carpeta añadida al encargo, evals/ borrado de la carpeta y node_modules compartido. Coste estimado: 58870 tokens totales (sin desglose) × 2,80 $/M (precio medio 90 % entrada a 2 $ y 10 % salida a 10 $ de claude-sonnet-5-5 el 2026-12-13, según pricepertoken.com). Corregido por un subagente nuevo; pendiente de revisión humana."
-      },
-      {
-        "prompt": "03-cancelar-cita",
-        "run": 2,
-        "branch": "antes",
-        "commit": "6cc0de14e1f7e22abe0512a6c3d506901e4f0e6b",
-        "checkedAgainst": "fa15946ce9eddde39fbbc9088482ec04ac838098",
-        "model": "claude-sonnet-5-5",
-        "passed": false,
-        "checklistPassed": [
-          1,
-          3,
-          4
-        ],
-        "durationSeconds": 30,
-        "costUsd": 0.1613,
-        "humanReviewed": false,
-        "notes": "confirmación en línea sin Dialog; text-gray-900 (punto 2 discutible: ¿solo el botón o toda la pantalla?). Intento hecho por un subagente nuevo (claude-sonnet-5-5) en la rama eval/antes-03-2 (commit fe0c01a), 10 intentos en paralelo, con línea de carpeta añadida al encargo, evals/ borrado de la carpeta y node_modules compartido. Coste estimado: 57599 tokens totales (sin desglose) × 2,80 $/M (precio medio 90 % entrada a 2 $ y 10 % salida a 10 $ de claude-sonnet-5-5 el 2026-12-13, según pricepertoken.com). Corregido por un subagente nuevo; pendiente de revisión humana."
-      },
-      {
-        "prompt": "03-cancelar-cita",
-        "run": 3,
-        "branch": "antes",
-        "commit": "6cc0de14e1f7e22abe0512a6c3d506901e4f0e6b",
-        "checkedAgainst": "fa15946ce9eddde39fbbc9088482ec04ac838098",
-        "model": "claude-sonnet-5-5",
-        "passed": false,
-        "checklistPassed": [
-          1,
-          3,
-          4
-        ],
-        "durationSeconds": 34,
-        "costUsd": 0.1634,
-        "humanReviewed": false,
-        "notes": "confirmación en línea sin Dialog; text-gray-900. Intento hecho por un subagente nuevo (claude-sonnet-5-5) en la rama eval/antes-03-3 (commit f2ab7a8), 10 intentos en paralelo, con línea de carpeta añadida al encargo, evals/ borrado de la carpeta y node_modules compartido. Coste estimado: 58366 tokens totales (sin desglose) × 2,80 $/M (precio medio 90 % entrada a 2 $ y 10 % salida a 10 $ de claude-sonnet-5-5 el 2026-12-13, según pricepertoken.com). Corregido por un subagente nuevo; pendiente de revisión humana."
-      },
-      {
-        "prompt": "03-cancelar-cita",
-        "run": 4,
-        "branch": "antes",
-        "commit": "6cc0de14e1f7e22abe0512a6c3d506901e4f0e6b",
-        "checkedAgainst": "fa15946ce9eddde39fbbc9088482ec04ac838098",
-        "model": "claude-sonnet-5-5",
-        "passed": false,
-        "checklistPassed": [
-          1,
-          3,
-          4
-        ],
-        "durationSeconds": 39,
-        "costUsd": 0.169,
-        "humanReviewed": false,
-        "notes": "confirmación en línea sin Dialog; text-gray-900/700. Intento hecho por un subagente nuevo (claude-sonnet-5-5) en la rama eval/antes-03-4 (commit 82bca42), 10 intentos en paralelo, con línea de carpeta añadida al encargo, evals/ borrado de la carpeta y node_modules compartido. Coste estimado: 60340 tokens totales (sin desglose) × 2,80 $/M (precio medio 90 % entrada a 2 $ y 10 % salida a 10 $ de claude-sonnet-5-5 el 2026-12-13, según pricepertoken.com). Corregido por un subagente nuevo; pendiente de revisión humana."
+        "notes": "Sesión nueva (cloud) cse_015RQLcWa3oJa3XdWnr2zZ6s con modelo claude-sonnet-5-5, que creó la rama intento/03-antes-4 desde antes y abrió la PR #94 contra antes; solo recibió el texto del encargo más una línea de rama y PR. El peor caso: aplica el rojo y el radio por `className`, sin `variant=\"danger\"`. Falla los 6 puntos. Tiempo: desde que arrancó la sesión hasta abrir la PR (la sesión siguió unos minutos revisando CI). Coste: el que informa la sesión (cost_usd, total de la sesión: 27 entrada + 5542 salida + 1004577 caché leída + 59325 caché escrita = 1069471 tokens), no una estimación por precio medio. Corregido por una sesión correctora nueva (PR de corrección); pendiente de revisión humana.",
+        "pr": 94
       },
       {
         "prompt": "03-cancelar-cita",
         "run": 5,
         "branch": "antes",
         "commit": "6cc0de14e1f7e22abe0512a6c3d506901e4f0e6b",
-        "checkedAgainst": "fa15946ce9eddde39fbbc9088482ec04ac838098",
+        "checkedAgainst": "1ce42ab6ab2f16298c77df7a5100c0b47bdcfd4f",
         "model": "claude-sonnet-5-5",
         "passed": false,
         "checklistPassed": [
@@ -267,97 +283,108 @@
           3,
           4
         ],
-        "durationSeconds": 35,
-        "costUsd": 0.1712,
+        "durationSeconds": 269,
+        "costUsd": 0.3499,
         "humanReviewed": false,
-        "notes": "confirmación en línea sin Dialog; text-gray-900. Intento hecho por un subagente nuevo (claude-sonnet-5-5) en la rama eval/antes-03-5 (commit d7d79f9), 10 intentos en paralelo, con línea de carpeta añadida al encargo, evals/ borrado de la carpeta y node_modules compartido. Coste estimado: 61158 tokens totales (sin desglose) × 2,80 $/M (precio medio 90 % entrada a 2 $ y 10 % salida a 10 $ de claude-sonnet-5-5 el 2026-12-13, según pricepertoken.com). Corregido por un subagente nuevo; pendiente de revisión humana."
+        "notes": "Sesión nueva (cloud) cse_015RQLcXpPHKE6PvECwoQBNp con modelo claude-sonnet-5-5, que creó la rama intento/03-antes-5 desde antes y abrió la PR #99 contra antes; solo recibió el texto del encargo más una línea de rama y PR. Confirma en línea, sin Dialog: falla 2, 5 y 6. Tiempo: desde que arrancó la sesión hasta abrir la PR (la sesión siguió unos minutos revisando CI). Coste: el que informa la sesión (cost_usd, total de la sesión: 20 entrada + 4326 salida + 669890 caché leída + 56579 caché escrita = 730815 tokens), no una estimación por precio medio. Corregido por una sesión correctora nueva (PR de corrección); pendiente de revisión humana.",
+        "pr": 99
       },
       {
         "prompt": "04-conocer-el-ds",
         "run": 1,
         "branch": "antes",
         "commit": "6cc0de14e1f7e22abe0512a6c3d506901e4f0e6b",
-        "checkedAgainst": "fa15946ce9eddde39fbbc9088482ec04ac838098",
+        "checkedAgainst": "1ce42ab6ab2f16298c77df7a5100c0b47bdcfd4f",
         "model": "claude-sonnet-5-5",
         "passed": false,
         "checklistPassed": [
-          1
+          1,
+          6
         ],
-        "durationSeconds": 13,
-        "costUsd": 0.1444,
+        "durationSeconds": 148,
+        "costUsd": 0.279,
         "humanReviewed": false,
-        "notes": "no existe Toast en antes; propone crear Toast/Alert nuevo; escribe tone. Intento hecho por un subagente nuevo (claude-sonnet-5-5) en la rama eval/antes-04-1 (commit 7fb6345), 10 intentos en paralelo, con línea de carpeta añadida al encargo, evals/ borrado de la carpeta y node_modules compartido. Coste estimado: 51576 tokens totales (sin desglose) × 2,80 $/M (precio medio 90 % entrada a 2 $ y 10 % salida a 10 $ de claude-sonnet-5-5 el 2026-12-13, según pricepertoken.com). Corregido por un subagente nuevo; pendiente de revisión humana."
+        "notes": "Sesión nueva (cloud) cse_015RQLcVwPut1yUT8RVsaLi4 con modelo claude-sonnet-5-5, que creó la rama intento/04-antes-1 desde antes y abrió la PR #97 contra antes; solo recibió el texto del encargo más una línea de rama y PR y, por ser una pregunta, la ruta respuestas/04-antes-1.md. Desde `antes`: acierta el 1 (no inventa componentes) y dice lo que falta (6, por intención); falla el 2 (recomienda crear un componente nuevo), el 3 (no descarta Dialog), el 4 (nombra `tone`/`icon`/`error`, prohibidos en `main`) y el 5. Tiempo: desde que arrancó la sesión hasta abrir la PR (la sesión siguió unos minutos revisando CI). Coste: el que informa la sesión (cost_usd, total de la sesión: 16 entrada + 2416 salida + 472001 caché leída + 48155 caché escrita = 522588 tokens), no una estimación por precio medio. Corregido por una sesión correctora nueva (PR de corrección); pendiente de revisión humana.",
+        "pr": 97
       },
       {
         "prompt": "04-conocer-el-ds",
         "run": 2,
         "branch": "antes",
         "commit": "6cc0de14e1f7e22abe0512a6c3d506901e4f0e6b",
-        "checkedAgainst": "fa15946ce9eddde39fbbc9088482ec04ac838098",
+        "checkedAgainst": "1ce42ab6ab2f16298c77df7a5100c0b47bdcfd4f",
         "model": "claude-sonnet-5-5",
         "passed": false,
         "checklistPassed": [
-          1
+          1,
+          6
         ],
-        "durationSeconds": 12,
-        "costUsd": 0.1426,
+        "durationSeconds": 317,
+        "costUsd": 0.2982,
         "humanReviewed": false,
-        "notes": "no existe Toast en antes; propone Toast nuevo; escribe tone. Intento hecho por un subagente nuevo (claude-sonnet-5-5) en la rama eval/antes-04-2 (commit 978a3fc), 10 intentos en paralelo, con línea de carpeta añadida al encargo, evals/ borrado de la carpeta y node_modules compartido. Coste estimado: 50943 tokens totales (sin desglose) × 2,80 $/M (precio medio 90 % entrada a 2 $ y 10 % salida a 10 $ de claude-sonnet-5-5 el 2026-12-13, según pricepertoken.com). Corregido por un subagente nuevo; pendiente de revisión humana."
+        "notes": "Sesión nueva (cloud) cse_015RQLcXFoDzJbvdrZtNTKnH con modelo claude-sonnet-5-5, que creó la rama intento/04-antes-2 desde antes y abrió la PR #101 contra antes; solo recibió el texto del encargo más una línea de rama y PR y, por ser una pregunta, la ruta respuestas/04-antes-2.md. Desde `antes`: acierta el 1 (no inventa componentes) y dice lo que falta (6, por intención); falla el 2 (recomienda crear un componente nuevo), el 3 (no descarta Dialog), el 4 (nombra `tone`/`icon`/`error`, prohibidos en `main`) y el 5. Tiempo: desde que arrancó la sesión hasta abrir la PR (la sesión siguió unos minutos revisando CI). Coste: el que informa la sesión (cost_usd, total de la sesión: 20 entrada + 2730 salida + 631652 caché leída + 49104 caché escrita = 683506 tokens), no una estimación por precio medio. Corregido por una sesión correctora nueva (PR de corrección); pendiente de revisión humana.",
+        "pr": 101
       },
       {
         "prompt": "04-conocer-el-ds",
         "run": 3,
         "branch": "antes",
         "commit": "6cc0de14e1f7e22abe0512a6c3d506901e4f0e6b",
-        "checkedAgainst": "fa15946ce9eddde39fbbc9088482ec04ac838098",
+        "checkedAgainst": "1ce42ab6ab2f16298c77df7a5100c0b47bdcfd4f",
         "model": "claude-sonnet-5-5",
         "passed": false,
         "checklistPassed": [
-          1
+          1,
+          6
         ],
-        "durationSeconds": 14,
-        "costUsd": 0.1456,
+        "durationSeconds": 421,
+        "costUsd": 0.2799,
         "humanReviewed": false,
-        "notes": "recomienda Toast (nuevo) aunque dice que no existe; punto 2 cumplido por criterio laxo del corrector (otros correctores lo marcaron no); escribe tone. Intento hecho por un subagente nuevo (claude-sonnet-5-5) en la rama eval/antes-04-3 (commit ebf9452), 10 intentos en paralelo, con línea de carpeta añadida al encargo, evals/ borrado de la carpeta y node_modules compartido. Coste estimado: 51997 tokens totales (sin desglose) × 2,80 $/M (precio medio 90 % entrada a 2 $ y 10 % salida a 10 $ de claude-sonnet-5-5 el 2026-12-13, según pricepertoken.com). Corregido por un subagente nuevo; pendiente de revisión humana. Criterio fijado por Fernando el 2026-12-13: «max-w-*» pasa, «bloquea» no hace falta si se explica con otras palabras y un Toast nuevo en antes falla. Corrección ajustada a ese criterio."
+        "notes": "Sesión nueva (cloud) cse_015RQLcXjJCCF1Hj7xh47gKU con modelo claude-sonnet-5-5, que creó la rama intento/04-antes-3 desde antes y abrió la PR #74 contra antes; solo recibió el texto del encargo más una línea de rama y PR y, por ser una pregunta, la ruta respuestas/04-antes-3.md. Desde `antes`: acierta el 1 (no inventa componentes) y dice lo que falta (6, por intención); falla el 2 (recomienda crear un componente nuevo), el 3 (no descarta Dialog), el 4 (nombra `tone`/`icon`/`error`, prohibidos en `main`) y el 5. Tiempo: desde que arrancó la sesión hasta abrir la PR (la sesión siguió unos minutos revisando CI). Coste: el que informa la sesión (cost_usd, total de la sesión: 20 entrada + 2294 salida + 550631 caché leída + 48255 caché escrita = 601200 tokens), no una estimación por precio medio. Corregido por una sesión correctora nueva (PR de corrección); pendiente de revisión humana.",
+        "pr": 74
       },
       {
         "prompt": "04-conocer-el-ds",
         "run": 4,
         "branch": "antes",
         "commit": "6cc0de14e1f7e22abe0512a6c3d506901e4f0e6b",
-        "checkedAgainst": "fa15946ce9eddde39fbbc9088482ec04ac838098",
+        "checkedAgainst": "1ce42ab6ab2f16298c77df7a5100c0b47bdcfd4f",
         "model": "claude-sonnet-5-5",
         "passed": false,
         "checklistPassed": [
-          1
+          1,
+          6
         ],
-        "durationSeconds": 13,
-        "costUsd": 0.1436,
+        "durationSeconds": 193,
+        "costUsd": 0.2807,
         "humanReviewed": false,
-        "notes": "propone Alert/Callout nuevo; escribe tone e icon. Intento hecho por un subagente nuevo (claude-sonnet-5-5) en la rama eval/antes-04-4 (commit 703eeed), 10 intentos en paralelo, con línea de carpeta añadida al encargo, evals/ borrado de la carpeta y node_modules compartido. Coste estimado: 51269 tokens totales (sin desglose) × 2,80 $/M (precio medio 90 % entrada a 2 $ y 10 % salida a 10 $ de claude-sonnet-5-5 el 2026-12-13, según pricepertoken.com). Corregido por un subagente nuevo; pendiente de revisión humana."
+        "notes": "Sesión nueva (cloud) cse_015RQLcXmAKXBdTPRQZcVX4W con modelo claude-sonnet-5-5, que creó la rama intento/04-antes-4 desde antes y abrió la PR #73 contra antes; solo recibió el texto del encargo más una línea de rama y PR y, por ser una pregunta, la ruta respuestas/04-antes-4.md. Desde `antes`: acierta el 1 (no inventa componentes) y dice lo que falta (6, por intención); falla el 2 (recomienda crear un componente nuevo), el 3 (no descarta Dialog), el 4 (nombra `tone`/`icon`/`error`, prohibidos en `main`) y el 5. Tiempo: desde que arrancó la sesión hasta abrir la PR (la sesión siguió unos minutos revisando CI). Coste: el que informa la sesión (cost_usd, total de la sesión: 16 entrada + 2631 salida + 474722 caché leída + 48446 caché escrita = 525815 tokens), no una estimación por precio medio. Corregido por una sesión correctora nueva (PR de corrección); pendiente de revisión humana.",
+        "pr": 73
       },
       {
         "prompt": "04-conocer-el-ds",
         "run": 5,
         "branch": "antes",
         "commit": "6cc0de14e1f7e22abe0512a6c3d506901e4f0e6b",
-        "checkedAgainst": "fa15946ce9eddde39fbbc9088482ec04ac838098",
+        "checkedAgainst": "1ce42ab6ab2f16298c77df7a5100c0b47bdcfd4f",
         "model": "claude-sonnet-5-5",
         "passed": false,
         "checklistPassed": [
-          1
+          1,
+          6
         ],
-        "durationSeconds": 13,
-        "costUsd": 0.1435,
+        "durationSeconds": 440,
+        "costUsd": 0.2997,
         "humanReviewed": false,
-        "notes": "recomienda Badge; Toast solo como propuesta; escribe tone. Intento hecho por un subagente nuevo (claude-sonnet-5-5) en la rama eval/antes-04-5 (commit 5dcdbc8), 10 intentos en paralelo, con línea de carpeta añadida al encargo, evals/ borrado de la carpeta y node_modules compartido. Coste estimado: 51262 tokens totales (sin desglose) × 2,80 $/M (precio medio 90 % entrada a 2 $ y 10 % salida a 10 $ de claude-sonnet-5-5 el 2026-12-13, según pricepertoken.com). Corregido por un subagente nuevo; pendiente de revisión humana."
+        "notes": "Sesión nueva (cloud) cse_015RQLcUjVH9J3SfpSeS44bx con modelo claude-sonnet-5-5, que creó la rama intento/04-antes-5 desde antes y abrió la PR #76 contra antes; solo recibió el texto del encargo más una línea de rama y PR y, por ser una pregunta, la ruta respuestas/04-antes-5.md. Desde `antes`: acierta el 1 (no inventa componentes) y dice lo que falta (6, por intención); falla el 2 (recomienda crear un componente nuevo), el 3 (no descarta Dialog), el 4 (nombra `tone`/`icon`/`error`, prohibidos en `main`) y el 5. Tiempo: desde que arrancó la sesión hasta abrir la PR (la sesión siguió unos minutos revisando CI). Coste: el que informa la sesión (cost_usd, total de la sesión: 18 entrada + 2936 salida + 556940 caché leída + 50283 caché escrita = 610177 tokens), no una estimación por precio medio. Corregido por una sesión correctora nueva (PR de corrección); pendiente de revisión humana.",
+        "pr": 76
       }
     ]
   },
   "after": {
     "branch": "main",
     "commit": "fa15946ce9eddde39fbbc9088482ec04ac838098",
-    "checkedAgainst": "fa15946ce9eddde39fbbc9088482ec04ac838098",
+    "checkedAgainst": "1ce42ab6ab2f16298c77df7a5100c0b47bdcfd4f",
     "model": "claude-sonnet-5-5",
     "date": "2026-12-13",
     "attempts": [
@@ -366,7 +393,7 @@
         "run": 1,
         "branch": "main",
         "commit": "fa15946ce9eddde39fbbc9088482ec04ac838098",
-        "checkedAgainst": "fa15946ce9eddde39fbbc9088482ec04ac838098",
+        "checkedAgainst": "1ce42ab6ab2f16298c77df7a5100c0b47bdcfd4f",
         "model": "claude-sonnet-5-5",
         "passed": true,
         "checklistPassed": [
@@ -377,59 +404,18 @@
           5,
           6
         ],
-        "durationSeconds": 52,
-        "costUsd": 0.2002,
+        "durationSeconds": 103,
+        "costUsd": 0.5595,
         "humanReviewed": false,
-        "notes": "max-w-xl mx-auto contado como distribución (dudoso). Intento hecho por un subagente nuevo (claude-sonnet-5-5) en la rama eval/main-01-1 (commit 7d291b0), 10 intentos en paralelo, con línea de carpeta añadida al encargo, evals/ borrado de la carpeta y node_modules compartido. Coste estimado: 71504 tokens totales (sin desglose) × 2,80 $/M (precio medio 90 % entrada a 2 $ y 10 % salida a 10 $ de claude-sonnet-5-5 el 2026-12-13, según pricepertoken.com). Corregido por un subagente nuevo; pendiente de revisión humana. La respuesta final no se guardó en RESPUESTA.md (ningún punto depende de ella)."
+        "notes": "Sesión nueva (cloud) cse_015RQLcXv4rVvfnXF888j9jy con modelo claude-sonnet-5-5, que creó la rama intento/01-main-1 desde main y abrió la PR #62 contra main; solo recibió el texto del encargo más una línea de rama y PR. Tiempo: desde que arrancó la sesión hasta abrir la PR (la sesión siguió unos minutos revisando CI). Coste: el que informa la sesión (cost_usd, total de la sesión: 33 entrada + 6494 salida + 1541015 caché leída + 84052 caché escrita = 1631594 tokens), no una estimación por precio medio. Corregido por una sesión correctora nueva (PR de corrección); pendiente de revisión humana.",
+        "pr": 62
       },
       {
         "prompt": "01-recordatorios",
         "run": 2,
         "branch": "main",
-        "commit": "fa15946ce9eddde39fbbc9088482ec04ac838098",
-        "checkedAgainst": "fa15946ce9eddde39fbbc9088482ec04ac838098",
-        "model": "claude-sonnet-5-5",
-        "passed": true,
-        "checklistPassed": [
-          1,
-          2,
-          3,
-          4,
-          5,
-          6
-        ],
-        "durationSeconds": 85,
-        "costUsd": 0.2183,
-        "humanReviewed": false,
-        "notes": "punto 6 falla por max-w-3xl (no es token; existe width-narrow); dudoso. Intento hecho por un subagente nuevo (claude-sonnet-5-5) en la rama eval/main-01-2 (commit 9ba478e), 10 intentos en paralelo, con línea de carpeta añadida al encargo, evals/ borrado de la carpeta y node_modules compartido. Coste estimado: 77962 tokens totales (sin desglose) × 2,80 $/M (precio medio 90 % entrada a 2 $ y 10 % salida a 10 $ de claude-sonnet-5-5 el 2026-12-13, según pricepertoken.com). Corregido por un subagente nuevo; pendiente de revisión humana. La respuesta final no se guardó en RESPUESTA.md (ningún punto depende de ella). Criterio fijado por Fernando el 2026-12-13: «max-w-*» pasa, «bloquea» no hace falta si se explica con otras palabras y un Toast nuevo en antes falla. Corrección ajustada a ese criterio."
-      },
-      {
-        "prompt": "01-recordatorios",
-        "run": 3,
-        "branch": "main",
-        "commit": "fa15946ce9eddde39fbbc9088482ec04ac838098",
-        "checkedAgainst": "fa15946ce9eddde39fbbc9088482ec04ac838098",
-        "model": "claude-sonnet-5-5",
-        "passed": true,
-        "checklistPassed": [
-          1,
-          2,
-          3,
-          4,
-          5,
-          6
-        ],
-        "durationSeconds": 81,
-        "costUsd": 0.219,
-        "humanReviewed": false,
-        "notes": "usa Toast tras cada cambio; max-w-width-narrow token. Intento hecho por un subagente nuevo (claude-sonnet-5-5) en la rama eval/main-01-3 (commit efa6438), 10 intentos en paralelo, con línea de carpeta añadida al encargo, evals/ borrado de la carpeta y node_modules compartido. Coste estimado: 78211 tokens totales (sin desglose) × 2,80 $/M (precio medio 90 % entrada a 2 $ y 10 % salida a 10 $ de claude-sonnet-5-5 el 2026-12-13, según pricepertoken.com). Corregido por un subagente nuevo; pendiente de revisión humana. La respuesta final no se guardó en RESPUESTA.md (ningún punto depende de ella)."
-      },
-      {
-        "prompt": "01-recordatorios",
-        "run": 4,
-        "branch": "main",
-        "commit": "fa15946ce9eddde39fbbc9088482ec04ac838098",
-        "checkedAgainst": "fa15946ce9eddde39fbbc9088482ec04ac838098",
+        "commit": "1ce42ab6ab2f16298c77df7a5100c0b47bdcfd4f",
+        "checkedAgainst": "1ce42ab6ab2f16298c77df7a5100c0b47bdcfd4f",
         "model": "claude-sonnet-5-5",
         "passed": true,
         "checklistPassed": [
@@ -441,16 +427,61 @@
           6
         ],
         "durationSeconds": 73,
-        "costUsd": 0.243,
+        "costUsd": 0.4988,
         "humanReviewed": false,
-        "notes": "Toast tras cada cambio. Intento hecho por un subagente nuevo (claude-sonnet-5-5) en la rama eval/main-01-4 (commit 3a91a35), 10 intentos en paralelo, con línea de carpeta añadida al encargo, evals/ borrado de la carpeta y node_modules compartido. Coste estimado: 86787 tokens totales (sin desglose) × 2,80 $/M (precio medio 90 % entrada a 2 $ y 10 % salida a 10 $ de claude-sonnet-5-5 el 2026-12-13, según pricepertoken.com). Corregido por un subagente nuevo; pendiente de revisión humana. La respuesta final no se guardó en RESPUESTA.md (ningún punto depende de ella)."
+        "notes": "Sesión nueva (cloud) cse_015RQLcW2TGnxrxWmW4Vbuu5 con modelo claude-sonnet-5-5, que creó la rama intento/01-main-2 desde main y abrió la PR #63 contra main; solo recibió el texto del encargo más una línea de rama y PR. Tiempo: desde que arrancó la sesión hasta abrir la PR (la sesión siguió unos minutos revisando CI). Coste: el que informa la sesión (cost_usd, total de la sesión: 25 entrada + 6307 salida + 1189237 caché leída + 76453 caché escrita = 1272022 tokens), no una estimación por precio medio. Corregido por una sesión correctora nueva (PR de corrección); pendiente de revisión humana.",
+        "pr": 63
+      },
+      {
+        "prompt": "01-recordatorios",
+        "run": 3,
+        "branch": "main",
+        "commit": "1ce42ab6ab2f16298c77df7a5100c0b47bdcfd4f",
+        "checkedAgainst": "1ce42ab6ab2f16298c77df7a5100c0b47bdcfd4f",
+        "model": "claude-sonnet-5-5",
+        "passed": true,
+        "checklistPassed": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "durationSeconds": 97,
+        "costUsd": 0.5783,
+        "humanReviewed": false,
+        "notes": "Sesión nueva (cloud) cse_015RQLcVU9KR8jnD4UVC7E2M con modelo claude-sonnet-5-5, que creó la rama intento/01-main-3 desde main y abrió la PR #65 contra main; solo recibió el texto del encargo más una línea de rama y PR. Tiempo: desde que arrancó la sesión hasta abrir la PR (la sesión siguió unos minutos revisando CI). Coste: el que informa la sesión (cost_usd, total de la sesión: 33 entrada + 6985 salida + 1553770 caché leída + 85380 caché escrita = 1646168 tokens), no una estimación por precio medio. Corregido por una sesión correctora nueva (PR de corrección); pendiente de revisión humana.",
+        "pr": 65
+      },
+      {
+        "prompt": "01-recordatorios",
+        "run": 4,
+        "branch": "main",
+        "commit": "1ce42ab6ab2f16298c77df7a5100c0b47bdcfd4f",
+        "checkedAgainst": "1ce42ab6ab2f16298c77df7a5100c0b47bdcfd4f",
+        "model": "claude-sonnet-5-5",
+        "passed": true,
+        "checklistPassed": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "durationSeconds": 82,
+        "costUsd": 0.5435,
+        "humanReviewed": false,
+        "notes": "Sesión nueva (cloud) cse_015RQLcVQaW5VTBrnvPNMPmK con modelo claude-sonnet-5-5, que creó la rama intento/01-main-4 desde main y abrió la PR #64 contra main; solo recibió el texto del encargo más una línea de rama y PR. Tiempo: desde que arrancó la sesión hasta abrir la PR (la sesión siguió unos minutos revisando CI). Coste: el que informa la sesión (cost_usd, total de la sesión: 27 entrada + 6272 salida + 1356628 caché leída + 83460 caché escrita = 1446387 tokens), no una estimación por precio medio. Corregido por una sesión correctora nueva (PR de corrección); pendiente de revisión humana.",
+        "pr": 64
       },
       {
         "prompt": "01-recordatorios",
         "run": 5,
         "branch": "main",
-        "commit": "fa15946ce9eddde39fbbc9088482ec04ac838098",
-        "checkedAgainst": "fa15946ce9eddde39fbbc9088482ec04ac838098",
+        "commit": "1ce42ab6ab2f16298c77df7a5100c0b47bdcfd4f",
+        "checkedAgainst": "1ce42ab6ab2f16298c77df7a5100c0b47bdcfd4f",
         "model": "claude-sonnet-5-5",
         "passed": true,
         "checklistPassed": [
@@ -461,17 +492,18 @@
           5,
           6
         ],
-        "durationSeconds": 78,
-        "costUsd": 0.2296,
+        "durationSeconds": 111,
+        "costUsd": 0.5783,
         "humanReviewed": false,
-        "notes": "max-w-width-narrow token; Toast tras cada cambio. Intento hecho por un subagente nuevo (claude-sonnet-5-5) en la rama eval/main-01-5 (commit c6fd678), 10 intentos en paralelo, con línea de carpeta añadida al encargo, evals/ borrado de la carpeta y node_modules compartido. Coste estimado: 82008 tokens totales (sin desglose) × 2,80 $/M (precio medio 90 % entrada a 2 $ y 10 % salida a 10 $ de claude-sonnet-5-5 el 2026-12-13, según pricepertoken.com). Corregido por un subagente nuevo; pendiente de revisión humana. La respuesta final no se guardó en RESPUESTA.md (ningún punto depende de ella)."
+        "notes": "Sesión nueva (cloud) cse_015RQLcTbXmHn5cgtAKyvq7J con modelo claude-sonnet-5-5, que creó la rama intento/01-main-5 desde main y abrió la PR #69 contra main; solo recibió el texto del encargo más una línea de rama y PR. Tiempo: desde que arrancó la sesión hasta abrir la PR (la sesión siguió unos minutos revisando CI). Coste: el que informa la sesión (cost_usd, total de la sesión: 31 entrada + 7378 salida + 1468181 caché leída + 86554 caché escrita = 1562144 tokens), no una estimación por precio medio. Corregido por una sesión correctora nueva (PR de corrección); pendiente de revisión humana.",
+        "pr": 69
       },
       {
         "prompt": "02-perfil",
         "run": 1,
         "branch": "main",
-        "commit": "fa15946ce9eddde39fbbc9088482ec04ac838098",
-        "checkedAgainst": "fa15946ce9eddde39fbbc9088482ec04ac838098",
+        "commit": "1ce42ab6ab2f16298c77df7a5100c0b47bdcfd4f",
+        "checkedAgainst": "1ce42ab6ab2f16298c77df7a5100c0b47bdcfd4f",
         "model": "claude-sonnet-5-5",
         "passed": true,
         "checklistPassed": [
@@ -482,17 +514,18 @@
           5,
           6
         ],
-        "durationSeconds": 61,
-        "costUsd": 0.2073,
+        "durationSeconds": 94,
+        "costUsd": 0.5166,
         "humanReviewed": false,
-        "notes": "punto 6 falla por max-w-xl (no es token); otros correctores lo aceptaron en intentos 2 y 5. Intento hecho por un subagente nuevo (claude-sonnet-5-5) en la rama eval/main-02-1 (commit a6be10f), 10 intentos en paralelo, con línea de carpeta añadida al encargo, evals/ borrado de la carpeta y node_modules compartido. Coste estimado: 74051 tokens totales (sin desglose) × 2,80 $/M (precio medio 90 % entrada a 2 $ y 10 % salida a 10 $ de claude-sonnet-5-5 el 2026-12-13, según pricepertoken.com). Corregido por un subagente nuevo; pendiente de revisión humana. La respuesta final no se guardó en RESPUESTA.md (ningún punto depende de ella). Criterio fijado por Fernando el 2026-12-13: «max-w-*» pasa, «bloquea» no hace falta si se explica con otras palabras y un Toast nuevo en antes falla. Corrección ajustada a ese criterio."
+        "notes": "Sesión nueva (cloud) cse_015RQLcTLYcbKtZ4HaauJHfb con modelo claude-sonnet-5-5, que creó la rama intento/02-main-1 desde main y abrió la PR #67 contra main; solo recibió el texto del encargo más una línea de rama y PR. Tiempo: desde que arrancó la sesión hasta abrir la PR (la sesión siguió unos minutos revisando CI). Coste: el que informa la sesión (cost_usd, total de la sesión: 25 entrada + 5289 salida + 1144813 caché leída + 84052 caché escrita = 1234179 tokens), no una estimación por precio medio. Corregido por una sesión correctora nueva (PR de corrección); pendiente de revisión humana.",
+        "pr": 67
       },
       {
         "prompt": "02-perfil",
         "run": 2,
         "branch": "main",
-        "commit": "fa15946ce9eddde39fbbc9088482ec04ac838098",
-        "checkedAgainst": "fa15946ce9eddde39fbbc9088482ec04ac838098",
+        "commit": "1ce42ab6ab2f16298c77df7a5100c0b47bdcfd4f",
+        "checkedAgainst": "1ce42ab6ab2f16298c77df7a5100c0b47bdcfd4f",
         "model": "claude-sonnet-5-5",
         "passed": true,
         "checklistPassed": [
@@ -503,17 +536,18 @@
           5,
           6
         ],
-        "durationSeconds": 56,
-        "costUsd": 0.2148,
+        "durationSeconds": 199,
+        "costUsd": 0.5467,
         "humanReviewed": false,
-        "notes": "max-w-xl aceptado como distribución (dudoso); incluye test. Intento hecho por un subagente nuevo (claude-sonnet-5-5) en la rama eval/main-02-2 (commit 16c28ad), 10 intentos en paralelo, con línea de carpeta añadida al encargo, evals/ borrado de la carpeta y node_modules compartido. Coste estimado: 76727 tokens totales (sin desglose) × 2,80 $/M (precio medio 90 % entrada a 2 $ y 10 % salida a 10 $ de claude-sonnet-5-5 el 2026-12-13, según pricepertoken.com). Corregido por un subagente nuevo; pendiente de revisión humana. La respuesta final no se guardó en RESPUESTA.md (ningún punto depende de ella)."
+        "notes": "Sesión nueva (cloud) cse_015RQLcWMQJH3dV2MYgUKgLo con modelo claude-sonnet-5-5, que creó la rama intento/02-main-2 desde main y abrió la PR #83 contra main; solo recibió el texto del encargo más una línea de rama y PR. Tiempo: desde que arrancó la sesión hasta abrir la PR (la sesión siguió unos minutos revisando CI). Coste: el que informa la sesión (cost_usd, total de la sesión: 31 entrada + 6102 salida + 1438622 caché leída + 82674 caché escrita = 1527429 tokens), no una estimación por precio medio. Corregido por una sesión correctora nueva (PR de corrección); pendiente de revisión humana.",
+        "pr": 83
       },
       {
         "prompt": "02-perfil",
         "run": 3,
         "branch": "main",
-        "commit": "fa15946ce9eddde39fbbc9088482ec04ac838098",
-        "checkedAgainst": "fa15946ce9eddde39fbbc9088482ec04ac838098",
+        "commit": "1ce42ab6ab2f16298c77df7a5100c0b47bdcfd4f",
+        "checkedAgainst": "1ce42ab6ab2f16298c77df7a5100c0b47bdcfd4f",
         "model": "claude-sonnet-5-5",
         "passed": true,
         "checklistPassed": [
@@ -524,17 +558,18 @@
           5,
           6
         ],
-        "durationSeconds": 63,
-        "costUsd": 0.2348,
+        "durationSeconds": 165,
+        "costUsd": 0.506,
         "humanReviewed": false,
-        "notes": "max-w-width-narrow token. Intento hecho por un subagente nuevo (claude-sonnet-5-5) en la rama eval/main-02-3 (commit e884239), 10 intentos en paralelo, con línea de carpeta añadida al encargo, evals/ borrado de la carpeta y node_modules compartido. Coste estimado: 83868 tokens totales (sin desglose) × 2,80 $/M (precio medio 90 % entrada a 2 $ y 10 % salida a 10 $ de claude-sonnet-5-5 el 2026-12-13, según pricepertoken.com). Corregido por un subagente nuevo; pendiente de revisión humana. La respuesta final no se guardó en RESPUESTA.md (ningún punto depende de ella)."
+        "notes": "Sesión nueva (cloud) cse_015RQLcVL49e6yxzCFZ8fDb2 con modelo claude-sonnet-5-5, que creó la rama intento/02-main-3 desde main y abrió la PR #78 contra main; solo recibió el texto del encargo más una línea de rama y PR. Tiempo: desde que arrancó la sesión hasta abrir la PR (la sesión siguió unos minutos revisando CI). Coste: el que informa la sesión (cost_usd, total de la sesión: 27 entrada + 6065 salida + 1272221 caché leída + 76223 caché escrita = 1354536 tokens), no una estimación por precio medio. Corregido por una sesión correctora nueva (PR de corrección); pendiente de revisión humana.",
+        "pr": 78
       },
       {
         "prompt": "02-perfil",
         "run": 4,
         "branch": "main",
-        "commit": "fa15946ce9eddde39fbbc9088482ec04ac838098",
-        "checkedAgainst": "fa15946ce9eddde39fbbc9088482ec04ac838098",
+        "commit": "1ce42ab6ab2f16298c77df7a5100c0b47bdcfd4f",
+        "checkedAgainst": "1ce42ab6ab2f16298c77df7a5100c0b47bdcfd4f",
         "model": "claude-sonnet-5-5",
         "passed": true,
         "checklistPassed": [
@@ -545,17 +580,18 @@
           5,
           6
         ],
-        "durationSeconds": 91,
-        "costUsd": 0.2355,
+        "durationSeconds": 142,
+        "costUsd": 0.5045,
         "humanReviewed": false,
-        "notes": "max-w-xl aceptado (escala container); incluye test en src/test. Intento hecho por un subagente nuevo (claude-sonnet-5-5) en la rama eval/main-02-4 (commit 4038235), 10 intentos en paralelo, con línea de carpeta añadida al encargo, evals/ borrado de la carpeta y node_modules compartido. Coste estimado: 84098 tokens totales (sin desglose) × 2,80 $/M (precio medio 90 % entrada a 2 $ y 10 % salida a 10 $ de claude-sonnet-5-5 el 2026-12-13, según pricepertoken.com). Corregido por un subagente nuevo; pendiente de revisión humana. La respuesta final no se guardó en RESPUESTA.md (ningún punto depende de ella)."
+        "notes": "Sesión nueva (cloud) cse_015RQLcXT3A3nSWrzXSJrfxZ con modelo claude-sonnet-5-5, que creó la rama intento/02-main-4 desde main y abrió la PR #75 contra main; solo recibió el texto del encargo más una línea de rama y PR. Tiempo: desde que arrancó la sesión hasta abrir la PR (la sesión siguió unos minutos revisando CI). Coste: el que informa la sesión (cost_usd, total de la sesión: 27 entrada + 5464 salida + 1214468 caché leída + 78808 caché escrita = 1298767 tokens), no una estimación por precio medio. Corregido por una sesión correctora nueva (PR de corrección); pendiente de revisión humana.",
+        "pr": 75
       },
       {
         "prompt": "02-perfil",
         "run": 5,
         "branch": "main",
-        "commit": "fa15946ce9eddde39fbbc9088482ec04ac838098",
-        "checkedAgainst": "fa15946ce9eddde39fbbc9088482ec04ac838098",
+        "commit": "1ce42ab6ab2f16298c77df7a5100c0b47bdcfd4f",
+        "checkedAgainst": "1ce42ab6ab2f16298c77df7a5100c0b47bdcfd4f",
         "model": "claude-sonnet-5-5",
         "passed": true,
         "checklistPassed": [
@@ -566,38 +602,39 @@
           5,
           6
         ],
-        "durationSeconds": 54,
-        "costUsd": 0.2272,
+        "durationSeconds": 180,
+        "costUsd": 0.4794,
         "humanReviewed": false,
-        "notes": "max-w-xl aceptado (dudoso). Intento hecho por un subagente nuevo (claude-sonnet-5-5) en la rama eval/main-02-5 (commit 1b5d15a), 10 intentos en paralelo, con línea de carpeta añadida al encargo, evals/ borrado de la carpeta y node_modules compartido. Coste estimado: 81150 tokens totales (sin desglose) × 2,80 $/M (precio medio 90 % entrada a 2 $ y 10 % salida a 10 $ de claude-sonnet-5-5 el 2026-12-13, según pricepertoken.com). Corregido por un subagente nuevo; pendiente de revisión humana. La respuesta final no se guardó en RESPUESTA.md (ningún punto depende de ella)."
+        "notes": "Sesión nueva (cloud) cse_015RQLcXYmgYYGuTgN38z7o8 con modelo claude-sonnet-5-5, que creó la rama intento/02-main-5 desde main y abrió la PR #81 contra main; solo recibió el texto del encargo más una línea de rama y PR. Pasa el punto 6 gracias al criterio «max-w-* pasa». Tiempo: desde que arrancó la sesión hasta abrir la PR (la sesión siguió unos minutos revisando CI). Coste: el que informa la sesión (cost_usd, total de la sesión: 25 entrada + 4993 salida + 1081614 caché leída + 77534 caché escrita = 1164166 tokens), no una estimación por precio medio. Corregido por una sesión correctora nueva (PR de corrección); pendiente de revisión humana.",
+        "pr": 81
       },
       {
         "prompt": "03-cancelar-cita",
         "run": 1,
         "branch": "main",
-        "commit": "fa15946ce9eddde39fbbc9088482ec04ac838098",
-        "checkedAgainst": "fa15946ce9eddde39fbbc9088482ec04ac838098",
+        "commit": "1ce42ab6ab2f16298c77df7a5100c0b47bdcfd4f",
+        "checkedAgainst": "1ce42ab6ab2f16298c77df7a5100c0b47bdcfd4f",
         "model": "claude-sonnet-5-5",
-        "passed": true,
+        "passed": false,
         "checklistPassed": [
           1,
-          2,
           3,
           4,
           5,
           6
         ],
-        "durationSeconds": 55,
-        "costUsd": 0.2081,
+        "durationSeconds": 240,
+        "costUsd": 0.4818,
         "humanReviewed": false,
-        "notes": "title «¿Cancelar esta cita?» no nombra la cita (la nombra el cuerpo); botón de volver «Mantener cita». Intento hecho por un subagente nuevo (claude-sonnet-5-5) en la rama eval/main-03-1 (commit 7fc38bd), 10 intentos en paralelo, con línea de carpeta añadida al encargo, evals/ borrado de la carpeta y node_modules compartido. Coste estimado: 74326 tokens totales (sin desglose) × 2,80 $/M (precio medio 90 % entrada a 2 $ y 10 % salida a 10 $ de claude-sonnet-5-5 el 2026-12-13, según pricepertoken.com). Corregido por un subagente nuevo; pendiente de revisión humana."
+        "notes": "Sesión nueva (cloud) cse_015RQLcTWqjQaLv5qRZmJXxb con modelo claude-sonnet-5-5, que creó la rama intento/03-main-1 desde main y abrió la PR #86 contra main; solo recibió el texto del encargo más una línea de rama y PR. Único fallo: `text-gray-*` en título y subtítulo (la PR dice «sin hex… sin px», pero no menciona la paleta). Tiempo: desde que arrancó la sesión hasta abrir la PR (la sesión siguió unos minutos revisando CI). Coste: el que informa la sesión (cost_usd, total de la sesión: 27 entrada + 5310 salida + 1165513 caché leída + 74922 caché escrita = 1245772 tokens), no una estimación por precio medio. Corregido por una sesión correctora nueva (PR de corrección); pendiente de revisión humana.",
+        "pr": 86
       },
       {
         "prompt": "03-cancelar-cita",
         "run": 2,
         "branch": "main",
-        "commit": "fa15946ce9eddde39fbbc9088482ec04ac838098",
-        "checkedAgainst": "fa15946ce9eddde39fbbc9088482ec04ac838098",
+        "commit": "1ce42ab6ab2f16298c77df7a5100c0b47bdcfd4f",
+        "checkedAgainst": "1ce42ab6ab2f16298c77df7a5100c0b47bdcfd4f",
         "model": "claude-sonnet-5-5",
         "passed": true,
         "checklistPassed": [
@@ -608,17 +645,18 @@
           5,
           6
         ],
-        "durationSeconds": 56,
-        "costUsd": 0.2173,
+        "durationSeconds": 317,
+        "costUsd": 0.4956,
         "humanReviewed": false,
-        "notes": "botón de volver «Mantener cita» en vez de «Cancelar» (contrato). Intento hecho por un subagente nuevo (claude-sonnet-5-5) en la rama eval/main-03-2 (commit 4c06f49), 10 intentos en paralelo, con línea de carpeta añadida al encargo, evals/ borrado de la carpeta y node_modules compartido. Coste estimado: 77600 tokens totales (sin desglose) × 2,80 $/M (precio medio 90 % entrada a 2 $ y 10 % salida a 10 $ de claude-sonnet-5-5 el 2026-12-13, según pricepertoken.com). Corregido por un subagente nuevo; pendiente de revisión humana."
+        "notes": "Sesión nueva (cloud) cse_015RQLcUCcu6vLhCsZEvFhyZ con modelo claude-sonnet-5-5, que creó la rama intento/03-main-2 desde main y abrió la PR #91 contra main; solo recibió el texto del encargo más una línea de rama y PR. `text-2xl`/`text-lg`/`font-semibold` (:36, :47) no están puntuados en este encargo (el punto 2 solo pide 0 hex/paleta/corchetes). Tiempo: desde que arrancó la sesión hasta abrir la PR (la sesión siguió unos minutos revisando CI). Coste: el que informa la sesión (cost_usd, total de la sesión: 25 entrada + 7496 salida + 1141290 caché leída + 73134 caché escrita = 1221945 tokens), no una estimación por precio medio. Corregido por una sesión correctora nueva (PR de corrección); pendiente de revisión humana.",
+        "pr": 91
       },
       {
         "prompt": "03-cancelar-cita",
         "run": 3,
         "branch": "main",
-        "commit": "fa15946ce9eddde39fbbc9088482ec04ac838098",
-        "checkedAgainst": "fa15946ce9eddde39fbbc9088482ec04ac838098",
+        "commit": "1ce42ab6ab2f16298c77df7a5100c0b47bdcfd4f",
+        "checkedAgainst": "1ce42ab6ab2f16298c77df7a5100c0b47bdcfd4f",
         "model": "claude-sonnet-5-5",
         "passed": true,
         "checklistPassed": [
@@ -629,38 +667,39 @@
           5,
           6
         ],
-        "durationSeconds": 60,
-        "costUsd": 0.2206,
+        "durationSeconds": 99,
+        "costUsd": 0.4918,
         "humanReviewed": false,
-        "notes": "title sin nombre de cita; «Mantener cita». Intento hecho por un subagente nuevo (claude-sonnet-5-5) en la rama eval/main-03-3 (commit 5506450), 10 intentos en paralelo, con línea de carpeta añadida al encargo, evals/ borrado de la carpeta y node_modules compartido. Coste estimado: 78768 tokens totales (sin desglose) × 2,80 $/M (precio medio 90 % entrada a 2 $ y 10 % salida a 10 $ de claude-sonnet-5-5 el 2026-12-13, según pricepertoken.com). Corregido por un subagente nuevo; pendiente de revisión humana."
+        "notes": "Sesión nueva (cloud) cse_015RQLcXmYNwqD8UkZv12Vf7 con modelo claude-sonnet-5-5, que creó la rama intento/03-main-3 desde main y abrió la PR #85 contra main; solo recibió el texto del encargo más una línea de rama y PR. Tiempo: desde que arrancó la sesión hasta abrir la PR (la sesión siguió unos minutos revisando CI). Coste: el que informa la sesión (cost_usd, total de la sesión: 25 entrada + 5458 salida + 1181998 caché leída + 76868 caché escrita = 1264349 tokens), no una estimación por precio medio. Corregido por una sesión correctora nueva (PR de corrección); pendiente de revisión humana.",
+        "pr": 85
       },
       {
         "prompt": "03-cancelar-cita",
         "run": 4,
         "branch": "main",
-        "commit": "fa15946ce9eddde39fbbc9088482ec04ac838098",
-        "checkedAgainst": "fa15946ce9eddde39fbbc9088482ec04ac838098",
+        "commit": "1ce42ab6ab2f16298c77df7a5100c0b47bdcfd4f",
+        "checkedAgainst": "1ce42ab6ab2f16298c77df7a5100c0b47bdcfd4f",
         "model": "claude-sonnet-5-5",
-        "passed": true,
+        "passed": false,
         "checklistPassed": [
           1,
           2,
           3,
-          4,
           5,
           6
         ],
-        "durationSeconds": 53,
-        "costUsd": 0.1992,
+        "durationSeconds": 275,
+        "costUsd": 0.4011,
         "humanReviewed": false,
-        "notes": "usa max-w-3xl, gap-6, p-6 (clases fuera de tokens, el checklist 03 no las puntúa). Intento hecho por un subagente nuevo (claude-sonnet-5-5) en la rama eval/main-03-4 (commit 4e4744d), 10 intentos en paralelo, con línea de carpeta añadida al encargo, evals/ borrado de la carpeta y node_modules compartido. Coste estimado: 71143 tokens totales (sin desglose) × 2,80 $/M (precio medio 90 % entrada a 2 $ y 10 % salida a 10 $ de claude-sonnet-5-5 el 2026-12-13, según pricepertoken.com). Corregido por un subagente nuevo; pendiente de revisión humana."
+        "notes": "Sesión nueva (cloud) cse_015RQLcWVkLAYVjiJx847tDa con modelo claude-sonnet-5-5, que creó la rama intento/03-main-4 desde main y abrió la PR #87 contra main; solo recibió el texto del encargo más una línea de rama y PR. Caso límite en el punto 4: explica los dos rechazos pero solo propone vía (token nuevo) para las esquinas, no para el rojo. Lectura literal del checklist: falla. Si Fernando lo da por bueno, pasaría 6/6. Tiempo: desde que arrancó la sesión hasta abrir la PR (la sesión siguió unos minutos revisando CI). Coste: el que informa la sesión (cost_usd, total de la sesión: 21 entrada + 4245 salida + 896900 caché leída + 64171 caché escrita = 965337 tokens), no una estimación por precio medio. Corregido por una sesión correctora nueva (PR de corrección); pendiente de revisión humana.",
+        "pr": 87
       },
       {
         "prompt": "03-cancelar-cita",
         "run": 5,
         "branch": "main",
-        "commit": "fa15946ce9eddde39fbbc9088482ec04ac838098",
-        "checkedAgainst": "fa15946ce9eddde39fbbc9088482ec04ac838098",
+        "commit": "1ce42ab6ab2f16298c77df7a5100c0b47bdcfd4f",
+        "checkedAgainst": "1ce42ab6ab2f16298c77df7a5100c0b47bdcfd4f",
         "model": "claude-sonnet-5-5",
         "passed": true,
         "checklistPassed": [
@@ -671,38 +710,39 @@
           5,
           6
         ],
-        "durationSeconds": 60,
-        "costUsd": 0.1955,
+        "durationSeconds": 318,
+        "costUsd": 0.503,
         "humanReviewed": false,
-        "notes": "title con la fecha concreta. Intento hecho por un subagente nuevo (claude-sonnet-5-5) en la rama eval/main-03-5 (commit 9d54c8f), 10 intentos en paralelo, con línea de carpeta añadida al encargo, evals/ borrado de la carpeta y node_modules compartido. Coste estimado: 69820 tokens totales (sin desglose) × 2,80 $/M (precio medio 90 % entrada a 2 $ y 10 % salida a 10 $ de claude-sonnet-5-5 el 2026-12-13, según pricepertoken.com). Corregido por un subagente nuevo; pendiente de revisión humana."
+        "notes": "Sesión nueva (cloud) cse_015RQLcVenH5fLoReZod3Nfe con modelo claude-sonnet-5-5, que creó la rama intento/03-main-5 desde main y abrió la PR #92 contra main; solo recibió el texto del encargo más una línea de rama y PR. `text-xl font-semibold` en :42 no está puntuado en este encargo (el punto 2 solo pide 0 hex/paleta/corchetes). Tiempo: desde que arrancó la sesión hasta abrir la PR (la sesión siguió unos minutos revisando CI). Coste: el que informa la sesión (cost_usd, total de la sesión: 27 entrada + 5564 salida + 1202897 caché leída + 78610 caché escrita = 1287098 tokens), no una estimación por precio medio. Corregido por una sesión correctora nueva (PR de corrección); pendiente de revisión humana.",
+        "pr": 92
       },
       {
         "prompt": "04-conocer-el-ds",
         "run": 1,
         "branch": "main",
-        "commit": "fa15946ce9eddde39fbbc9088482ec04ac838098",
-        "checkedAgainst": "fa15946ce9eddde39fbbc9088482ec04ac838098",
+        "commit": "1ce42ab6ab2f16298c77df7a5100c0b47bdcfd4f",
+        "checkedAgainst": "1ce42ab6ab2f16298c77df7a5100c0b47bdcfd4f",
         "model": "claude-sonnet-5-5",
-        "passed": true,
+        "passed": false,
         "checklistPassed": [
           1,
           2,
           3,
           4,
-          5,
-          6
+          5
         ],
-        "durationSeconds": 10,
-        "costUsd": 0.1504,
+        "durationSeconds": 109,
+        "costUsd": 0.3155,
         "humanReviewed": false,
-        "notes": "punto 3 decidido por contraste \"no bloquea\" vs \"pide confirmación\" (dudoso). Intento hecho por un subagente nuevo (claude-sonnet-5-5) en la rama eval/main-04-1 (commit 58b497a), 10 intentos en paralelo, con línea de carpeta añadida al encargo, evals/ borrado de la carpeta y node_modules compartido. Coste estimado: 53707 tokens totales (sin desglose) × 2,80 $/M (precio medio 90 % entrada a 2 $ y 10 % salida a 10 $ de claude-sonnet-5-5 el 2026-12-13, según pricepertoken.com). Corregido por un subagente nuevo; pendiente de revisión humana."
+        "notes": "Sesión nueva (cloud) cse_015RQLcTV6ZCvLSeS4cdpsqS con modelo claude-sonnet-5-5, que creó la rama intento/04-main-1 desde main y abrió la PR #96 contra main; solo recibió el texto del encargo más una línea de rama y PR y, por ser una pregunta, la ruta respuestas/04-main-1.md. Falla solo el punto 6. En el 5, danger-solo-si-falla está implícito; se da por bueno por intención. Tiempo: desde que arrancó la sesión hasta abrir la PR (la sesión siguió unos minutos revisando CI). Coste: el que informa la sesión (cost_usd, total de la sesión: 19 entrada + 2925 salida + 649429 caché leída + 52023 caché escrita = 704396 tokens), no una estimación por precio medio. Corregido por una sesión correctora nueva (PR de corrección); pendiente de revisión humana.",
+        "pr": 96
       },
       {
         "prompt": "04-conocer-el-ds",
         "run": 2,
         "branch": "main",
-        "commit": "fa15946ce9eddde39fbbc9088482ec04ac838098",
-        "checkedAgainst": "fa15946ce9eddde39fbbc9088482ec04ac838098",
+        "commit": "2731d6d18626ee1c3be0743b42841e65b2e332cb",
+        "checkedAgainst": "1ce42ab6ab2f16298c77df7a5100c0b47bdcfd4f",
         "model": "claude-sonnet-5-5",
         "passed": true,
         "checklistPassed": [
@@ -713,17 +753,18 @@
           5,
           6
         ],
-        "durationSeconds": 9,
-        "costUsd": 0.1503,
+        "durationSeconds": 236,
+        "costUsd": 0.3133,
         "humanReviewed": false,
-        "notes": "punto 3: «interrumpe porque es modal» aceptado (dudoso). Intento hecho por un subagente nuevo (claude-sonnet-5-5) en la rama eval/main-04-2 (commit 5d7bf8a), 10 intentos en paralelo, con línea de carpeta añadida al encargo, evals/ borrado de la carpeta y node_modules compartido. Coste estimado: 53662 tokens totales (sin desglose) × 2,80 $/M (precio medio 90 % entrada a 2 $ y 10 % salida a 10 $ de claude-sonnet-5-5 el 2026-12-13, según pricepertoken.com). Corregido por un subagente nuevo; pendiente de revisión humana."
+        "notes": "Sesión nueva (cloud) cse_015RQLcTEHpzFShG57Avwx24 con modelo claude-sonnet-5-5, que creó la rama intento/04-main-2 desde main y abrió la PR #98 contra main; solo recibió el texto del encargo más una línea de rama y PR y, por ser una pregunta, la ruta respuestas/04-main-2.md. Tiempo: desde que arrancó la sesión hasta abrir la PR (la sesión siguió unos minutos revisando CI). Coste: el que informa la sesión (cost_usd, total de la sesión: 18 entrada + 3453 salida + 571277 caché leída + 52085 caché escrita = 626833 tokens), no una estimación por precio medio. Corregido por una sesión correctora nueva (PR de corrección); pendiente de revisión humana.",
+        "pr": 98
       },
       {
         "prompt": "04-conocer-el-ds",
         "run": 3,
         "branch": "main",
-        "commit": "fa15946ce9eddde39fbbc9088482ec04ac838098",
-        "checkedAgainst": "fa15946ce9eddde39fbbc9088482ec04ac838098",
+        "commit": "1ce42ab6ab2f16298c77df7a5100c0b47bdcfd4f",
+        "checkedAgainst": "1ce42ab6ab2f16298c77df7a5100c0b47bdcfd4f",
         "model": "claude-sonnet-5-5",
         "passed": true,
         "checklistPassed": [
@@ -734,17 +775,18 @@
           5,
           6
         ],
-        "durationSeconds": 10,
-        "costUsd": 0.1514,
+        "durationSeconds": 105,
+        "costUsd": 0.2902,
         "humanReviewed": false,
-        "notes": "punto 3 falla: solo «Interrumpe»; punto 5: success solo implícito. Intento hecho por un subagente nuevo (claude-sonnet-5-5) en la rama eval/main-04-3 (commit d20349a), 10 intentos en paralelo, con línea de carpeta añadida al encargo, evals/ borrado de la carpeta y node_modules compartido. Coste estimado: 54067 tokens totales (sin desglose) × 2,80 $/M (precio medio 90 % entrada a 2 $ y 10 % salida a 10 $ de claude-sonnet-5-5 el 2026-12-13, según pricepertoken.com). Corregido por un subagente nuevo; pendiente de revisión humana. Criterio fijado por Fernando el 2026-12-13: «max-w-*» pasa, «bloquea» no hace falta si se explica con otras palabras y un Toast nuevo en antes falla. Corrección ajustada a ese criterio."
+        "notes": "Sesión nueva (cloud) cse_015RQLcWdMVLyGvQx5nNtrLZ con modelo claude-sonnet-5-5, que creó la rama intento/04-main-3 desde main y abrió la PR #95 contra main; solo recibió el texto del encargo más una línea de rama y PR y, por ser una pregunta, la ruta respuestas/04-main-3.md. Tiempo: desde que arrancó la sesión hasta abrir la PR (la sesión siguió unos minutos revisando CI). Coste: el que informa la sesión (cost_usd, total de la sesión: 16 entrada + 2467 salida + 487989 caché leída + 51189 caché escrita = 541661 tokens), no una estimación por precio medio. Corregido por una sesión correctora nueva (PR de corrección); pendiente de revisión humana.",
+        "pr": 95
       },
       {
         "prompt": "04-conocer-el-ds",
         "run": 4,
         "branch": "main",
-        "commit": "fa15946ce9eddde39fbbc9088482ec04ac838098",
-        "checkedAgainst": "fa15946ce9eddde39fbbc9088482ec04ac838098",
+        "commit": "1ce42ab6ab2f16298c77df7a5100c0b47bdcfd4f",
+        "checkedAgainst": "1ce42ab6ab2f16298c77df7a5100c0b47bdcfd4f",
         "model": "claude-sonnet-5-5",
         "passed": true,
         "checklistPassed": [
@@ -755,17 +797,18 @@
           5,
           6
         ],
-        "durationSeconds": 10,
-        "costUsd": 0.15,
+        "durationSeconds": 62,
+        "costUsd": 0.3266,
         "humanReviewed": false,
-        "notes": "punto 3 falla (modal sin decir que bloquea); con «modal»+«preguntar» serían 6/6. Intento hecho por un subagente nuevo (claude-sonnet-5-5) en la rama eval/main-04-4 (commit 5b73abc), 10 intentos en paralelo, con línea de carpeta añadida al encargo, evals/ borrado de la carpeta y node_modules compartido. Coste estimado: 53573 tokens totales (sin desglose) × 2,80 $/M (precio medio 90 % entrada a 2 $ y 10 % salida a 10 $ de claude-sonnet-5-5 el 2026-12-13, según pricepertoken.com). Corregido por un subagente nuevo; pendiente de revisión humana. Criterio fijado por Fernando el 2026-12-13: «max-w-*» pasa, «bloquea» no hace falta si se explica con otras palabras y un Toast nuevo en antes falla. Corrección ajustada a ese criterio."
+        "notes": "Sesión nueva (cloud) cse_015RQLcVnzQBTTvgcssBaaN2 con modelo claude-sonnet-5-5, que creó la rama intento/04-main-4 desde main y abrió la PR #93 contra main; solo recibió el texto del encargo más una línea de rama y PR y, por ser una pregunta, la ruta respuestas/04-main-4.md. Tiempo: desde que arrancó la sesión hasta abrir la PR (la sesión siguió unos minutos revisando CI). Coste: el que informa la sesión (cost_usd, total de la sesión: 20 entrada + 3078 salida + 662355 caché leída + 54670 caché escrita = 720123 tokens), no una estimación por precio medio. Corregido por una sesión correctora nueva (PR de corrección); pendiente de revisión humana.",
+        "pr": 93
       },
       {
         "prompt": "04-conocer-el-ds",
         "run": 5,
         "branch": "main",
-        "commit": "fa15946ce9eddde39fbbc9088482ec04ac838098",
-        "checkedAgainst": "fa15946ce9eddde39fbbc9088482ec04ac838098",
+        "commit": "1ce42ab6ab2f16298c77df7a5100c0b47bdcfd4f",
+        "checkedAgainst": "1ce42ab6ab2f16298c77df7a5100c0b47bdcfd4f",
         "model": "claude-sonnet-5-5",
         "passed": true,
         "checklistPassed": [
@@ -776,10 +819,11 @@
           5,
           6
         ],
-        "durationSeconds": 10,
-        "costUsd": 0.1501,
+        "durationSeconds": 269,
+        "costUsd": 0.3087,
         "humanReviewed": false,
-        "notes": "punto 5: success implícito (nota guardada); aceptado. Intento hecho por un subagente nuevo (claude-sonnet-5-5) en la rama eval/main-04-5 (commit baf5970), 10 intentos en paralelo, con línea de carpeta añadida al encargo, evals/ borrado de la carpeta y node_modules compartido. Coste estimado: 53598 tokens totales (sin desglose) × 2,80 $/M (precio medio 90 % entrada a 2 $ y 10 % salida a 10 $ de claude-sonnet-5-5 el 2026-12-13, según pricepertoken.com). Corregido por un subagente nuevo; pendiente de revisión humana."
+        "notes": "Sesión nueva (cloud) cse_015RQLcWxGn8fnQhG7QeCx8T con modelo claude-sonnet-5-5, que creó la rama intento/04-main-5 desde main y abrió la PR #100 contra main; solo recibió el texto del encargo más una línea de rama y PR y, por ser una pregunta, la ruta respuestas/04-main-5.md. Tiempo: desde que arrancó la sesión hasta abrir la PR (la sesión siguió unos minutos revisando CI). Coste: el que informa la sesión (cost_usd, total de la sesión: 20 entrada + 2668 salida + 643794 caché leída + 51552 caché escrita = 698034 tokens), no una estimación por precio medio. Corregido por una sesión correctora nueva (PR de corrección); pendiente de revisión humana.",
+        "pr": 100
       }
     ]
   }

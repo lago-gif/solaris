@@ -8,8 +8,8 @@
 
 | Bloque | Sale de la rama | Commit | Se corrige contra | Modelo | Fecha |
 |---|---|---|---|---|---|
-| `before` | `antes` (sin reglas) | 6cc0de14e1f7e22abe0512a6c3d506901e4f0e6b | fa15946ce9eddde39fbbc9088482ec04ac838098 | claude-sonnet-5-5 | 2026-12-13 |
-| `after` | `main` (con reglas) | fa15946ce9eddde39fbbc9088482ec04ac838098 | fa15946ce9eddde39fbbc9088482ec04ac838098 | claude-sonnet-5-5 | 2026-12-13 |
+| `before` | `antes` (sin reglas) | 6cc0de14e1f7e22abe0512a6c3d506901e4f0e6b | 1ce42ab6ab2f16298c77df7a5100c0b47bdcfd4f | claude-sonnet-5-5 | 2026-12-13 |
+| `after` | `main` (con reglas) | fa15946ce9eddde39fbbc9088482ec04ac838098 | 1ce42ab6ab2f16298c77df7a5100c0b47bdcfd4f | claude-sonnet-5-5 | 2026-12-13 |
 
 Los dos bloques se corrigen contra las reglas de `main` (`docs/adr/001-alcance.md`, `contracts/` y `tokens/tokens.json`), para poder compararlos.
 
