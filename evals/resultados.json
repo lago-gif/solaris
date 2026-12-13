@@ -10,7 +10,7 @@
     "branch": "antes",
     "commit": null,
     "checkedAgainst": null,
-    "model": null,
+    "model": "claude-sonnet-5-5",
     "date": null,
     "attempts": []
   },
@@ -18,7 +18,7 @@
     "branch": "main",
     "commit": null,
     "checkedAgainst": null,
-    "model": null,
+    "model": "claude-sonnet-5-5",
     "date": null,
     "attempts": []
   }

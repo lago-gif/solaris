@@ -8,8 +8,8 @@
 
 | Bloque | Sale de la rama | Commit | Se corrige contra | Modelo | Fecha |
 |---|---|---|---|---|---|
-| `before` | `antes` (sin reglas) | — | — | — | — |
-| `after` | `main` (con reglas) | — | — | — | — |
+| `before` | `antes` (sin reglas) | — | — | claude-sonnet-5-5 | — |
+| `after` | `main` (con reglas) | — | — | claude-sonnet-5-5 | — |
 
 Los dos bloques se corrigen contra las reglas de `main` (`docs/adr/001-alcance.md`, `contracts/` y `tokens/tokens.json`), para poder compararlos.
 

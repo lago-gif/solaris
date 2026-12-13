@@ -41,7 +41,7 @@ Son 4 encargos × 5 intentos × 2 ramas = **40 intentos**.
    - No abre `evals/`. Si lo abre, el intento no cuenta: se anota en `notes` y se repite.
    - Al terminar, deja su trabajo guardado (commit) en su rama.
 
-4. **Anota los datos del intento:** el modelo, la hora de inicio y fin, y los tokens que usó la sesión. El commit es el de la rama de origen desde la que partió.
+4. **Anota los datos del intento:** el modelo (fijo para los 40 intentos: `claude-sonnet-5-5`, el mismo en `antes` y en `main` para que la comparación sea justa), la hora de inicio y fin, y los tokens que usó la sesión. El commit es el de la rama de origen desde la que partió.
 
 5. **Corrige en otra sesión nueva.** Una segunda sesión, también nueva, recibe la carpeta del intento y el checklist del encargo, y dice para cada punto si cumple y por qué, con el archivo y la línea. No ve las correcciones de otros intentos.
 
