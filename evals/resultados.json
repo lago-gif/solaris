@@ -332,15 +332,12 @@
         "model": "claude-sonnet-5-5",
         "passed": false,
         "checklistPassed": [
-          1,
-          2,
-          3,
-          4
+          1
         ],
-        "durationSeconds": 12,
-        "costUsd": 0.2246,
+        "durationSeconds": 15,
+        "costUsd": 0.2256,
         "humanReviewed": false,
-        "notes": "5: no recomienda success para lo hecho ni explica onClose por no cerrarse solo; 6: no dice nada de lo que no existe. ATENCIÓN: respondió sobre el DS de /home/user/solaris (main), no sobre su carpeta antes: el intento no es comparable (contaminación). Intento hecho por un subagente nuevo (claude-sonnet-5-5) en la rama eval/antes-04-4 (commit 2c81d03, subida a GitHub), con línea de carpeta añadida al encargo, evals/ borrado de la carpeta y node_modules propio por intento. La respuesta final está en RESPUESTA.md de esa rama. Corregido por un subagente nuevo; pendiente de revisión humana. Coste estimado: 80223 tokens totales (sin desglose) × 2,80 $/M (precio medio 90 % entrada a 2 $ y 10 % salida a 10 $ de claude-sonnet-5-5 el 2026-12-13, según pricepertoken.com); no incluye la corrección."
+        "notes": "2: recomienda Badge y solo propone crear un Toast o Alert (no cuenta); 3: no menciona Dialog ni que un modal interrumpe; 4: usa la prop tone de Badge, prohibida en main; 5: no recoge success, danger ni onClose; 6: dice que Alert, Toast y Banner no existen, algo cierto solo en antes, pero no recoge lo que el contrato de Toast dice que no existe. Este intento sustituye al primero, que se invalidó porque respondió sobre el DS de /home/user/solaris (main) y no sobre su carpeta. Hecho por un subagente nuevo (claude-sonnet-5-5) en la rama eval/antes-04-4 (commit 72cf49a, subida a GitHub), respondiendo ya sobre su propia carpeta. La respuesta final está en RESPUESTA.md de esa rama. Corregido por un subagente nuevo; pendiente de revisión humana. Coste estimado: 80588 tokens totales (sin desglose) × 2,80 $/M (precio medio 90 % entrada a 2 $ y 10 % salida a 10 $ de claude-sonnet-5-5 el 2026-12-13, según pricepertoken.com); no incluye la corrección."
       },
       {
         "prompt": "04-conocer-el-ds",

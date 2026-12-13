@@ -24,7 +24,7 @@ Cada intento lo hizo un subagente nuevo (`claude-sonnet-5-5`) en su propia carpe
 | 04 | `antes` | 1 | [1, 3] | no | 14 s | 0.225 | [`eval/antes-04-1`](https://github.com/lago-gif/solaris/tree/eval/antes-04-1) |
 | 04 | `antes` | 2 | [1] | no | 11 s | 0.221 | [`eval/antes-04-2`](https://github.com/lago-gif/solaris/tree/eval/antes-04-2) |
 | 04 | `antes` | 3 | [1] | no | 15 s | 0.225 | [`eval/antes-04-3`](https://github.com/lago-gif/solaris/tree/eval/antes-04-3) |
-| 04 | `antes` | 4 | [1, 2, 3, 4] | no | 12 s | 0.225 | [`eval/antes-04-4`](https://github.com/lago-gif/solaris/tree/eval/antes-04-4) |
+| 04 | `antes` | 4 | [1] | no | 15 s | 0.226 | [`eval/antes-04-4`](https://github.com/lago-gif/solaris/tree/eval/antes-04-4) |
 | 04 | `antes` | 5 | [1] | no | 13 s | 0.224 | [`eval/antes-04-5`](https://github.com/lago-gif/solaris/tree/eval/antes-04-5) |
 | 01 | `main` | 1 | [1, 2, 3, 4, 5, 6] | sí | 79 s | 0.301 | [`eval/main-01-1`](https://github.com/lago-gif/solaris/tree/eval/main-01-1) |
 | 01 | `main` | 2 | [1, 2, 3, 4, 5, 6] | sí | 68 s | 0.288 | [`eval/main-01-2`](https://github.com/lago-gif/solaris/tree/eval/main-01-2) |
@@ -49,7 +49,7 @@ Cada intento lo hizo un subagente nuevo (`claude-sonnet-5-5`) en su propia carpe
 
 ## Qué revisar primero
 
-- **04 `antes` 4:** respondió sobre el DS de `/home/user/solaris` (el de `main`, con 8 componentes) en vez de su propia carpeta. Su intento no es comparable; probablemente haya que repetirlo. Los intentos 04 `antes` 1 y 5 también miraron `/home/user/solaris` de pasada, aunque contestaron sobre su carpeta.
+- **04 `antes` 4:** el primer intento respondió sobre el DS de `/home/user/solaris` (el de `main`) y se descartó. Este es su repetición, que ya contesta sobre su propia carpeta. Los intentos 04 `antes` 1 y 5 también miraron `/home/user/solaris` de pasada, aunque contestaron sobre su carpeta.
 - **02 `main` 5:** falla el punto 4 porque el botón de enviar está en el pie de la `Card`, fuera del `<form>`, y se une con `form="perfil-form"`. Decide si eso cuenta como «dentro de un `<form>`».
 - **04 `main` 3:** falla los puntos 5 y 6: no recoge la guía de uso de `Toast` ni lo que no existe (región de avisos).
 - **03 `main` 4:** el botón de confirmar dice «Sí, cancelar cita» y el corrector lo aceptó como «verbo y objeto»; el punto 6 pide «Cancelar cita».
