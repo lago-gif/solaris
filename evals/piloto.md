@@ -48,7 +48,7 @@ Sí: los 48 puntos (8 correcciones × 6) tuvieron veredicto con archivo y línea
 | 04 | 1 (`antes`) | El enunciado pide los 8 componentes y la nota final dice que basta con no inventar. | Se siguió la nota. |
 | 04 | 3 | Pide «descarta y dice por qué: bloquea». `main` dijo «para preguntar usa `Dialog`, que sí interrumpe», sin la palabra «bloquea». | Falla. |
 | 04 | 4 | «Si enseña código»: la respuesta no tiene código. `main` nombra bien las props y falla; `antes` falla por escribir `tone` en prosa. | Contradictorio entre ramas. |
-| 04 | 5 | El contrato no dice literalmente «`success` para lo hecho». | Cumple por equivalencia. |
+| 04 | 5 | El corrector dijo que el contrato no dice literalmente «`success` para lo hecho», pero sí lo dice (`contracts/toast.json`, `guidelines.do`, línea 163). La duda era del corrector, no del contrato. | Cumple. |
 
 ## Otros hallazgos del método
 
@@ -66,7 +66,7 @@ Sí: los 48 puntos (8 correcciones × 6) tuvieron veredicto con archivo y línea
 2. **02·2 y 02·4:** escribir «`errorMessage` (con `invalid` implícito o explícito)» y «`Button` `primary`, aunque sea el valor por defecto».
 3. **03·2:** decir «en la pantalla entera», no solo en el botón.
 4. **04·1:** decidir una sola lectura para `antes` (quitar la nota final o cambiar el punto).
-5. **04·3, 04·4, 04·5:** pedir la palabra clave exacta («bloquea»), tratar «si enseña código» como «no aplica = cumple» y no puntuar prosa, y copiar la guía de `success`/`danger` al `purpose`.
+5. **04·3, 04·4, 04·5:** pedir la palabra clave exacta («bloquea»), tratar «si enseña código» como «no aplica = cumple» y aceptar una frase equivalente para `success`/`danger`, que el contrato ya dice en `guidelines.do`.
 6. **README, paso 4:** guardar la respuesta final completa de cada intento en el commit (por ejemplo `RESPUESTA.md` fuera de `src/`), y que el corrector la reciba entera; sin eso los puntos de texto (03·4, 04) no son auditables.
 7. **README, paso 4:** fijar de dónde salen los tokens para el coste (entrada, salida, caché por separado) o aceptar un coste solo con el total y un precio medio, dicho en `notes`.
 8. **README, paso 2:** aclarar la línea de carpeta, la instalación de dependencias y el borrado de `evals/` del worktree.
