@@ -4,14 +4,14 @@
 
 | Componente | Estado | 1. Contrato y código | 2. Historias y test | 3. Solo tokens | 4. Accesibilidad | 5. Evals | Figma |
 |---|---|---|---|---|---|---|---|
-| Badge | 🧪 beta | ✅ | ✅ | ✅ | ✅ | — | ❌ |
-| Button | 🧪 beta | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |
-| Card | 🧪 beta | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |
+| Badge | ✅ stable | ✅ | ✅ | ✅ | ✅ | — | ✅ |
+| Button | ✅ stable | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Card | ✅ stable | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Dialog | ✅ stable | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| Input | 🧪 beta | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |
+| Input | ✅ stable | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 | Switch | ✅ stable | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| Textarea | 🧪 beta | ✅ | ✅ | ✅ | ✅ | — | ❌ |
-| Toast | 🧪 beta | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |
+| Textarea | ✅ stable | ✅ | ✅ | ✅ | ✅ | — | ✅ |
+| Toast | ✅ stable | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
 
 ## Qué significa cada estado
 
@@ -31,9 +31,4 @@
 
 ## Lo que falta
 
-- **Badge** · Figma: Figma no coincide con el código: el valor por defecto de «size» es «sm» en Figma y «md» en el mapa.
-- **Button** · Figma: Figma no coincide con el código: el valor por defecto de «size» es «sm» en Figma y «md» en el mapa.
-- **Card** · Figma: Figma no coincide con el código: el valor por defecto de «headingLevel» es «2» en Figma y «3» en el mapa; las propiedades están en distinto orden que en el mapa.
-- **Input** · Figma: Figma no coincide con el código: las propiedades están en distinto orden que en el mapa.
-- **Textarea** · Figma: Figma no coincide con el código: las propiedades están en distinto orden que en el mapa.
-- **Toast** · Figma: Figma no coincide con el código: las propiedades están en distinto orden que en el mapa.
+Nada: todo cumple.

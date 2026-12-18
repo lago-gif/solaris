@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-09T15:44:54Z",
+  "syncedAt": "2026-12-18T11:40:04Z",
   "fileKey": "AS8wD1yesyFR18gwpaJ4eZ",
   "components": {
     "Button": {
@@ -27,7 +27,7 @@
             "md",
             "lg"
           ],
-          "default": "sm"
+          "default": "md"
         },
         {
           "name": "iconStart",
@@ -166,7 +166,7 @@
             "sm",
             "md"
           ],
-          "default": "sm"
+          "default": "md"
         },
         {
           "name": "iconStart",
@@ -207,6 +207,15 @@
           "default": "Como aparece en tu tarjeta"
         },
         {
+          "name": "invalid",
+          "type": "VARIANT",
+          "values": [
+            "false",
+            "true"
+          ],
+          "default": "false"
+        },
+        {
           "name": "errorMessage.",
           "type": "BOOLEAN",
           "default": false
@@ -230,15 +239,6 @@
           "name": "required",
           "type": "BOOLEAN",
           "default": false
-        },
-        {
-          "name": "invalid",
-          "type": "VARIANT",
-          "values": [
-            "false",
-            "true"
-          ],
-          "default": "false"
         },
         {
           "name": "disabled",
@@ -284,6 +284,15 @@
           "default": "Puedes incluir síntomas y desde cuándo los notas."
         },
         {
+          "name": "invalid",
+          "type": "VARIANT",
+          "values": [
+            "false",
+            "true"
+          ],
+          "default": "false"
+        },
+        {
           "name": "errorMessage.",
           "type": "BOOLEAN",
           "default": false
@@ -297,15 +306,6 @@
           "name": "required",
           "type": "BOOLEAN",
           "default": false
-        },
-        {
-          "name": "invalid",
-          "type": "VARIANT",
-          "values": [
-            "false",
-            "true"
-          ],
-          "default": "false"
         },
         {
           "name": "disabled",
@@ -336,6 +336,18 @@
       "file": "src/components/Toast.tsx",
       "properties": [
         {
+          "name": "variant",
+          "type": "VARIANT",
+          "values": [
+            "neutral",
+            "info",
+            "success",
+            "warning",
+            "danger"
+          ],
+          "default": "neutral"
+        },
+        {
           "name": "title.",
           "type": "BOOLEAN",
           "default": true
@@ -354,18 +366,6 @@
           "name": "close.",
           "type": "BOOLEAN",
           "default": false
-        },
-        {
-          "name": "variant",
-          "type": "VARIANT",
-          "values": [
-            "neutral",
-            "info",
-            "success",
-            "warning",
-            "danger"
-          ],
-          "default": "neutral"
         }
       ]
     },
@@ -384,6 +384,18 @@
           "name": "title",
           "type": "TEXT",
           "default": "Ibuprofeno 600 mg"
+        },
+        {
+          "name": "headingLevel",
+          "type": "VARIANT",
+          "values": [
+            "2",
+            "3",
+            "4",
+            "5",
+            "6"
+          ],
+          "default": "3"
         },
         {
           "name": "description.",
@@ -414,18 +426,6 @@
           "name": "footer",
           "type": "BOOLEAN",
           "default": false
-        },
-        {
-          "name": "headingLevel",
-          "type": "VARIANT",
-          "values": [
-            "2",
-            "3",
-            "4",
-            "5",
-            "6"
-          ],
-          "default": "2"
         }
       ]
     },
