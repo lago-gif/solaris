@@ -37,8 +37,8 @@ export default function App() {
   const current = pages.find((page) => page.path === path)
 
   return (
-    <div className="flex h-dvh flex-col bg-white text-gray-900">
-      <nav aria-label="Páginas" className="shrink-0 border-b border-gray-200 bg-gray-50">
+    <div className="flex h-dvh flex-col bg-background-neutral text-text-neutral">
+      <nav aria-label="Páginas" className="shrink-0 border-b border-border-neutral bg-background-neutral-subtle">
         <ul className="flex flex-wrap items-center gap-1 px-4 py-2">
           <li className="mr-3 text-sm font-semibold">solaris-ds</li>
           {pages.map((page) => {
@@ -48,8 +48,8 @@ export default function App() {
                 <a
                   href={`#${page.path}`}
                   aria-current={active ? 'page' : undefined}
-                  className={`block rounded-full px-3 py-1.5 text-sm font-medium focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600 ${
-                    active ? 'bg-blue-700 text-white' : 'text-gray-700 hover:bg-gray-200'
+                  className={`block rounded-full px-3 py-1.5 text-sm font-medium focus-visible:outline-width-focus focus-visible:outline-offset-2 focus-visible:outline-border-focus ${
+                    active ? 'bg-background-brand text-text-brand-inverted' : 'text-text-neutral hover:bg-background-neutral-strong'
                   }`}
                 >
                   {page.title}
@@ -74,7 +74,7 @@ export default function App() {
         ) : (
           <div className="mx-auto max-w-xl space-y-2 px-6 py-12">
             <h1 className="text-2xl font-semibold">Página no encontrada</h1>
-            <p className="text-gray-600">
+            <p className="text-text-neutral-subtle">
               No existe ninguna página en <code>#{path}</code>. Elige una en el menú de arriba.
             </p>
           </div>

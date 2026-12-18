@@ -1,21 +1,39 @@
 # Estado de los componentes
 
-| Componente | Storybook | Solo tokens | Accesibilidad | Contrato | Figma |
-|---|---|---|---|---|---|
-| Button | ✅ | ✅ | ✅ | ✅ | ✅ |
-| Input | ✅ | ✅ | ✅ | ✅ | ✅ |
-| Card | ✅ | ✅ | ✅ | ✅ | ✅ |
-| Badge | ✅ | ✅ | ✅ | ✅ | ✅ |
-| Textarea | ✅ | ✅ | ✅ | ✅ | ✅ |
-| Dialog | ✅ | ✅ | ✅ | ✅ | ✅ |
-| Toast | ✅ | ✅ | ✅ | ✅ | ✅ |
-| Switch | ✅ | ✅ | ✅ | ✅ | ✅ |
+> Archivo **generado** por `npm run checks`. No se edita a mano: el estado se calcula (ADR-004) y cada ❌ dice qué falta.
 
-- **Storybook:** el componente tiene historia.
-- **Solo tokens:** todos sus colores, espaciados, bordes, radios, tipografía y sombras salen de sus tokens de componente (`bg-button-background-brand`, `px-button-padding-x-md`…), sin valores de la paleta ni de las escalas de Tailwind (`bg-blue-700`, `p-4`, `rounded-lg`…). La tabla de clases está en `docs/tokens.md`.
-- **Accesibilidad:** el componente pasa las 4 reglas de `docs/accesibilidad.md`:
-  1. **Contraste:** solo usa colores semánticos que pasan `npm run contrast`.
-  2. **Teclado:** su historia **Teclado** pasa en Storybook (panel Interactions).
-  3. **Nombre accesible** y 4. **Lectura con lector de pantalla:** el panel **Accessibility** de Storybook no marca fallos en ninguna de sus historias.
-- **Figma:** el componente está en Figma, según `docs/figma-map.md` y su historia principal, y consta en `figma/components.json`. `—` es que todavía no se ha pasado.
-- **Contrato:** el componente tiene su ficha técnica en `contracts/` (por ejemplo, `contracts/button.json`), que cumple `contracts/contract.schema.json` y solo usa tokens que existen en `tokens/tokens.json`.
+| Componente | Estado | 1. Contrato y código | 2. Historias y test | 3. Solo tokens | 4. Accesibilidad | 5. Evals | Figma |
+|---|---|---|---|---|---|---|---|
+| Badge | 🧪 beta | ✅ | ✅ | ✅ | ✅ | — | ❌ |
+| Button | 🧪 beta | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |
+| Card | 🧪 beta | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |
+| Dialog | ✅ stable | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Input | 🧪 beta | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |
+| Switch | ✅ stable | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Textarea | 🧪 beta | ✅ | ✅ | ✅ | ✅ | — | ❌ |
+| Toast | 🧪 beta | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |
+
+## Qué significa cada estado
+
+- **draft:** existe, pero falla algún criterio.
+- **beta:** cumple los 5 criterios.
+- **stable:** `beta` y además está en Figma y alineado con el código.
+- **deprecated:** el único que se marca a mano, con el campo `deprecated` de su contrato.
+
+## Los criterios
+
+1. **Contrato y código:** su ficha en `contracts/` es válida, y las props, valores, valores por defecto y tokens del contrato son los del código.
+2. **Historias y test:** tiene historia de Storybook de cada variante y de cada estado, y su test de lógica pasa.
+3. **Solo tokens:** ningún valor escrito a mano (colores, medidas, clases que no salgan de sus tokens).
+4. **Accesibilidad:** contraste, historia **Teclado** y panel Accessibility de Storybook sin fallos.
+5. **Evals:** los encargos de `evals/` que usan el componente acaban bien (al menos 4 de 5 intentos revisados). Si ningún encargo lo usa, no cuenta (—).
+- **Figma:** consta en `figma/components.json` y sus propiedades (nombre, tipo, valores, valor por defecto y orden) coinciden con `docs/figma-map.md`.
+
+## Lo que falta
+
+- **Badge** · Figma: Figma no coincide con el código: el valor por defecto de «size» es «sm» en Figma y «md» en el mapa.
+- **Button** · Figma: Figma no coincide con el código: el valor por defecto de «size» es «sm» en Figma y «md» en el mapa.
+- **Card** · Figma: Figma no coincide con el código: el valor por defecto de «headingLevel» es «2» en Figma y «3» en el mapa; las propiedades están en distinto orden que en el mapa.
+- **Input** · Figma: Figma no coincide con el código: las propiedades están en distinto orden que en el mapa.
+- **Textarea** · Figma: Figma no coincide con el código: las propiedades están en distinto orden que en el mapa.
+- **Toast** · Figma: Figma no coincide con el código: las propiedades están en distinto orden que en el mapa.

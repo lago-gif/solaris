@@ -1,0 +1,9 @@
+{
+  "$comment": "Pantallas que los checks miran pero cuyos fallos solo son un aviso, no hacen fallar `npm run checks`. Quien las añade explica por qué y quién lo decidió. No es para esconder fallos: es para el ejemplo congelado de lo que sale mal sin reglas.",
+  "pantallasCongeladas": [
+    {
+      "pantalla": "antes",
+      "motivo": "src/screens/antes.tsx es el «antes» del ejercicio (docs/audit.md): se hizo sin reglas y se queda congelado para compararlo con las pantallas nuevas. Sus fallos se enseñan, pero no se arreglan."
+    }
+  ]
+}
