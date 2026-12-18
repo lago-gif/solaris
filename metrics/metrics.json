@@ -1,0 +1,465 @@
+{
+  "generado": "2026-12-18",
+  "componentes": {
+    "Badge": {
+      "latest": {
+        "fecha": "2026-12-18",
+        "estado": "beta",
+        "criterios": {
+          "1": {
+            "nombre": "Contrato y código",
+            "cuenta": true,
+            "cumple": true,
+            "falta": []
+          },
+          "2": {
+            "nombre": "Historias y test",
+            "cuenta": true,
+            "cumple": true,
+            "falta": []
+          },
+          "3": {
+            "nombre": "Solo tokens",
+            "cuenta": true,
+            "cumple": true,
+            "falta": []
+          },
+          "4": {
+            "nombre": "Accesibilidad",
+            "cuenta": true,
+            "cumple": true,
+            "falta": []
+          },
+          "5": {
+            "nombre": "Evals",
+            "cuenta": false,
+            "cumple": true,
+            "falta": []
+          }
+        },
+        "figma": {
+          "cumple": false,
+          "falta": [
+            "Figma no coincide con el código: el valor por defecto de «size» es «sm» en Figma y «md» en el mapa."
+          ]
+        }
+      },
+      "history": [
+        {
+          "fecha": "2026-12-18",
+          "estado": "beta",
+          "criterios": {
+            "1": true,
+            "2": true,
+            "3": true,
+            "4": true,
+            "5": true
+          },
+          "figma": false
+        }
+      ]
+    },
+    "Button": {
+      "latest": {
+        "fecha": "2026-12-18",
+        "estado": "beta",
+        "criterios": {
+          "1": {
+            "nombre": "Contrato y código",
+            "cuenta": true,
+            "cumple": true,
+            "falta": []
+          },
+          "2": {
+            "nombre": "Historias y test",
+            "cuenta": true,
+            "cumple": true,
+            "falta": []
+          },
+          "3": {
+            "nombre": "Solo tokens",
+            "cuenta": true,
+            "cumple": true,
+            "falta": []
+          },
+          "4": {
+            "nombre": "Accesibilidad",
+            "cuenta": true,
+            "cumple": true,
+            "falta": []
+          },
+          "5": {
+            "nombre": "Evals",
+            "cuenta": true,
+            "cumple": true,
+            "falta": []
+          }
+        },
+        "figma": {
+          "cumple": false,
+          "falta": [
+            "Figma no coincide con el código: el valor por defecto de «size» es «sm» en Figma y «md» en el mapa."
+          ]
+        }
+      },
+      "history": [
+        {
+          "fecha": "2026-12-18",
+          "estado": "beta",
+          "criterios": {
+            "1": true,
+            "2": true,
+            "3": true,
+            "4": true,
+            "5": true
+          },
+          "figma": false
+        }
+      ]
+    },
+    "Card": {
+      "latest": {
+        "fecha": "2026-12-18",
+        "estado": "beta",
+        "criterios": {
+          "1": {
+            "nombre": "Contrato y código",
+            "cuenta": true,
+            "cumple": true,
+            "falta": []
+          },
+          "2": {
+            "nombre": "Historias y test",
+            "cuenta": true,
+            "cumple": true,
+            "falta": []
+          },
+          "3": {
+            "nombre": "Solo tokens",
+            "cuenta": true,
+            "cumple": true,
+            "falta": []
+          },
+          "4": {
+            "nombre": "Accesibilidad",
+            "cuenta": true,
+            "cumple": true,
+            "falta": []
+          },
+          "5": {
+            "nombre": "Evals",
+            "cuenta": true,
+            "cumple": true,
+            "falta": []
+          }
+        },
+        "figma": {
+          "cumple": false,
+          "falta": [
+            "Figma no coincide con el código: el valor por defecto de «headingLevel» es «2» en Figma y «3» en el mapa; las propiedades están en distinto orden que en el mapa."
+          ]
+        }
+      },
+      "history": [
+        {
+          "fecha": "2026-12-18",
+          "estado": "beta",
+          "criterios": {
+            "1": true,
+            "2": true,
+            "3": true,
+            "4": true,
+            "5": true
+          },
+          "figma": false
+        }
+      ]
+    },
+    "Dialog": {
+      "latest": {
+        "fecha": "2026-12-18",
+        "estado": "stable",
+        "criterios": {
+          "1": {
+            "nombre": "Contrato y código",
+            "cuenta": true,
+            "cumple": true,
+            "falta": []
+          },
+          "2": {
+            "nombre": "Historias y test",
+            "cuenta": true,
+            "cumple": true,
+            "falta": []
+          },
+          "3": {
+            "nombre": "Solo tokens",
+            "cuenta": true,
+            "cumple": true,
+            "falta": []
+          },
+          "4": {
+            "nombre": "Accesibilidad",
+            "cuenta": true,
+            "cumple": true,
+            "falta": []
+          },
+          "5": {
+            "nombre": "Evals",
+            "cuenta": true,
+            "cumple": true,
+            "falta": []
+          }
+        },
+        "figma": {
+          "cumple": true,
+          "falta": []
+        }
+      },
+      "history": [
+        {
+          "fecha": "2026-12-18",
+          "estado": "stable",
+          "criterios": {
+            "1": true,
+            "2": true,
+            "3": true,
+            "4": true,
+            "5": true
+          },
+          "figma": true
+        }
+      ]
+    },
+    "Input": {
+      "latest": {
+        "fecha": "2026-12-18",
+        "estado": "beta",
+        "criterios": {
+          "1": {
+            "nombre": "Contrato y código",
+            "cuenta": true,
+            "cumple": true,
+            "falta": []
+          },
+          "2": {
+            "nombre": "Historias y test",
+            "cuenta": true,
+            "cumple": true,
+            "falta": []
+          },
+          "3": {
+            "nombre": "Solo tokens",
+            "cuenta": true,
+            "cumple": true,
+            "falta": []
+          },
+          "4": {
+            "nombre": "Accesibilidad",
+            "cuenta": true,
+            "cumple": true,
+            "falta": []
+          },
+          "5": {
+            "nombre": "Evals",
+            "cuenta": true,
+            "cumple": true,
+            "falta": []
+          }
+        },
+        "figma": {
+          "cumple": false,
+          "falta": [
+            "Figma no coincide con el código: las propiedades están en distinto orden que en el mapa."
+          ]
+        }
+      },
+      "history": [
+        {
+          "fecha": "2026-12-18",
+          "estado": "beta",
+          "criterios": {
+            "1": true,
+            "2": true,
+            "3": true,
+            "4": true,
+            "5": true
+          },
+          "figma": false
+        }
+      ]
+    },
+    "Switch": {
+      "latest": {
+        "fecha": "2026-12-18",
+        "estado": "stable",
+        "criterios": {
+          "1": {
+            "nombre": "Contrato y código",
+            "cuenta": true,
+            "cumple": true,
+            "falta": []
+          },
+          "2": {
+            "nombre": "Historias y test",
+            "cuenta": true,
+            "cumple": true,
+            "falta": []
+          },
+          "3": {
+            "nombre": "Solo tokens",
+            "cuenta": true,
+            "cumple": true,
+            "falta": []
+          },
+          "4": {
+            "nombre": "Accesibilidad",
+            "cuenta": true,
+            "cumple": true,
+            "falta": []
+          },
+          "5": {
+            "nombre": "Evals",
+            "cuenta": true,
+            "cumple": true,
+            "falta": []
+          }
+        },
+        "figma": {
+          "cumple": true,
+          "falta": []
+        }
+      },
+      "history": [
+        {
+          "fecha": "2026-12-18",
+          "estado": "stable",
+          "criterios": {
+            "1": true,
+            "2": true,
+            "3": true,
+            "4": true,
+            "5": true
+          },
+          "figma": true
+        }
+      ]
+    },
+    "Textarea": {
+      "latest": {
+        "fecha": "2026-12-18",
+        "estado": "beta",
+        "criterios": {
+          "1": {
+            "nombre": "Contrato y código",
+            "cuenta": true,
+            "cumple": true,
+            "falta": []
+          },
+          "2": {
+            "nombre": "Historias y test",
+            "cuenta": true,
+            "cumple": true,
+            "falta": []
+          },
+          "3": {
+            "nombre": "Solo tokens",
+            "cuenta": true,
+            "cumple": true,
+            "falta": []
+          },
+          "4": {
+            "nombre": "Accesibilidad",
+            "cuenta": true,
+            "cumple": true,
+            "falta": []
+          },
+          "5": {
+            "nombre": "Evals",
+            "cuenta": false,
+            "cumple": true,
+            "falta": []
+          }
+        },
+        "figma": {
+          "cumple": false,
+          "falta": [
+            "Figma no coincide con el código: las propiedades están en distinto orden que en el mapa."
+          ]
+        }
+      },
+      "history": [
+        {
+          "fecha": "2026-12-18",
+          "estado": "beta",
+          "criterios": {
+            "1": true,
+            "2": true,
+            "3": true,
+            "4": true,
+            "5": true
+          },
+          "figma": false
+        }
+      ]
+    },
+    "Toast": {
+      "latest": {
+        "fecha": "2026-12-18",
+        "estado": "beta",
+        "criterios": {
+          "1": {
+            "nombre": "Contrato y código",
+            "cuenta": true,
+            "cumple": true,
+            "falta": []
+          },
+          "2": {
+            "nombre": "Historias y test",
+            "cuenta": true,
+            "cumple": true,
+            "falta": []
+          },
+          "3": {
+            "nombre": "Solo tokens",
+            "cuenta": true,
+            "cumple": true,
+            "falta": []
+          },
+          "4": {
+            "nombre": "Accesibilidad",
+            "cuenta": true,
+            "cumple": true,
+            "falta": []
+          },
+          "5": {
+            "nombre": "Evals",
+            "cuenta": true,
+            "cumple": true,
+            "falta": []
+          }
+        },
+        "figma": {
+          "cumple": false,
+          "falta": [
+            "Figma no coincide con el código: las propiedades están en distinto orden que en el mapa."
+          ]
+        }
+      },
+      "history": [
+        {
+          "fecha": "2026-12-18",
+          "estado": "beta",
+          "criterios": {
+            "1": true,
+            "2": true,
+            "3": true,
+            "4": true,
+            "5": true
+          },
+          "figma": false
+        }
+      ]
+    }
+  }
+}

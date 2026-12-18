@@ -151,6 +151,16 @@
         }
       }
     },
+    "deprecated": {
+      "description": "Opcional. Solo si el componente está deprecated (docs/adr/004-estado-de-componentes.md): es el único estado que se pone a mano. Dice por qué y qué usar en su lugar. Si no existe, el estado se calcula.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["reason", "useInstead"],
+      "properties": {
+        "reason": { "description": "Por qué ya no se usa.", "type": "string", "minLength": 1 },
+        "useInstead": { "description": "Qué usar en su lugar: otro componente o una forma de hacerlo.", "type": "string", "minLength": 1 }
+      }
+    },
     "composedOf": {
       "description": "Opcional. Otros componentes de solaris-ds que usa por dentro.",
       "type": "array",

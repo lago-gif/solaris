@@ -1,0 +1,351 @@
+{
+  "generado": "2026-12-18",
+  "componentes": {
+    "Badge": {
+      "usa": {},
+      "usadoPor": {
+        "componentes": {},
+        "pantallas": {
+          "antes": 1
+        }
+      },
+      "apariciones": {
+        "enComponentes": 0,
+        "enPantallas": 1,
+        "enHistorias": 14
+      },
+      "tokens": [
+        "component.badge.background.danger",
+        "component.badge.background.info",
+        "component.badge.background.neutral",
+        "component.badge.background.success",
+        "component.badge.background.warning",
+        "component.badge.border",
+        "component.badge.border-width",
+        "component.badge.font-size.md",
+        "component.badge.font-size.sm",
+        "component.badge.font-weight",
+        "component.badge.gap",
+        "component.badge.icon-size",
+        "component.badge.icon-stroke",
+        "component.badge.icon.danger",
+        "component.badge.icon.info",
+        "component.badge.icon.neutral",
+        "component.badge.icon.success",
+        "component.badge.icon.warning",
+        "component.badge.padding-x.md",
+        "component.badge.padding-x.sm",
+        "component.badge.padding-y.md",
+        "component.badge.padding-y.sm",
+        "component.badge.radius",
+        "component.badge.text.danger",
+        "component.badge.text.info",
+        "component.badge.text.neutral",
+        "component.badge.text.success",
+        "component.badge.text.warning"
+      ]
+    },
+    "Button": {
+      "usa": {},
+      "usadoPor": {
+        "componentes": {
+          "Dialog": 1,
+          "Toast": 1
+        },
+        "pantallas": {
+          "antes": 3
+        }
+      },
+      "apariciones": {
+        "enComponentes": 2,
+        "enPantallas": 3,
+        "enHistorias": 31
+      },
+      "tokens": [
+        "component.button.background.brand",
+        "component.button.background.brand.hover",
+        "component.button.background.danger",
+        "component.button.background.danger.hover",
+        "component.button.background.disabled",
+        "component.button.background.neutral",
+        "component.button.background.neutral.hover",
+        "component.button.background.transparent",
+        "component.button.border-width",
+        "component.button.border.neutral",
+        "component.button.focus-offset",
+        "component.button.font-size.lg",
+        "component.button.font-size.md",
+        "component.button.font-size.sm",
+        "component.button.font-weight",
+        "component.button.gap.md",
+        "component.button.gap.sm",
+        "component.button.icon-size.lg",
+        "component.button.icon-size.md",
+        "component.button.icon-size.sm",
+        "component.button.icon-stroke",
+        "component.button.icon.brand.inverted",
+        "component.button.icon.danger.inverted",
+        "component.button.icon.disabled",
+        "component.button.icon.neutral",
+        "component.button.line-height.lg",
+        "component.button.line-height.md",
+        "component.button.line-height.sm",
+        "component.button.padding-x.lg",
+        "component.button.padding-x.md",
+        "component.button.padding-x.sm",
+        "component.button.padding-y.lg",
+        "component.button.padding-y.md",
+        "component.button.padding-y.sm",
+        "component.button.radius",
+        "component.button.text.brand.inverted",
+        "component.button.text.danger.inverted",
+        "component.button.text.disabled",
+        "component.button.text.neutral"
+      ]
+    },
+    "Card": {
+      "usa": {},
+      "usadoPor": {
+        "componentes": {},
+        "pantallas": {
+          "antes": 1
+        }
+      },
+      "apariciones": {
+        "enComponentes": 0,
+        "enPantallas": 1,
+        "enHistorias": 0
+      },
+      "tokens": [
+        "component.card.background",
+        "component.card.body.font-size",
+        "component.card.body.text",
+        "component.card.border",
+        "component.card.border-width",
+        "component.card.description.font-size",
+        "component.card.description.text",
+        "component.card.elevation",
+        "component.card.footer.gap",
+        "component.card.footer.padding-top",
+        "component.card.gap",
+        "component.card.header.gap",
+        "component.card.header.text-gap",
+        "component.card.icon",
+        "component.card.icon-size",
+        "component.card.icon-stroke",
+        "component.card.icon.background",
+        "component.card.icon.padding",
+        "component.card.icon.radius",
+        "component.card.padding",
+        "component.card.radius",
+        "component.card.title.font-size",
+        "component.card.title.font-weight",
+        "component.card.title.line-height",
+        "component.card.title.text"
+      ]
+    },
+    "Dialog": {
+      "usa": {
+        "Button": 1
+      },
+      "usadoPor": {
+        "componentes": {},
+        "pantallas": {}
+      },
+      "apariciones": {
+        "enComponentes": 0,
+        "enPantallas": 0,
+        "enHistorias": 3
+      },
+      "tokens": [
+        "component.dialog.background",
+        "component.dialog.background.overlay",
+        "component.dialog.body.font-size",
+        "component.dialog.body.text",
+        "component.dialog.description.font-size",
+        "component.dialog.description.text",
+        "component.dialog.elevation",
+        "component.dialog.footer.gap",
+        "component.dialog.gap",
+        "component.dialog.header.gap",
+        "component.dialog.header.text-gap",
+        "component.dialog.padding",
+        "component.dialog.radius",
+        "component.dialog.title.font-size",
+        "component.dialog.title.font-weight",
+        "component.dialog.title.line-height",
+        "component.dialog.title.text",
+        "component.dialog.width"
+      ]
+    },
+    "Input": {
+      "usa": {},
+      "usadoPor": {
+        "componentes": {},
+        "pantallas": {
+          "antes": 1
+        }
+      },
+      "apariciones": {
+        "enComponentes": 0,
+        "enPantallas": 1,
+        "enHistorias": 3
+      },
+      "tokens": [
+        "component.input.background",
+        "component.input.background.disabled",
+        "component.input.background.transparent",
+        "component.input.border",
+        "component.input.border-width",
+        "component.input.border.danger",
+        "component.input.error.icon",
+        "component.input.error.icon-size",
+        "component.input.error.text",
+        "component.input.focus-offset",
+        "component.input.font-size",
+        "component.input.gap",
+        "component.input.hint.font-size",
+        "component.input.hint.text",
+        "component.input.icon",
+        "component.input.icon-gap",
+        "component.input.icon-size",
+        "component.input.icon-stroke",
+        "component.input.label.font-size",
+        "component.input.label.font-weight",
+        "component.input.label.required",
+        "component.input.label.text",
+        "component.input.line-height",
+        "component.input.padding-x",
+        "component.input.padding-y",
+        "component.input.radius",
+        "component.input.text",
+        "component.input.text.disabled",
+        "component.input.text.placeholder"
+      ]
+    },
+    "Switch": {
+      "usa": {},
+      "usadoPor": {
+        "componentes": {},
+        "pantallas": {}
+      },
+      "apariciones": {
+        "enComponentes": 0,
+        "enPantallas": 0,
+        "enHistorias": 9
+      },
+      "tokens": [
+        "component.switch.focus-offset",
+        "component.switch.gap",
+        "component.switch.label.font-size",
+        "component.switch.label.line-height",
+        "component.switch.label.text",
+        "component.switch.label.text.disabled",
+        "component.switch.radius",
+        "component.switch.thumb.background",
+        "component.switch.thumb.background.checked",
+        "component.switch.thumb.background.disabled",
+        "component.switch.thumb.background.hover",
+        "component.switch.thumb.offset",
+        "component.switch.thumb.size",
+        "component.switch.thumb.travel",
+        "component.switch.track.background",
+        "component.switch.track.background.checked",
+        "component.switch.track.background.checked.hover",
+        "component.switch.track.background.disabled",
+        "component.switch.track.border",
+        "component.switch.track.border-width",
+        "component.switch.track.border.checked",
+        "component.switch.track.border.disabled",
+        "component.switch.track.height",
+        "component.switch.track.width"
+      ]
+    },
+    "Textarea": {
+      "usa": {},
+      "usadoPor": {
+        "componentes": {},
+        "pantallas": {}
+      },
+      "apariciones": {
+        "enComponentes": 0,
+        "enPantallas": 0,
+        "enHistorias": 4
+      },
+      "tokens": [
+        "component.textarea.background",
+        "component.textarea.background.disabled",
+        "component.textarea.border",
+        "component.textarea.border-width",
+        "component.textarea.border.danger",
+        "component.textarea.error.icon",
+        "component.textarea.error.icon-size",
+        "component.textarea.error.text",
+        "component.textarea.focus-offset",
+        "component.textarea.font-size",
+        "component.textarea.gap",
+        "component.textarea.hint.font-size",
+        "component.textarea.hint.text",
+        "component.textarea.icon-stroke",
+        "component.textarea.label.font-size",
+        "component.textarea.label.font-weight",
+        "component.textarea.label.required",
+        "component.textarea.label.text",
+        "component.textarea.line-height",
+        "component.textarea.padding-x",
+        "component.textarea.padding-y",
+        "component.textarea.radius",
+        "component.textarea.text",
+        "component.textarea.text.disabled",
+        "component.textarea.text.placeholder"
+      ]
+    },
+    "Toast": {
+      "usa": {
+        "Button": 1
+      },
+      "usadoPor": {
+        "componentes": {},
+        "pantallas": {}
+      },
+      "apariciones": {
+        "enComponentes": 0,
+        "enPantallas": 0,
+        "enHistorias": 6
+      },
+      "tokens": [
+        "component.toast.background.danger",
+        "component.toast.background.info",
+        "component.toast.background.neutral",
+        "component.toast.background.success",
+        "component.toast.background.warning",
+        "component.toast.border",
+        "component.toast.border-width",
+        "component.toast.elevation",
+        "component.toast.font-size",
+        "component.toast.gap",
+        "component.toast.icon-size",
+        "component.toast.icon-stroke",
+        "component.toast.icon.danger",
+        "component.toast.icon.info",
+        "component.toast.icon.neutral",
+        "component.toast.icon.success",
+        "component.toast.icon.warning",
+        "component.toast.line-height",
+        "component.toast.padding",
+        "component.toast.radius",
+        "component.toast.text",
+        "component.toast.text-gap",
+        "component.toast.title.font-weight"
+      ]
+    }
+  },
+  "pantallas": {
+    "antes": {
+      "Badge": 1,
+      "Button": 3,
+      "Card": 1,
+      "Input": 1
+    }
+  }
+}

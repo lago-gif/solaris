@@ -17,7 +17,8 @@
     "tokens": "node scripts/build-tokens.mjs",
     "contrast": "node scripts/contrast.mjs",
     "figma-map": "node scripts/figma-map.mjs",
-    "evals": "node scripts/evals-resultados.mjs"
+    "evals": "node scripts/evals-resultados.mjs",
+    "checks": "node scripts/checks.mjs"
   },
   "dependencies": {
     "@fontsource/atkinson-hyperlegible-next": "^5.3.0",
@@ -44,6 +45,7 @@
     "eslint-plugin-react-refresh": "^0.5.7",
     "globals": "^17.14.0",
     "jsdom": "^31.0.1",
+    "playwright": "1.63.0",
     "storybook": "^10.6.7",
     "tailwindcss": "^4.3.5",
     "typescript": "^6.0.3",

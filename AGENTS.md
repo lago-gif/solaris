@@ -40,7 +40,7 @@ Todo lo nuevo, sea un componente, una pantalla o un prototipo, tiene que cumplir
 |---|---|---|
 | 1 | Sin valores escritos a mano | Buscar en `src/components/` colores hex, colores de la paleta de Tailwind (`blue-700`), valores entre corchetes (`w-[80%]`), medidas en `px` y `size=` o `stroke=` en iconos: 0 resultados |
 | 2 | Solo nombres del prop map | Buscar en `src/components/` los nombres de la columna Prohibido de `docs/prop-map.md`: 0 resultados |
-| 3 | Cada componente tiene contrato | Existe su `contracts/*.json`, cumple `contracts/contract.schema.json` y su fila de `docs/componentes.md` está en ✅ |
+| 3 | Cada componente tiene contrato | Existe su `contracts/*.json`, cumple `contracts/contract.schema.json` y su estado en `docs/componentes.md` no es `draft` por el criterio 1 |
 | 4 | Accesibilidad según `docs/accesibilidad.md` | Su historia Teclado y el panel Accessibility de Storybook pasan, y `npm run contrast` no marca fallos |
 | 5 | Tokens y Figma sin diferencias | Si cambia `tokens/tokens.json`, la misma PR sincroniza Figma con `tokens-to-figma`: `figma/variables.json` con `syncedAt` nuevo y el mismo recuento de variables. Si no coinciden, se actualiza Figma, no los tokens |
 
@@ -59,7 +59,10 @@ Las que un script no puede comprobar del todo: las de cada componente, en `guide
 - `docs/adr/`: las decisiones del design system, una por archivo.
 - `docs/prop-map.md`: los nombres de props y variantes, correctos y prohibidos.
 - `docs/accesibilidad.md`: las 4 reglas de accesibilidad con su checklist.
-- `docs/componentes.md`: el estado de cada componente. Fuente única.
+- `docs/componentes.md`: el estado de cada componente (ADR-004). Generado por `npm run checks`; no se edita.
+- `docs/checks.md`: qué revisa cada uno de los 5 checks, en lenguaje llano.
+- `docs/relaciones.json`: el mapa del DS (quién usa a quién, cuántas veces y con qué tokens). Generado.
+- `metrics/`: `metrics.json`, el estado de cada componente con su histórico por fecha. Generado.
 - `docs/audit.md`: la auditoría inicial, con los fallos que motivaron estas reglas.
 - `docs/tokens.md`, `docs/contraste.md` y `docs/figma-map.md` (cómo cada prop pasa a Figma): generados por `npm run tokens`, `npm run contrast` y `npm run figma-map`; no se editan.
 - `src/components/`: los componentes, con su historia y su test, y su índice `index.ts`.
@@ -70,7 +73,7 @@ Las que un script no puede comprobar del todo: las de cada componente, en `guide
 - `tokens/contrast-pairs.json`: las reglas de contraste por grupos.
 - `contracts/`: un contrato por componente y su molde `contract.schema.json`.
 - `evals/`: los encargos y los resultados con los que se mide cuánto acierta Claude con el DS. **Solo se lee para corregir un intento, nunca al construir:** si estás haciendo una tarea, no abras esta carpeta.
-- `scripts/`: los scripts de `npm run tokens` y `npm run contrast`.
+- `scripts/`: los scripts de `npm run tokens` y `npm run contrast`; `scripts/checks.mjs` y `scripts/checks/` son los 5 checks.
 - `.claude/skills/`: las skills del proyecto, una carpeta por skill con su `SKILL.md`.
 - `figma/`: lo que se ha sincronizado con Figma; `variables.json` guarda los ids de variables y estilos y `reglas.json`, las reglas para convertir props en propiedades de Figma.
 
@@ -84,6 +87,7 @@ Las que un script no puede comprobar del todo: las de cada componente, en `guide
 - `npm test`: los tests de lógica de cada componente.
 - `npm run tokens`: genera el CSS y `docs/tokens.md` desde `tokens.json`; con `-- --check` solo comprueba que están al día.
 - `npm run contrast`: comprueba el contraste de los colores y escribe `docs/contraste.md`.
+- `npm run checks`: ejecuta los 5 checks de las reglas críticas, calcula el estado de cada componente y escribe `docs/componentes.md`, `metrics/metrics.json` y `docs/relaciones.json`; con `-- --check` no escribe y falla si están desfasados. Necesita `npx playwright install chromium` la primera vez. Lo que revisa cada check está en `docs/checks.md`.
 - `npm run evals`: genera `evals/resultados.md` desde `evals/resultados.json`; con `-- --check` solo comprueba que está al día.
 
 ## Errores típicos
@@ -99,7 +103,7 @@ Las que un script no puede comprobar del todo: las de cada componente, en `guide
 
 ## Mantenimiento
 
-Cuando crees o cambies algo, actualiza **en la misma PR** su propio archivo: el contrato, los tokens, `docs/componentes.md`, la skill o el ADR.
+Cuando crees o cambies algo, actualiza **en la misma PR** su propio archivo: el contrato, los tokens, la skill o el ADR, y ejecuta `npm run checks` para que `docs/componentes.md` y `metrics/` queden al día.
 - En este archivo solo se añade una línea en "Dónde está cada cosa" si hay un archivo o una carpeta nuevos, y una fila en "Decisiones" si hay un ADR nuevo.
 - Nunca se copia aquí lo que ya está en otro archivo: se dice dónde está.
 
