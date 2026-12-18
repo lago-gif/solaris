@@ -4,7 +4,7 @@
     "Badge": {
       "latest": {
         "fecha": "2026-12-18",
-        "estado": "beta",
+        "estado": "stable",
         "criterios": {
           "1": {
             "nombre": "Contrato y código",
@@ -38,16 +38,14 @@
           }
         },
         "figma": {
-          "cumple": false,
-          "falta": [
-            "Figma no coincide con el código: el valor por defecto de «size» es «sm» en Figma y «md» en el mapa."
-          ]
+          "cumple": true,
+          "falta": []
         }
       },
       "history": [
         {
           "fecha": "2026-12-18",
-          "estado": "beta",
+          "estado": "stable",
           "criterios": {
             "1": true,
             "2": true,
@@ -55,14 +53,14 @@
             "4": true,
             "5": true
           },
-          "figma": false
+          "figma": true
         }
       ]
     },
     "Button": {
       "latest": {
         "fecha": "2026-12-18",
-        "estado": "beta",
+        "estado": "stable",
         "criterios": {
           "1": {
             "nombre": "Contrato y código",
@@ -96,16 +94,14 @@
           }
         },
         "figma": {
-          "cumple": false,
-          "falta": [
-            "Figma no coincide con el código: el valor por defecto de «size» es «sm» en Figma y «md» en el mapa."
-          ]
+          "cumple": true,
+          "falta": []
         }
       },
       "history": [
         {
           "fecha": "2026-12-18",
-          "estado": "beta",
+          "estado": "stable",
           "criterios": {
             "1": true,
             "2": true,
@@ -113,14 +109,14 @@
             "4": true,
             "5": true
           },
-          "figma": false
+          "figma": true
         }
       ]
     },
     "Card": {
       "latest": {
         "fecha": "2026-12-18",
-        "estado": "beta",
+        "estado": "stable",
         "criterios": {
           "1": {
             "nombre": "Contrato y código",
@@ -154,16 +150,14 @@
           }
         },
         "figma": {
-          "cumple": false,
-          "falta": [
-            "Figma no coincide con el código: el valor por defecto de «headingLevel» es «2» en Figma y «3» en el mapa; las propiedades están en distinto orden que en el mapa."
-          ]
+          "cumple": true,
+          "falta": []
         }
       },
       "history": [
         {
           "fecha": "2026-12-18",
-          "estado": "beta",
+          "estado": "stable",
           "criterios": {
             "1": true,
             "2": true,
@@ -171,7 +165,7 @@
             "4": true,
             "5": true
           },
-          "figma": false
+          "figma": true
         }
       ]
     },
@@ -234,7 +228,7 @@
     "Input": {
       "latest": {
         "fecha": "2026-12-18",
-        "estado": "beta",
+        "estado": "stable",
         "criterios": {
           "1": {
             "nombre": "Contrato y código",
@@ -268,16 +262,14 @@
           }
         },
         "figma": {
-          "cumple": false,
-          "falta": [
-            "Figma no coincide con el código: las propiedades están en distinto orden que en el mapa."
-          ]
+          "cumple": true,
+          "falta": []
         }
       },
       "history": [
         {
           "fecha": "2026-12-18",
-          "estado": "beta",
+          "estado": "stable",
           "criterios": {
             "1": true,
             "2": true,
@@ -285,7 +277,7 @@
             "4": true,
             "5": true
           },
-          "figma": false
+          "figma": true
         }
       ]
     },
@@ -348,7 +340,7 @@
     "Textarea": {
       "latest": {
         "fecha": "2026-12-18",
-        "estado": "beta",
+        "estado": "stable",
         "criterios": {
           "1": {
             "nombre": "Contrato y código",
@@ -382,16 +374,14 @@
           }
         },
         "figma": {
-          "cumple": false,
-          "falta": [
-            "Figma no coincide con el código: las propiedades están en distinto orden que en el mapa."
-          ]
+          "cumple": true,
+          "falta": []
         }
       },
       "history": [
         {
           "fecha": "2026-12-18",
-          "estado": "beta",
+          "estado": "stable",
           "criterios": {
             "1": true,
             "2": true,
@@ -399,14 +389,14 @@
             "4": true,
             "5": true
           },
-          "figma": false
+          "figma": true
         }
       ]
     },
     "Toast": {
       "latest": {
         "fecha": "2026-12-18",
-        "estado": "beta",
+        "estado": "stable",
         "criterios": {
           "1": {
             "nombre": "Contrato y código",
@@ -440,16 +430,14 @@
           }
         },
         "figma": {
-          "cumple": false,
-          "falta": [
-            "Figma no coincide con el código: las propiedades están en distinto orden que en el mapa."
-          ]
+          "cumple": true,
+          "falta": []
         }
       },
       "history": [
         {
           "fecha": "2026-12-18",
-          "estado": "beta",
+          "estado": "stable",
           "criterios": {
             "1": true,
             "2": true,
@@ -457,7 +445,7 @@
             "4": true,
             "5": true
           },
-          "figma": false
+          "figma": true
         }
       ]
     }
