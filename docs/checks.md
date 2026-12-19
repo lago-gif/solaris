@@ -47,3 +47,16 @@ y que el componente está exportado en `src/components/index.ts` y tiene su test
 ## El estado de cada componente
 
 Con el resultado de los checks se calcula el estado (ADR-004): `draft` si falla algún criterio, `beta` si cumple los 5, `stable` si además está en Figma y alineado, y `deprecated` si su contrato lo marca. `prop-map` hace fallar la PR pero no es uno de los 5 criterios del ADR. El resultado se ve en la página **Datos / Estado de componentes** de Storybook.
+
+## Los datos de las páginas de Datos de Storybook
+
+`npm run checks` también guarda en `metrics/metrics.json`, con un punto por fecha (si se ejecuta varias veces el mismo día, cuenta la última), lo que leen las páginas de **Datos** de Storybook:
+
+| Página | Qué guarda | Cómo se calcula |
+|---|---|---|
+| **Salud del DS** | Una nota sobre 10 por área, los fallos de cada check, los hallazgos de la auditoría y los tokens de la marca | Cada nota es un porcentaje de lo que se cumple, **nunca el número de componentes**. Los hallazgos usan el criterio de `docs/audit.md` (sección 3). Los tokens de la marca son los de `primitive.color.brand` con un color escrito (el objetivo es 1) |
+| **Accesibilidad** | Qué regla cumple cada componente | Las 4 reglas de `docs/accesibilidad.md`. Las violaciones de axe se reparten así: contraste, teclado, nombre accesible, y todo lo demás (encabezados, texto alternativo, roles) es lectura con lector de pantalla |
+| **Figma** | Alineado, desfasado o sin pasar, y las propiedades que difieren | Lo mismo que el check `drift` |
+| **Preparación para IA** | Si un agente puede leer el DS y si lo usa bien | Leer: `AGENTS.md`, contratos, prop map y skills existen y están al día. Usar bien: sale de `evals/resultados.json` |
+
+Cada número en pantalla lleva debajo su explicación.

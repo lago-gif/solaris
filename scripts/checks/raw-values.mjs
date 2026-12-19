@@ -206,6 +206,25 @@ export function estilosPisados(archivo) {
   return problemas
 }
 
+/* ---------- Los hallazgos de docs/audit.md, medidos hoy ---------- */
+
+/**
+ * Los dos hallazgos de la sección 3 de docs/audit.md que se pueden volver a medir con el mismo criterio:
+ *  - coloresDeLaPaleta: líneas del código de src/components con un color escrito a mano (la auditoría contó 23);
+ *  - iconosAMano: tamaños y trazos de icono escritos a mano en ese código (la auditoría contó 7).
+ */
+export function hallazgosDeLaAuditoria() {
+  const colores = new Set()
+  let iconos = 0
+  for (const archivo of codigoDe('src/components')) {
+    for (const p of revisarArchivo(archivo, { soloTokens: false })) {
+      if (/^El icono /.test(p.message)) iconos++
+      else if (/color|blanco o negro/.test(p.message)) colores.add(`${archivo}:${p.line}`)
+    }
+  }
+  return { coloresDeLaPaleta: colores.size, iconosAMano: iconos }
+}
+
 /* ---------- El check ---------- */
 
 export function run() {

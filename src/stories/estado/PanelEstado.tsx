@@ -1,7 +1,6 @@
-import { IconCheck, IconMinus, IconX } from '@tabler/icons-react'
-import type { Icon } from '@tabler/icons-react'
 import { Badge } from '@/components'
 import metricas from '../../../metrics/metrics.json'
+import { Marca } from '../datos/Marca'
 import { CRITERIOS, filasDe, textoDeCelda } from './datos'
 import type { Celda, EstadoDeComponente, Metricas } from './datos'
 
@@ -15,21 +14,8 @@ const VARIANTE: Record<EstadoDeComponente, 'neutral' | 'info' | 'success' | 'dan
   deprecated: 'danger',
 }
 
-function Marca({ celda }: { celda: Celda }) {
-  const Icono: Icon = !celda.cuenta ? IconMinus : celda.cumple ? IconCheck : IconX
-  const palabra = !celda.cuenta ? 'No cuenta' : celda.cumple ? 'Cumple' : 'Falta'
-  const texto = textoDeCelda(celda)
-  return (
-    <span
-      tabIndex={0}
-      title={texto}
-      aria-label={texto}
-      className="inline-flex items-center gap-space-xs rounded-radius-sm focus-visible:outline-width-focus focus-visible:outline-border-focus"
-    >
-      <Icono aria-hidden="true" />
-      <span className="text-caption">{palabra}</span>
-    </span>
-  )
+function MarcaDeCelda({ celda }: { celda: Celda }) {
+  return <Marca estado={!celda.cuenta ? 'no cuenta' : celda.cumple ? 'cumple' : 'falta'} texto={textoDeCelda(celda)} />
 }
 
 export function PanelEstado({ datos = metricas }: { datos?: Metricas }) {
@@ -69,7 +55,7 @@ export function PanelEstado({ datos = metricas }: { datos?: Metricas }) {
                 </td>
                 {f.celdas.map((c) => (
                   <td key={c.nombre} className="p-space-sm">
-                    <Marca celda={c} />
+                    <MarcaDeCelda celda={c} />
                   </td>
                 ))}
               </tr>

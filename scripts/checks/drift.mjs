@@ -83,29 +83,40 @@ export function leerMapaDeFigma(texto) {
   return salida
 }
 
-/** Diferencias entre lo que pide el mapa y lo que guardó components-to-figma. Lista de frases. */
-export function compararPropiedades(esperadas, guardadas) {
+/**
+ * Diferencias entre lo que pide el mapa y lo que guardó components-to-figma, con la propiedad a la que afecta.
+ * Lista de { propiedad, mensaje }; propiedad es null cuando afecta a varias (el orden).
+ */
+export function detalleDePropiedades(esperadas, guardadas) {
   const diferencias = []
   const nombresEsperados = esperadas.map((p) => p.name)
   const nombresGuardados = guardadas.map((p) => p.name)
-  for (const n of nombresEsperados) if (!nombresGuardados.includes(n)) diferencias.push(`falta la propiedad «${n}» en Figma`)
-  for (const n of nombresGuardados) if (!nombresEsperados.includes(n)) diferencias.push(`sobra la propiedad «${n}» en Figma`)
+  for (const n of nombresEsperados) if (!nombresGuardados.includes(n)) diferencias.push({ propiedad: n, mensaje: `falta la propiedad «${n}» en Figma` })
+  for (const n of nombresGuardados) if (!nombresEsperados.includes(n)) diferencias.push({ propiedad: n, mensaje: `sobra la propiedad «${n}» en Figma` })
   for (const e of esperadas) {
     const g = guardadas.find((x) => x.name === e.name)
     if (!g) continue
-    if (g.type !== e.type) diferencias.push(`«${e.name}» es ${g.type} en Figma y ${e.type} en el mapa`)
-    if (e.values && JSON.stringify(g.values ?? null) !== JSON.stringify(e.values)) diferencias.push(`los valores de «${e.name}» son [${(g.values ?? []).join(', ')}] en Figma y [${e.values.join(', ')}] en el mapa`)
-    if (e.default !== undefined && String(g.default) !== e.default) diferencias.push(`el valor por defecto de «${e.name}» es «${g.default}» en Figma y «${e.default}» en el mapa`)
+    if (g.type !== e.type) diferencias.push({ propiedad: e.name, mensaje: `«${e.name}» es ${g.type} en Figma y ${e.type} en el mapa` })
+    if (e.values && JSON.stringify(g.values ?? null) !== JSON.stringify(e.values)) {
+      diferencias.push({ propiedad: e.name, mensaje: `los valores de «${e.name}» son [${(g.values ?? []).join(', ')}] en Figma y [${e.values.join(', ')}] en el mapa` })
+    }
+    if (e.default !== undefined && String(g.default) !== e.default) {
+      diferencias.push({ propiedad: e.name, mensaje: `el valor por defecto de «${e.name}» es «${g.default}» en Figma y «${e.default}» en el mapa` })
+    }
   }
   const mismoConjunto = nombresEsperados.length === nombresGuardados.length && nombresEsperados.every((n) => nombresGuardados.includes(n))
-  if (mismoConjunto && JSON.stringify(nombresEsperados) !== JSON.stringify(nombresGuardados)) diferencias.push('las propiedades están en distinto orden que en el mapa')
+  if (mismoConjunto && JSON.stringify(nombresEsperados) !== JSON.stringify(nombresGuardados)) diferencias.push({ propiedad: null, mensaje: 'las propiedades están en distinto orden que en el mapa' })
   return diferencias
 }
+
+/** Diferencias entre lo que pide el mapa y lo que guardó components-to-figma. Lista de frases. */
+export const compararPropiedades = (esperadas, guardadas) => detalleDePropiedades(esperadas, guardadas).map((d) => d.mensaje)
 
 /* ---------- El check ---------- */
 
 export function run() {
-  const problemas = driftDeTokens(tokens(), readJson('figma/variables.json'), cambiosDeLaPR())
+  const deLosTokens = driftDeTokens(tokens(), readJson('figma/variables.json'), cambiosDeLaPR())
+  const problemas = [...deLosTokens]
   const porComponente = {}
   const enFigma = exists('figma/components.json') ? readJson('figma/components.json').components ?? {} : {}
   const mapa = leerMapaDeFigma(readText('docs/figma-map.md'))
@@ -113,18 +124,20 @@ export function run() {
   for (const c of componentes()) {
     const guardado = enFigma[c.name]
     if (!guardado) {
-      porComponente[c.name] = { enFigma: false, alineado: false, falta: 'Todavía no consta en figma/components.json.' }
+      porComponente[c.name] = { enFigma: false, alineado: false, propiedades: [], diferencias: [], falta: 'Todavía no consta en figma/components.json.' }
       continue
     }
+    const detalle = []
     const diferencias = []
     if (guardado.file !== c.file) diferencias.push(`apunta a «${guardado.file}» y el componente está en «${c.file}»`)
     if (!mapa[c.name]) diferencias.push('no está en docs/figma-map.md: ejecuta npm run figma-map')
-    else diferencias.push(...compararPropiedades(mapa[c.name], guardado.properties ?? []))
-    porComponente[c.name] = { enFigma: true, alineado: diferencias.length === 0, falta: diferencias.length ? `Figma no coincide con el código: ${diferencias.join('; ')}.` : null }
+    else detalle.push(...detalleDePropiedades(mapa[c.name], guardado.properties ?? []))
+    diferencias.push(...detalle.map((d) => d.mensaje))
+    porComponente[c.name] = { enFigma: true, alineado: diferencias.length === 0, propiedades: [...new Set(detalle.map((d) => d.propiedad ?? 'orden de las propiedades'))], diferencias, falta: diferencias.length ? `Figma no coincide con el código: ${diferencias.join('; ')}.` : null }
     for (const d of diferencias) problemas.push(problema(`Figma no coincide con docs/figma-map.md: ${d}.`, 'figma/components.json', null, c.name))
   }
   for (const nombre of Object.keys(enFigma)) {
     if (!componentes().some((c) => c.name === nombre)) problemas.push(problema(`«${nombre}» consta en figma/components.json y ya no existe en src/components/.`, 'figma/components.json', null, nombre))
   }
-  return resultado('drift', 'Código y Figma sin diferencias', problemas, { porComponente })
+  return resultado('drift', 'Código y Figma sin diferencias', problemas, { porComponente, tokens: { alineados: deLosTokens.length === 0, diferencias: deLosTokens.map((p) => p.message) } })
 }

@@ -171,6 +171,52 @@ export function problemasDeHistorias(historias, resultados, { sujeto, archivo, c
   return problemas
 }
 
+/* ---------- Nota por regla ---------- */
+
+/** Las 4 reglas de docs/accesibilidad.md. */
+export const REGLAS = {
+  contraste: 'Contraste',
+  teclado: 'Teclado y foco visible',
+  nombre: 'Nombre accesible',
+  lectura: 'Lectura con lector de pantalla',
+}
+
+const AXE_CONTRASTE = /^(color-contrast|color-contrast-enhanced|link-in-text-block)$/
+const AXE_TECLADO = /^(focus-order-semantics|tabindex|scrollable-region-focusable|nested-interactive|focusable-.*|accesskeys)$/
+const AXE_NOMBRE = /(^|-)(name|label|labelledby)($|-)|^(label|form-field-multiple-labels|aria-input-field-name|aria-toggle-field-name|aria-dialog-name|aria-command-name|aria-meter-name|aria-progressbar-name|aria-tooltip-name|aria-treeitem-name)$/
+
+/** A cuál de las 4 reglas pertenece una violación de axe. Lo que no es de contraste, teclado o nombre es de lectura (encabezados, texto alternativo, roles, regiones…). */
+export function reglaDeAxe(id) {
+  if (AXE_CONTRASTE.test(id)) return 'contraste'
+  if (AXE_TECLADO.test(id)) return 'teclado'
+  if (AXE_NOMBRE.test(id)) return 'nombre'
+  return 'lectura'
+}
+
+/**
+ * Qué reglas cumple cada componente: { Button: { contraste: { cumple, falta: [] }, teclado, nombre, lectura } }.
+ * contrasteDe(nombre) devuelve el mensaje si el color de un token del componente no pasa el contraste.
+ */
+export function reglasPorComponente(lista, historiasDe, resultados, contrasteDe = () => null) {
+  const salida = {}
+  for (const c of lista) {
+    const faltas = { contraste: [], teclado: [], nombre: [], lectura: [] }
+    const historias = historiasDe(c.name)
+    const delContraste = contrasteDe(c.name)
+    if (delContraste) faltas.contraste.push(delContraste)
+    if (historias.length === 0) faltas.teclado.push('No tiene historia en Storybook.')
+    else if (!historias.some((h) => h.nombre === 'Teclado')) faltas.teclado.push('No tiene su historia «Teclado».')
+    for (const h of historias) {
+      const r = resultados.get(h.id)
+      if (!r) continue
+      if (r.estado === 'error') faltas[h.nombre === 'Teclado' ? 'teclado' : 'lectura'].push(`La historia «${h.nombre}» falla: ${r.error}`)
+      for (const v of r.violaciones) faltas[reglaDeAxe(v.id)].push(`«${h.nombre}»: ${v.ayuda} (${v.id}).`)
+    }
+    salida[c.name] = Object.fromEntries(Object.entries(faltas).map(([regla, f]) => [regla, { cumple: f.length === 0, falta: [...new Set(f)] }]))
+  }
+  return salida
+}
+
 /* ---------- El check ---------- */
 
 export async function run({ carpetaStorybook, escribirContraste = true, alAvanzar } = {}) {
@@ -198,5 +244,7 @@ export async function run({ carpetaStorybook, escribirContraste = true, alAvanza
     const deLaPantalla = problemasDeHistorias(deLasPantallas.get(p.name), resultados, { sujeto: `La pantalla ${p.name}`, archivo: p.file })
     repartir(deLaPantalla, p.name, { fallos: problemas, avisos })
   }
-  return resultado('accesibilidad', 'Accesibilidad', problemas, { avisos, historiasProbadas: ids.length, parejasDeContraste: contraste.resumen })
+  const afectados = componentesAfectados(contraste.fallos)
+  const reglas = reglasPorComponente(componentes(), (n) => deComponentes.get(n) ?? [], resultados, (n) => afectados.get(n) ?? null)
+  return resultado('accesibilidad', 'Accesibilidad', problemas, { avisos, historiasProbadas: ids.length, parejasDeContraste: contraste.resumen, reglas })
 }
