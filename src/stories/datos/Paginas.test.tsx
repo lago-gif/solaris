@@ -5,6 +5,7 @@ import { Accesibilidad } from './Accesibilidad'
 import { FigmaPagina } from './Figma'
 import { PreparacionIA } from './PreparacionIA'
 import { SaludDelDS } from './SaludDelDS'
+import { Uso } from './Uso'
 import { verNota, veredicto } from './formato'
 
 describe('formato', () => {
@@ -68,5 +69,34 @@ describe('PreparacionIA', () => {
     expect(screen.getByRole('heading', { name: '¿Puede un agente leer el DS?' })).toBeInTheDocument()
     expect(screen.getByRole('heading', { name: '¿Lo usa bien?' })).toBeInTheDocument()
     expect(screen.getByRole('heading', { name: 'AGENTS.md existe y está al día' })).toBeInTheDocument()
+  })
+})
+
+describe('Uso', () => {
+  it('enseña la fecha, una nota por categoría y la global con su explicación', () => {
+    render(<Uso />)
+    expect(screen.getByText(/Última auditoría:/)).toBeInTheDocument()
+    for (const titulo of ['Nota global', 'Uso de componentes', 'Componentes frente a HTML a mano', 'Tokens', 'Reglas de uso', 'Duplicados']) {
+      expect(screen.getAllByRole('heading', { name: titulo }).length).toBeGreaterThan(0)
+    }
+    expect(screen.getAllByText('Cómo se calcula:').length).toBeGreaterThanOrEqual(6)
+  })
+  it('lista los hallazgos con su gravedad en palabras y su archivo y línea', () => {
+    render(<Uso />)
+    const tabla = screen.getByRole('table', { name: /hallazgos de la auditoría/i })
+    expect(within(tabla).getAllByText(/^(Crítico|Aviso|Info)$/).length).toBeGreaterThan(0)
+    expect(within(tabla).getAllByText(/\.(tsx|json):\d+/).length).toBeGreaterThan(0)
+  })
+  it('dice cuántas veces se usa cada componente y cuáles no se usan', () => {
+    render(<Uso />)
+    const tabla = screen.getByRole('table', { name: /dónde se usa cada componente/i })
+    expect(within(tabla).getByRole('rowheader', { name: 'Button' })).toBeInTheDocument()
+    expect(screen.getByRole('heading', { name: 'Componentes que no se usan' })).toBeInTheDocument()
+  })
+  it('enseña el porcentaje de uso por pantalla y la lista de fricción', () => {
+    render(<Uso />)
+    expect(screen.getByRole('table', { name: /porcentaje de uso del design system en cada pantalla/i })).toBeInTheDocument()
+    expect(screen.getByRole('table', { name: /ordenados por número de hallazgos/i })).toBeInTheDocument()
+    expect(screen.getAllByText('falta un componente').length).toBeGreaterThan(0)
   })
 })
