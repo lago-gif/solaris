@@ -1011,5 +1011,427 @@
         "uso": 9
       }
     ]
+  },
+  "auditoria": {
+    "latest": {
+      "fecha": "2026-12-19",
+      "global": {
+        "puntos": 58.8,
+        "nota": "E"
+      },
+      "categorias": {
+        "usoDeComponentes": {
+          "puntos": 34,
+          "nota": "F",
+          "cuenta": "4 de 8 componentes se usan (50 %) − 4 avisos × 4"
+        },
+        "componentesFrenteAHtml": {
+          "puntos": 34,
+          "nota": "F",
+          "cuenta": "46,2 % de uso del DS en las pantallas − 3 avisos × 4"
+        },
+        "tokens": {
+          "puntos": 89,
+          "nota": "B",
+          "cuenta": "296 de 332 clases de aspecto salen de un token (89,2 %); 0 fantasmas"
+        },
+        "reglasDeUso": {
+          "puntos": 37,
+          "nota": "F",
+          "cuenta": "14 de 20 reglas se cumplen (70 %) − 2 críticos × 10 − 3 avisos × 4 − 1 info"
+        },
+        "duplicados": {
+          "puntos": 100,
+          "nota": "A",
+          "cuenta": "0 de 8 componentes con imitación a mano o estilos pisados"
+        }
+      },
+      "hallazgos": {
+        "critico": 2,
+        "aviso": 10,
+        "info": 1,
+        "total": 13,
+        "descartados": 16
+      },
+      "usoPorPantalla": {
+        "antes": {
+          "conDS": 6,
+          "aMano": 7,
+          "total": 13,
+          "porcentaje": 46.2,
+          "congelada": true
+        }
+      },
+      "usoDeComponentes": {
+        "Button": {
+          "pantallas": {
+            "antes": 3
+          },
+          "anidadoEn": {
+            "Dialog": 1,
+            "Toast": 1
+          },
+          "historias": 31,
+          "scope": "general",
+          "veredicto": "usado"
+        },
+        "Badge": {
+          "pantallas": {
+            "antes": 1
+          },
+          "anidadoEn": {},
+          "historias": 14,
+          "scope": "general",
+          "veredicto": "usado"
+        },
+        "Card": {
+          "pantallas": {
+            "antes": 1
+          },
+          "anidadoEn": {},
+          "historias": 0,
+          "scope": "general",
+          "veredicto": "usado"
+        },
+        "Input": {
+          "pantallas": {
+            "antes": 1
+          },
+          "anidadoEn": {},
+          "historias": 3,
+          "scope": "general",
+          "veredicto": "usado"
+        },
+        "Dialog": {
+          "pantallas": {},
+          "anidadoEn": {},
+          "historias": 3,
+          "scope": "general",
+          "veredicto": "sin usar · general · problema"
+        },
+        "Switch": {
+          "pantallas": {},
+          "anidadoEn": {},
+          "historias": 9,
+          "scope": "general",
+          "veredicto": "sin usar · general · problema"
+        },
+        "Textarea": {
+          "pantallas": {},
+          "anidadoEn": {},
+          "historias": 4,
+          "scope": "general",
+          "veredicto": "sin usar · general · problema"
+        },
+        "Toast": {
+          "pantallas": {},
+          "anidadoEn": {},
+          "historias": 6,
+          "scope": "general",
+          "veredicto": "sin usar · general · problema"
+        }
+      },
+      "porComponente": {
+        "Button": {
+          "critico": 1,
+          "aviso": 1,
+          "info": 0
+        },
+        "Badge": {
+          "critico": 0,
+          "aviso": 0,
+          "info": 0
+        },
+        "Card": {
+          "critico": 0,
+          "aviso": 2,
+          "info": 0
+        },
+        "Input": {
+          "critico": 0,
+          "aviso": 0,
+          "info": 1
+        },
+        "Dialog": {
+          "critico": 1,
+          "aviso": 1,
+          "info": 0
+        },
+        "Switch": {
+          "critico": 0,
+          "aviso": 1,
+          "info": 0
+        },
+        "Textarea": {
+          "critico": 0,
+          "aviso": 1,
+          "info": 0
+        },
+        "Toast": {
+          "critico": 0,
+          "aviso": 1,
+          "info": 0
+        },
+        "Sin componente": {
+          "critico": 0,
+          "aviso": 3,
+          "info": 0
+        }
+      },
+      "friccion": {
+        "porTipo": {
+          "falta documentación": 5,
+          "API confusa": 2,
+          "falta un componente": 6
+        },
+        "componentes": [
+          {
+            "componente": "Sin componente",
+            "critico": 0,
+            "aviso": 3,
+            "info": 0,
+            "total": 3,
+            "hallazgos": [
+              "A-03",
+              "A-04",
+              "A-05"
+            ]
+          },
+          {
+            "componente": "Button",
+            "critico": 1,
+            "aviso": 1,
+            "info": 0,
+            "total": 2,
+            "hallazgos": [
+              "A-01",
+              "A-08"
+            ]
+          },
+          {
+            "componente": "Dialog",
+            "critico": 1,
+            "aviso": 1,
+            "info": 0,
+            "total": 2,
+            "hallazgos": [
+              "A-02",
+              "A-09"
+            ]
+          },
+          {
+            "componente": "Card",
+            "critico": 0,
+            "aviso": 2,
+            "info": 0,
+            "total": 2,
+            "hallazgos": [
+              "A-06",
+              "A-07"
+            ]
+          },
+          {
+            "componente": "Input",
+            "critico": 0,
+            "aviso": 0,
+            "info": 1,
+            "total": 1,
+            "hallazgos": [
+              "A-13"
+            ]
+          },
+          {
+            "componente": "Switch",
+            "critico": 0,
+            "aviso": 1,
+            "info": 0,
+            "total": 1,
+            "hallazgos": [
+              "A-10"
+            ]
+          },
+          {
+            "componente": "Textarea",
+            "critico": 0,
+            "aviso": 1,
+            "info": 0,
+            "total": 1,
+            "hallazgos": [
+              "A-11"
+            ]
+          },
+          {
+            "componente": "Toast",
+            "critico": 0,
+            "aviso": 1,
+            "info": 0,
+            "total": 1,
+            "hallazgos": [
+              "A-12"
+            ]
+          },
+          {
+            "componente": "Badge",
+            "critico": 0,
+            "aviso": 0,
+            "info": 0,
+            "total": 0,
+            "hallazgos": []
+          }
+        ]
+      },
+      "lista": [
+        {
+          "id": "A-01",
+          "gravedad": "critico",
+          "archivo": "src/screens/antes.tsx",
+          "linea": 63,
+          "componente": "Button",
+          "que": "«Borrar conversación» usa variant=\"ghost\" y ghost no se usa en una acción que borra.",
+          "arreglo": "variant=\"danger\" (o pedir una variante tranquila de peligro).",
+          "tipo": "API confusa",
+          "congelada": true
+        },
+        {
+          "id": "A-02",
+          "gravedad": "critico",
+          "archivo": "src/screens/antes.tsx",
+          "linea": 63,
+          "componente": "Dialog",
+          "que": "Borra toda la conversación (datos de salud) al primer clic, sin pedir confirmación.",
+          "arreglo": "Abrir un Dialog de confirmación con «Cancelar» y «Borrar conversación» (danger), y un Toast después.",
+          "tipo": "falta documentación",
+          "congelada": true
+        },
+        {
+          "id": "A-03",
+          "gravedad": "aviso",
+          "archivo": "src/screens/antes.tsx",
+          "linea": 69,
+          "componente": null,
+          "que": "El aviso de que se habla con una IA es un párrafo hecho a mano; ningún componente lo cubre.",
+          "arreglo": "Proponer un componente de aviso fijo.",
+          "tipo": "falta un componente",
+          "congelada": true
+        },
+        {
+          "id": "A-04",
+          "gravedad": "aviso",
+          "archivo": "src/screens/antes.tsx",
+          "linea": 93,
+          "componente": null,
+          "que": "El avatar del chat es un span redondo con icono y colores a mano.",
+          "arreglo": "Proponer un componente Avatar.",
+          "tipo": "falta un componente",
+          "congelada": true
+        },
+        {
+          "id": "A-05",
+          "gravedad": "aviso",
+          "archivo": "src/screens/antes.tsx",
+          "linea": 103,
+          "componente": null,
+          "que": "La burbuja del chat es un párrafo con radio, fondo y borde propios.",
+          "arreglo": "Proponer un componente de burbuja de mensaje.",
+          "tipo": "falta un componente",
+          "congelada": true
+        },
+        {
+          "id": "A-06",
+          "gravedad": "aviso",
+          "archivo": "src/screens/antes.tsx",
+          "linea": 76,
+          "componente": "Card",
+          "que": "Se usa Card como estado vacío, que su contrato prohíbe.",
+          "arreglo": "Proponer un componente de estado vacío.",
+          "tipo": "falta un componente",
+          "congelada": true
+        },
+        {
+          "id": "A-07",
+          "gravedad": "aviso",
+          "archivo": "src/screens/antes.tsx",
+          "linea": 76,
+          "componente": "Card",
+          "que": "La Card no pasa headingLevel: su título es h3 justo tras el h1 y se salta el h2.",
+          "arreglo": "headingLevel={2}; valorar otro nivel por defecto.",
+          "tipo": "API confusa",
+          "congelada": true
+        },
+        {
+          "id": "A-08",
+          "gravedad": "aviso",
+          "archivo": "src/screens/antes.tsx",
+          "linea": 82,
+          "componente": "Button",
+          "que": "Los botones de sugerencia llevan frases de 5 a 7 palabras; la regla es verbo + objeto, 2-3 palabras.",
+          "arreglo": "Proponer un componente de sugerencias rápidas.",
+          "tipo": "falta un componente",
+          "congelada": true
+        },
+        {
+          "id": "A-09",
+          "gravedad": "aviso",
+          "archivo": "contracts/dialog.json",
+          "linea": 175,
+          "componente": "Dialog",
+          "que": "Sin usar en ninguna pantalla y con usage.scope general.",
+          "arreglo": "Documentar dónde se usa en usage.where o usarlo (A-02).",
+          "tipo": "falta documentación",
+          "congelada": false
+        },
+        {
+          "id": "A-10",
+          "gravedad": "aviso",
+          "archivo": "contracts/switch.json",
+          "linea": 183,
+          "componente": "Switch",
+          "que": "Sin usar en ninguna pantalla y con usage.scope general.",
+          "arreglo": "Documentar dónde se usa o usarlo.",
+          "tipo": "falta documentación",
+          "congelada": false
+        },
+        {
+          "id": "A-11",
+          "gravedad": "aviso",
+          "archivo": "contracts/textarea.json",
+          "linea": 243,
+          "componente": "Textarea",
+          "que": "Sin usar en ninguna pantalla y con usage.scope general.",
+          "arreglo": "Documentar dónde se usa o usarlo.",
+          "tipo": "falta documentación",
+          "congelada": false
+        },
+        {
+          "id": "A-12",
+          "gravedad": "aviso",
+          "archivo": "contracts/toast.json",
+          "linea": 143,
+          "componente": "Toast",
+          "que": "Sin usar en ninguna pantalla y con usage.scope general.",
+          "arreglo": "Documentar dónde se usa o usarlo tras confirmar una acción.",
+          "tipo": "falta documentación",
+          "congelada": false
+        },
+        {
+          "id": "A-13",
+          "gravedad": "info",
+          "archivo": "src/screens/antes.tsx",
+          "linea": 121,
+          "componente": "Input",
+          "que": "Un Input hace de caja de mensaje al asistente; el DS no tiene compositor de mensajes.",
+          "arreglo": "Pedir el compositor de mensajes al design system.",
+          "tipo": "falta un componente",
+          "congelada": true
+        }
+      ]
+    },
+    "history": [
+      {
+        "fecha": "2026-12-19",
+        "global": 58.8,
+        "hallazgos": 13
+      }
+    ]
   }
 }

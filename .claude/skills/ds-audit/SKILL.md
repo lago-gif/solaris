@@ -221,29 +221,37 @@ Todo en **español claro**, sin jerga: «un botón hecho a mano que se parece a 
 ### 10. Resumen en `metrics/metrics.json`
 
 1. Añade (o sustituye) la clave **`auditoria`** y **no toques las demás**. `npm run checks` conserva esta clave al reescribir el archivo.
-2. Forma, con el mismo patrón `latest` + `history` por fecha que usan `salud`, `accesibilidad`, `figma` e `ia`:
+2. Forma, con el mismo patrón `latest` + `history` por fecha que usan `salud`, `accesibilidad`, `figma` e `ia`. Lleva **todo lo que lee la página `Datos/Uso` de Storybook**, así que no la recortes:
 
 ```json
 "auditoria": {
   "latest": {
     "fecha": "2026-12-19",
-    "global": { "puntos": 72, "nota": "C" },
+    "global": { "puntos": 58.8, "nota": "E" },
     "categorias": {
-      "usoDeComponentes": { "puntos": 90, "nota": "A" },
-      "componentesFrenteAHtml": { "puntos": 60, "nota": "D" },
-      "tokens": { "puntos": 80, "nota": "B" },
-      "reglasDeUso": { "puntos": 70, "nota": "C" },
-      "duplicados": { "puntos": 55, "nota": "E" }
+      "usoDeComponentes": { "puntos": 34, "nota": "F", "cuenta": "4 de 8 componentes se usan (50 %) − 4 avisos × 4" },
+      "componentesFrenteAHtml": { "puntos": 34, "nota": "F", "cuenta": "…" },
+      "tokens": { "puntos": 89, "nota": "B", "cuenta": "…" },
+      "reglasDeUso": { "puntos": 37, "nota": "F", "cuenta": "…" },
+      "duplicados": { "puntos": 100, "nota": "A", "cuenta": "…" }
     },
-    "hallazgos": { "critico": 1, "aviso": 8, "info": 3, "descartados": 2 },
-    "usoPorPantalla": { "antes": 12.5 },
-    "porComponente": { "Button": { "critico": 0, "aviso": 2, "info": 0 } },
-    "friccion": { "faltaDocumentacion": 3, "apiConfusa": 2, "faltaUnComponente": 4 }
+    "hallazgos": { "critico": 2, "aviso": 10, "info": 1, "total": 13, "descartados": 16 },
+    "usoPorPantalla": { "antes": { "conDS": 6, "aMano": 7, "total": 13, "porcentaje": 46.2, "congelada": true } },
+    "usoDeComponentes": { "Button": { "pantallas": { "antes": 3 }, "anidadoEn": { "Dialog": 1, "Toast": 1 }, "historias": 31, "scope": "general", "veredicto": "usado" } },
+    "porComponente": { "Button": { "critico": 1, "aviso": 1, "info": 0 }, "Sin componente": { "critico": 0, "aviso": 3, "info": 0 } },
+    "friccion": {
+      "porTipo": { "falta documentación": 5, "API confusa": 2, "falta un componente": 6 },
+      "componentes": [ { "componente": "Sin componente", "critico": 0, "aviso": 3, "info": 0, "total": 3, "hallazgos": ["A-03", "A-04", "A-05"] } ]
+    },
+    "lista": [ { "id": "A-01", "gravedad": "critico", "archivo": "src/screens/antes.tsx", "linea": 63, "componente": "Button", "que": "…", "arreglo": "…", "tipo": "API confusa", "congelada": true } ]
   },
-  "history": [ { "fecha": "2026-12-19", "global": 72, "hallazgos": 12 } ]
+  "history": [ { "fecha": "2026-12-19", "global": 58.8, "hallazgos": 13 } ]
 }
 ```
 
+- `veredicto` de un componente: `usado`, `sin usar · specific · puede ser correcto` o `sin usar · general · problema`.
+- `componente` de un hallazgo es `null` si es una pieza que no existe; en `porComponente` y en `friccion` sale como `Sin componente`.
+- `friccion.componentes` va **ordenada** (total, luego críticos, luego nombre) y `tipo` es uno de `falta documentación`, `API confusa` o `falta un componente`.
 3. En `history`, **una entrada por fecha**: si hoy ya hay una, se sustituye, no se duplica. Se conservan las anteriores.
 4. Comprueba que el archivo sigue siendo JSON válido (`node -e "JSON.parse(require('fs').readFileSync('metrics/metrics.json','utf8'))"`) y que las demás claves (`generado`, `componentes`, `salud`, `accesibilidad`, `figma`, `ia`) están **igual** que antes.
 
