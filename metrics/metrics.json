@@ -1,9 +1,9 @@
 {
-  "generado": "2026-12-18",
+  "generado": "2026-12-19",
   "componentes": {
     "Badge": {
       "latest": {
-        "fecha": "2026-12-18",
+        "fecha": "2026-12-19",
         "estado": "stable",
         "criterios": {
           "1": {
@@ -45,6 +45,18 @@
       "history": [
         {
           "fecha": "2026-12-18",
+          "estado": "stable",
+          "criterios": {
+            "1": true,
+            "2": true,
+            "3": true,
+            "4": true,
+            "5": true
+          },
+          "figma": true
+        },
+        {
+          "fecha": "2026-12-19",
           "estado": "stable",
           "criterios": {
             "1": true,
@@ -59,7 +71,7 @@
     },
     "Button": {
       "latest": {
-        "fecha": "2026-12-18",
+        "fecha": "2026-12-19",
         "estado": "stable",
         "criterios": {
           "1": {
@@ -101,6 +113,18 @@
       "history": [
         {
           "fecha": "2026-12-18",
+          "estado": "stable",
+          "criterios": {
+            "1": true,
+            "2": true,
+            "3": true,
+            "4": true,
+            "5": true
+          },
+          "figma": true
+        },
+        {
+          "fecha": "2026-12-19",
           "estado": "stable",
           "criterios": {
             "1": true,
@@ -115,7 +139,7 @@
     },
     "Card": {
       "latest": {
-        "fecha": "2026-12-18",
+        "fecha": "2026-12-19",
         "estado": "stable",
         "criterios": {
           "1": {
@@ -157,6 +181,18 @@
       "history": [
         {
           "fecha": "2026-12-18",
+          "estado": "stable",
+          "criterios": {
+            "1": true,
+            "2": true,
+            "3": true,
+            "4": true,
+            "5": true
+          },
+          "figma": true
+        },
+        {
+          "fecha": "2026-12-19",
           "estado": "stable",
           "criterios": {
             "1": true,
@@ -171,7 +207,7 @@
     },
     "Dialog": {
       "latest": {
-        "fecha": "2026-12-18",
+        "fecha": "2026-12-19",
         "estado": "stable",
         "criterios": {
           "1": {
@@ -213,6 +249,18 @@
       "history": [
         {
           "fecha": "2026-12-18",
+          "estado": "stable",
+          "criterios": {
+            "1": true,
+            "2": true,
+            "3": true,
+            "4": true,
+            "5": true
+          },
+          "figma": true
+        },
+        {
+          "fecha": "2026-12-19",
           "estado": "stable",
           "criterios": {
             "1": true,
@@ -227,7 +275,7 @@
     },
     "Input": {
       "latest": {
-        "fecha": "2026-12-18",
+        "fecha": "2026-12-19",
         "estado": "stable",
         "criterios": {
           "1": {
@@ -269,6 +317,18 @@
       "history": [
         {
           "fecha": "2026-12-18",
+          "estado": "stable",
+          "criterios": {
+            "1": true,
+            "2": true,
+            "3": true,
+            "4": true,
+            "5": true
+          },
+          "figma": true
+        },
+        {
+          "fecha": "2026-12-19",
           "estado": "stable",
           "criterios": {
             "1": true,
@@ -283,7 +343,7 @@
     },
     "Switch": {
       "latest": {
-        "fecha": "2026-12-18",
+        "fecha": "2026-12-19",
         "estado": "stable",
         "criterios": {
           "1": {
@@ -334,12 +394,24 @@
             "5": true
           },
           "figma": true
+        },
+        {
+          "fecha": "2026-12-19",
+          "estado": "stable",
+          "criterios": {
+            "1": true,
+            "2": true,
+            "3": true,
+            "4": true,
+            "5": true
+          },
+          "figma": true
         }
       ]
     },
     "Textarea": {
       "latest": {
-        "fecha": "2026-12-18",
+        "fecha": "2026-12-19",
         "estado": "stable",
         "criterios": {
           "1": {
@@ -390,12 +462,24 @@
             "5": true
           },
           "figma": true
+        },
+        {
+          "fecha": "2026-12-19",
+          "estado": "stable",
+          "criterios": {
+            "1": true,
+            "2": true,
+            "3": true,
+            "4": true,
+            "5": true
+          },
+          "figma": true
         }
       ]
     },
     "Toast": {
       "latest": {
-        "fecha": "2026-12-18",
+        "fecha": "2026-12-19",
         "estado": "stable",
         "criterios": {
           "1": {
@@ -446,8 +530,486 @@
             "5": true
           },
           "figma": true
+        },
+        {
+          "fecha": "2026-12-19",
+          "estado": "stable",
+          "criterios": {
+            "1": true,
+            "2": true,
+            "3": true,
+            "4": true,
+            "5": true
+          },
+          "figma": true
         }
       ]
     }
+  },
+  "salud": {
+    "base": {
+      "fecha": "2026-11-15",
+      "fuente": "docs/audit.md, sección 3",
+      "hallazgos": {
+        "coloresDeLaPaleta": 23,
+        "iconosAMano": 7,
+        "total": 30
+      }
+    },
+    "latest": {
+      "fecha": "2026-12-19",
+      "notas": {
+        "componentes": 10,
+        "accesibilidad": 10,
+        "figma": 10,
+        "evals": 9,
+        "ia": 9.5
+      },
+      "fallos": {
+        "raw-values": 0,
+        "prop-map": 0,
+        "contracts": 0,
+        "accesibilidad": 0,
+        "drift": 0,
+        "total": 0
+      },
+      "hallazgos": {
+        "coloresDeLaPaleta": 0,
+        "iconosAMano": 0,
+        "total": 0
+      },
+      "tokensMarca": 11,
+      "tokensDeLaMarca": {
+        "n": 11,
+        "objetivo": 1,
+        "tokens": [
+          "primitive.color.brand.50",
+          "primitive.color.brand.100",
+          "primitive.color.brand.200",
+          "primitive.color.brand.300",
+          "primitive.color.brand.400",
+          "primitive.color.brand.500",
+          "primitive.color.brand.600",
+          "primitive.color.brand.700",
+          "primitive.color.brand.800",
+          "primitive.color.brand.900",
+          "primitive.color.brand.950"
+        ]
+      },
+      "detalle": {
+        "componentes": {
+          "cumple": 38,
+          "total": 38
+        }
+      }
+    },
+    "history": [
+      {
+        "fecha": "2026-12-19",
+        "notas": {
+          "componentes": 10,
+          "accesibilidad": 10,
+          "figma": 10,
+          "evals": 9,
+          "ia": 9.5
+        },
+        "fallos": {
+          "raw-values": 0,
+          "prop-map": 0,
+          "contracts": 0,
+          "accesibilidad": 0,
+          "drift": 0,
+          "total": 0
+        },
+        "hallazgos": {
+          "coloresDeLaPaleta": 0,
+          "iconosAMano": 0,
+          "total": 0
+        },
+        "tokensMarca": 11
+      }
+    ]
+  },
+  "accesibilidad": {
+    "latest": {
+      "fecha": "2026-12-19",
+      "nota": 10,
+      "cumple": 32,
+      "total": 32,
+      "porRegla": {
+        "contraste": {
+          "nombre": "Contraste",
+          "nota": 10,
+          "cumple": 8,
+          "total": 8
+        },
+        "teclado": {
+          "nombre": "Teclado y foco visible",
+          "nota": 10,
+          "cumple": 8,
+          "total": 8
+        },
+        "nombre": {
+          "nombre": "Nombre accesible",
+          "nota": 10,
+          "cumple": 8,
+          "total": 8
+        },
+        "lectura": {
+          "nombre": "Lectura con lector de pantalla",
+          "nota": 10,
+          "cumple": 8,
+          "total": 8
+        }
+      },
+      "porComponente": {
+        "Badge": {
+          "nota": 10,
+          "cumple": 4,
+          "total": 4,
+          "reglas": {
+            "contraste": {
+              "cumple": true,
+              "falta": []
+            },
+            "teclado": {
+              "cumple": true,
+              "falta": []
+            },
+            "nombre": {
+              "cumple": true,
+              "falta": []
+            },
+            "lectura": {
+              "cumple": true,
+              "falta": []
+            }
+          }
+        },
+        "Button": {
+          "nota": 10,
+          "cumple": 4,
+          "total": 4,
+          "reglas": {
+            "contraste": {
+              "cumple": true,
+              "falta": []
+            },
+            "teclado": {
+              "cumple": true,
+              "falta": []
+            },
+            "nombre": {
+              "cumple": true,
+              "falta": []
+            },
+            "lectura": {
+              "cumple": true,
+              "falta": []
+            }
+          }
+        },
+        "Card": {
+          "nota": 10,
+          "cumple": 4,
+          "total": 4,
+          "reglas": {
+            "contraste": {
+              "cumple": true,
+              "falta": []
+            },
+            "teclado": {
+              "cumple": true,
+              "falta": []
+            },
+            "nombre": {
+              "cumple": true,
+              "falta": []
+            },
+            "lectura": {
+              "cumple": true,
+              "falta": []
+            }
+          }
+        },
+        "Dialog": {
+          "nota": 10,
+          "cumple": 4,
+          "total": 4,
+          "reglas": {
+            "contraste": {
+              "cumple": true,
+              "falta": []
+            },
+            "teclado": {
+              "cumple": true,
+              "falta": []
+            },
+            "nombre": {
+              "cumple": true,
+              "falta": []
+            },
+            "lectura": {
+              "cumple": true,
+              "falta": []
+            }
+          }
+        },
+        "Input": {
+          "nota": 10,
+          "cumple": 4,
+          "total": 4,
+          "reglas": {
+            "contraste": {
+              "cumple": true,
+              "falta": []
+            },
+            "teclado": {
+              "cumple": true,
+              "falta": []
+            },
+            "nombre": {
+              "cumple": true,
+              "falta": []
+            },
+            "lectura": {
+              "cumple": true,
+              "falta": []
+            }
+          }
+        },
+        "Switch": {
+          "nota": 10,
+          "cumple": 4,
+          "total": 4,
+          "reglas": {
+            "contraste": {
+              "cumple": true,
+              "falta": []
+            },
+            "teclado": {
+              "cumple": true,
+              "falta": []
+            },
+            "nombre": {
+              "cumple": true,
+              "falta": []
+            },
+            "lectura": {
+              "cumple": true,
+              "falta": []
+            }
+          }
+        },
+        "Textarea": {
+          "nota": 10,
+          "cumple": 4,
+          "total": 4,
+          "reglas": {
+            "contraste": {
+              "cumple": true,
+              "falta": []
+            },
+            "teclado": {
+              "cumple": true,
+              "falta": []
+            },
+            "nombre": {
+              "cumple": true,
+              "falta": []
+            },
+            "lectura": {
+              "cumple": true,
+              "falta": []
+            }
+          }
+        },
+        "Toast": {
+          "nota": 10,
+          "cumple": 4,
+          "total": 4,
+          "reglas": {
+            "contraste": {
+              "cumple": true,
+              "falta": []
+            },
+            "teclado": {
+              "cumple": true,
+              "falta": []
+            },
+            "nombre": {
+              "cumple": true,
+              "falta": []
+            },
+            "lectura": {
+              "cumple": true,
+              "falta": []
+            }
+          }
+        }
+      }
+    },
+    "history": [
+      {
+        "fecha": "2026-12-19",
+        "nota": 10,
+        "porRegla": {
+          "contraste": 10,
+          "teclado": 10,
+          "nombre": 10,
+          "lectura": 10
+        },
+        "porComponente": {
+          "Badge": 10,
+          "Button": 10,
+          "Card": 10,
+          "Dialog": 10,
+          "Input": 10,
+          "Switch": 10,
+          "Textarea": 10,
+          "Toast": 10
+        }
+      }
+    ]
+  },
+  "figma": {
+    "latest": {
+      "fecha": "2026-12-19",
+      "nota": 10,
+      "alineados": 8,
+      "desfasados": 0,
+      "sinPasar": 0,
+      "tokens": {
+        "alineados": true,
+        "diferencias": []
+      },
+      "porComponente": {
+        "Badge": {
+          "estado": "alineado",
+          "propiedades": [],
+          "diferencias": []
+        },
+        "Button": {
+          "estado": "alineado",
+          "propiedades": [],
+          "diferencias": []
+        },
+        "Card": {
+          "estado": "alineado",
+          "propiedades": [],
+          "diferencias": []
+        },
+        "Dialog": {
+          "estado": "alineado",
+          "propiedades": [],
+          "diferencias": []
+        },
+        "Input": {
+          "estado": "alineado",
+          "propiedades": [],
+          "diferencias": []
+        },
+        "Switch": {
+          "estado": "alineado",
+          "propiedades": [],
+          "diferencias": []
+        },
+        "Textarea": {
+          "estado": "alineado",
+          "propiedades": [],
+          "diferencias": []
+        },
+        "Toast": {
+          "estado": "alineado",
+          "propiedades": [],
+          "diferencias": []
+        }
+      }
+    },
+    "history": [
+      {
+        "fecha": "2026-12-19",
+        "nota": 10,
+        "alineados": 8,
+        "desfasados": 0,
+        "sinPasar": 0
+      }
+    ]
+  },
+  "ia": {
+    "latest": {
+      "fecha": "2026-12-19",
+      "nota": 9.5,
+      "legible": {
+        "nota": 10,
+        "comprobaciones": [
+          {
+            "id": "agents",
+            "nombre": "AGENTS.md existe y está al día",
+            "ok": true,
+            "detalle": []
+          },
+          {
+            "id": "contratos",
+            "nombre": "Cada componente tiene contrato y el código lo cumple",
+            "ok": true,
+            "detalle": []
+          },
+          {
+            "id": "propmap",
+            "nombre": "El prop map existe, está al día y el código lo respeta",
+            "ok": true,
+            "detalle": []
+          },
+          {
+            "id": "skills",
+            "nombre": "Las skills existen, tienen cabecera y citan archivos que existen",
+            "ok": true,
+            "detalle": []
+          }
+        ]
+      },
+      "uso": {
+        "nota": 9,
+        "aciertos": 18,
+        "revisados": 20
+      },
+      "evals": {
+        "nota": 9,
+        "aciertos": 18,
+        "revisados": 20,
+        "previstos": 20,
+        "porEncargo": {
+          "01-recordatorios": {
+            "nombre": "Recordatorios",
+            "revisados": 5,
+            "aciertos": 5
+          },
+          "02-perfil": {
+            "nombre": "Perfil",
+            "revisados": 5,
+            "aciertos": 4
+          },
+          "03-cancelar-cita": {
+            "nombre": "Cancelar cita",
+            "revisados": 5,
+            "aciertos": 5
+          },
+          "04-conocer-el-ds": {
+            "nombre": "Conocer el DS",
+            "revisados": 5,
+            "aciertos": 4
+          }
+        }
+      }
+    },
+    "history": [
+      {
+        "fecha": "2026-12-19",
+        "nota": 9.5,
+        "legible": 10,
+        "uso": 9
+      }
+    ]
   }
 }

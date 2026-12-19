@@ -5,6 +5,8 @@ import { valoresAMano, clasesQueNoSonDeToken } from './raw-values.mjs'
 import { compararPropiedades, leerMapaDeFigma } from './drift.mjs'
 import { estadoPresente, lasQueDebenTenerHistoria, variantePresente, aciertaElEval } from './estado.mjs'
 import { actualizarMetricas, generarComponentesMd } from './informe.mjs'
+import { conHistorico, nota, resumenDeAccesibilidad, resumenDeFigma, rutasCitadas, tokensDeLaMarca } from './metricas.mjs'
+import { reglaDeAxe } from './accesibilidad.mjs'
 
 describe('json-schema', () => {
   const esquema = {
@@ -95,5 +97,55 @@ describe('informe', () => {
   })
   it('docs/componentes.md dice qué falta', () => {
     expect(generarComponentesMd(estados)).toContain('**Button** · Figma: No coincide.')
+  })
+})
+
+describe('métricas', () => {
+  it('la nota es un porcentaje sobre 10 y no existe sin nada que medir', () => {
+    expect(nota(38, 38)).toBe(10)
+    expect(nota(18, 20)).toBe(9)
+    expect(nota(1, 3)).toBe(3.3)
+    expect(nota(0, 0)).toBeNull()
+  })
+  it('el histórico guarda un punto por fecha y los ordena', () => {
+    const h = conHistorico([{ fecha: '2026-12-02', v: 1 }], '2026-12-01', { v: 2 })
+    expect(h.map((e) => e.fecha)).toEqual(['2026-12-01', '2026-12-02'])
+    expect(conHistorico(h, '2026-12-02', { v: 9 }).find((e) => e.fecha === '2026-12-02').v).toBe(9)
+  })
+  it('la accesibilidad se nota por regla y por componente', () => {
+    const ok = { cumple: true, falta: [] }
+    const mal = { cumple: false, falta: ['x'] }
+    const r = resumenDeAccesibilidad({ A: { contraste: ok, teclado: ok, nombre: ok, lectura: ok }, B: { contraste: ok, teclado: mal, nombre: ok, lectura: ok } })
+    expect(r.porRegla.teclado.nota).toBe(5)
+    expect(r.porRegla.contraste.nota).toBe(10)
+    expect(r.porComponente.B.nota).toBe(7.5)
+    expect(r.nota).toBe(8.8)
+  })
+  it('una violación de axe va a su regla', () => {
+    expect(reglaDeAxe('color-contrast')).toBe('contraste')
+    expect(reglaDeAxe('button-name')).toBe('nombre')
+    expect(reglaDeAxe('heading-order')).toBe('lectura')
+    expect(reglaDeAxe('tabindex')).toBe('teclado')
+  })
+  it('Figma distingue alineado, desfasado y sin pasar, y cuenta las variables como una unidad más', () => {
+    const r = resumenDeFigma({
+      porComponente: {
+        A: { enFigma: true, alineado: true, propiedades: [], diferencias: [] },
+        B: { enFigma: true, alineado: false, propiedades: ['size'], diferencias: ['d'] },
+        C: { enFigma: false, alineado: false, propiedades: [], diferencias: [] },
+      },
+      tokens: { alineados: true, diferencias: [] },
+    })
+    expect(r.porComponente.B.estado).toBe('desfasado')
+    expect(r.porComponente.C.estado).toBe('sin pasar')
+    expect(r.nota).toBe(5)
+  })
+  it('lee las rutas que cita un texto y se salta las que no lo son', () => {
+    const rutas = rutasCitadas('Mira `docs/prop-map.md`, `contracts/`, `npm run build`, `src/**/*.ts` y `@/components`.')
+    expect(rutas).toEqual(['docs/prop-map.md', 'contracts/'])
+  })
+  it('cuenta los tokens que guardan un color de marca', () => {
+    const t = { primitive: { color: { brand: { $type: 'color', 50: { $value: { hex: '#fff' } }, 100: { $value: { hex: '#eee' } } } } } }
+    expect(tokensDeLaMarca(t).n).toBe(2)
   })
 })

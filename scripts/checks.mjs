@@ -8,7 +8,7 @@ import { spawnSync } from 'node:child_process'
 import { mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs'
 import { tmpdir } from 'node:os'
 import { join } from 'node:path'
-import { abs, componentes, exists, readJson, readText, root } from './checks/lib.mjs'
+import { abs, componentes, exists, readJson, readText, root, tokens } from './checks/lib.mjs'
 import { run as rawValues } from './checks/raw-values.mjs'
 import { run as propMap } from './checks/prop-map.mjs'
 import { run as contracts } from './checks/contracts.mjs'
@@ -18,6 +18,8 @@ import { run as drift } from './checks/drift.mjs'
 import { calcularEstados } from './checks/estado.mjs'
 import { generarComponentesMd, actualizarMetricas } from './checks/informe.mjs'
 import { generarRelaciones } from './checks/relaciones.mjs'
+import { calcularMetricas } from './checks/metricas.mjs'
+import { hallazgosDeLaAuditoria } from './checks/raw-values.mjs'
 
 const args = process.argv.slice(2)
 const soloComprobar = args.includes('--check')
@@ -92,7 +94,8 @@ if (soloComprobar) {
   const previas = exists('metrics/metrics.json') ? readJson('metrics/metrics.json') : null
   mkdirSync(abs('metrics'), { recursive: true })
   writeFileSync(abs('docs/componentes.md'), componentesMd)
-  writeFileSync(abs('metrics/metrics.json'), JSON.stringify(actualizarMetricas(previas, fecha, estados), null, 2) + '\n')
+  const metricas = { ...actualizarMetricas(previas, fecha, estados), ...calcularMetricas({ fecha, checks: sync, estados, evals: readJson('evals/resultados.json'), hallazgos: hallazgosDeLaAuditoria(), arbolTokens: tokens(), previas }) }
+  writeFileSync(abs('metrics/metrics.json'), JSON.stringify(metricas, null, 2) + '\n')
   writeFileSync(abs('docs/relaciones.json'), JSON.stringify(generarRelaciones(fecha), null, 2) + '\n')
   console.log('\nEscrito: docs/componentes.md, metrics/metrics.json, docs/relaciones.json')
 }
