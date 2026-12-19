@@ -60,3 +60,7 @@ Con el resultado de los checks se calcula el estado (ADR-004): `draft` si falla 
 | **Preparación para IA** | Si un agente puede leer el DS y si lo usa bien | Leer: `AGENTS.md`, contratos, prop map y skills existen y están al día. Usar bien: sale de `evals/resultados.json` |
 
 Cada número en pantalla lleva debajo su explicación.
+
+### Cómo se mantiene el histórico
+
+El workflow `.github/workflows/metricas.yml` se ejecuta **cada lunes** (y a mano, desde la pestaña Actions): ejecuta `npm run checks` y abre una PR con las métricas nuevas. Una persona la revisa y la fusiona, como cualquier otra. Para que pueda abrir PR, en GitHub hay que activar **Settings → Actions → General → Workflow permissions → «Allow GitHub Actions to create and approve pull requests»**. Esas PR no lanzan el workflow `checks.yml`, porque las abre un workflow; por eso `metricas.yml` ya ejecuta los checks.

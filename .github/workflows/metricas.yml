@@ -1,0 +1,61 @@
+# Cada lunes ejecuta los checks y abre una PR con las métricas nuevas (un punto más en los gráficos de Datos).
+# También se puede lanzar a mano desde la pestaña Actions.
+name: Métricas semanales
+
+on:
+  schedule:
+    - cron: '17 6 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  metricas:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - run: npx playwright install --with-deps chromium
+      # Los checks escriben las métricas aunque alguno falle; el resultado queda en la PR.
+      - id: checks
+        run: |
+          set +e
+          npm run checks
+          echo "codigo=$?" >> "$GITHUB_OUTPUT"
+      - name: Abrir la PR con las métricas
+        env:
+          CODIGO: ${{ steps.checks.outputs.codigo }}
+        run: |
+          FECHA=$(date -u +%Y-%m-%d)
+          RAMA="metricas/$FECHA"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add metrics/metrics.json docs/componentes.md docs/relaciones.json docs/contraste.md
+          if git diff --cached --quiet; then
+            echo "Sin cambios en las métricas."
+            exit 0
+          fi
+          git checkout -b "$RAMA"
+          git commit -m "Métricas del $FECHA"
+          git push -u origin "$RAMA"
+          if [ "$CODIGO" = "0" ]; then RESULTADO="Todos los checks pasan."; else RESULTADO="Algún check no pasa: mira el job «Métricas semanales» para ver cuál."; fi
+          printf '%s\n' \
+            "## Qué cambia" \
+            "" \
+            "Las métricas del $FECHA: un punto más en los gráficos de las páginas de **Datos** de Storybook, y el estado de los componentes al día." \
+            "" \
+            "$RESULTADO" \
+            "" \
+            "Solo cambian archivos generados (\`metrics/metrics.json\`, \`docs/componentes.md\`, \`docs/relaciones.json\` y \`docs/contraste.md\`)." \
+            > cuerpo.md
+          gh pr create --base main --head "$RAMA" --title "Métricas del $FECHA" --body-file cuerpo.md
