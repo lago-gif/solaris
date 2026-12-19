@@ -64,6 +64,7 @@ Las que un script no puede comprobar del todo: las de cada componente, en `guide
 - `docs/relaciones.json`: el mapa del DS (quién usa a quién, cuántas veces y con qué tokens). Generado.
 - `metrics/`: `metrics.json`, lo que leen las páginas de Datos de Storybook (estado de cada componente, notas por área, accesibilidad, Figma y preparación para IA) con su histórico por fecha. Generado.
 - `docs/audit.md`: la auditoría inicial, con los fallos que motivaron estas reglas.
+- `docs/auditoria.md`: la auditoría del uso del DS (notas, hallazgos y fricción), la escribe la skill `ds-audit`; no se edita a mano. Su resumen está en la clave `auditoria` de `metrics/metrics.json`.
 - `docs/tokens.md`, `docs/contraste.md` y `docs/figma-map.md` (cómo cada prop pasa a Figma): generados por `npm run tokens`, `npm run contrast` y `npm run figma-map`; no se editan.
 - `src/components/`: los componentes, con su historia y su test, y su índice `index.ts`.
 - `src/screens/`: pantallas hechas con los componentes.

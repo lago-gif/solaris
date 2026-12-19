@@ -94,7 +94,7 @@ if (soloComprobar) {
   const previas = exists('metrics/metrics.json') ? readJson('metrics/metrics.json') : null
   mkdirSync(abs('metrics'), { recursive: true })
   writeFileSync(abs('docs/componentes.md'), componentesMd)
-  const metricas = { ...actualizarMetricas(previas, fecha, estados), ...calcularMetricas({ fecha, checks: sync, estados, evals: readJson('evals/resultados.json'), hallazgos: hallazgosDeLaAuditoria(), arbolTokens: tokens(), previas }) }
+  const metricas = { ...actualizarMetricas(previas, fecha, estados), ...calcularMetricas({ fecha, checks: sync, estados, evals: readJson('evals/resultados.json'), hallazgos: hallazgosDeLaAuditoria(), arbolTokens: tokens(), previas }), ...(previas?.auditoria ? { auditoria: previas.auditoria } : {}) }
   writeFileSync(abs('metrics/metrics.json'), JSON.stringify(metricas, null, 2) + '\n')
   writeFileSync(abs('docs/relaciones.json'), JSON.stringify(generarRelaciones(fecha), null, 2) + '\n')
   console.log('\nEscrito: docs/componentes.md, metrics/metrics.json, docs/relaciones.json')
