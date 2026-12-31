@@ -50,8 +50,17 @@ Las que un script no puede comprobar del todo: las de cada componente, en `guide
 
 ## Permisos
 
-- **Claude decide** (lo hace solo): escribir y cambiar código, historias, tests y documentación dentro de lo que pide la tarea; ejecutar los comandos; crear ramas y abrir PR.
-- **Una persona decide** (Claude lo propone en la PR y espera a que se apruebe): un token nuevo o cambiado, un componente nuevo, un cambio de contrato, un nombre nuevo del prop map, un ADR nuevo y fusionar a `main`.
+- **Claude decide** (lo hace solo): escribir y cambiar código, historias, tests y documentación dentro de lo que pide la tarea; ejecutar los comandos; crear ramas y abrir PR; y reparar solo lo que dice el [ADR-005](docs/adr/005-autorreparacion.md) cuando falla un check.
+- **Una persona decide** (Claude lo propone en la PR y espera a que se apruebe), una línea por cosa; el detalle está en [`docs/adr/005-autorreparacion.md`](docs/adr/005-autorreparacion.md):
+  - un token nuevo o cambiado;
+  - un contraste que falla;
+  - un cambio de contrato o de la API de un componente;
+  - un cambio hecho en Figma que no está en el código;
+  - borrar un componente o marcarlo como `deprecated` (antes se enseña en `docs/relaciones.json` dónde se usa);
+  - un componente nuevo;
+  - un nombre nuevo del prop map;
+  - un ADR nuevo;
+  - fusionar a `main`.
 
 ## Dónde está cada cosa
 
@@ -125,3 +134,4 @@ Las decisiones del design system viven en `docs/adr/`, una por archivo. Léelas 
 | [ADR-002 · API de los componentes](docs/adr/002-api.md) | Nombres de props y variantes según `docs/prop-map.md`, el nombre que un agente usaría por defecto, atributos de HTML que no se renombran y quién decide un nombre nuevo | Aceptado |
 | [ADR-003 · Fuente de verdad](docs/adr/003-fuente-de-verdad.md) | Los tokens y los contratos mandan; Figma y Storybook son reflejos; si no coinciden se actualiza Figma, no los tokens | Aceptado |
 | [ADR-004 · Estado de los componentes](docs/adr/004-estado-de-componentes.md) | El estado (`draft`, `beta`, `stable`) se calcula con 5 criterios y nunca se edita a mano; `deprecated` es el único manual | Aceptado |
+| [ADR-005 · Autorreparación](docs/adr/005-autorreparacion.md) | Claude solo arregla lo que tiene una única respuesta correcta ya escrita (valor con su token, nombre prohibido, historia que falta, archivo sin regenerar, Figma desfasado); todo lo demás lo decide una persona | Aceptado |

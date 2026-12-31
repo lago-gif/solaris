@@ -1,9 +1,9 @@
 {
-  "generado": "2026-12-19",
+  "generado": "2026-12-31",
   "componentes": {
     "Badge": {
       "latest": {
-        "fecha": "2026-12-19",
+        "fecha": "2026-12-31",
         "estado": "stable",
         "criterios": {
           "1": {
@@ -57,6 +57,18 @@
         },
         {
           "fecha": "2026-12-19",
+          "estado": "stable",
+          "criterios": {
+            "1": true,
+            "2": true,
+            "3": true,
+            "4": true,
+            "5": true
+          },
+          "figma": true
+        },
+        {
+          "fecha": "2026-12-31",
           "estado": "stable",
           "criterios": {
             "1": true,
@@ -71,7 +83,7 @@
     },
     "Button": {
       "latest": {
-        "fecha": "2026-12-19",
+        "fecha": "2026-12-31",
         "estado": "stable",
         "criterios": {
           "1": {
@@ -125,6 +137,18 @@
         },
         {
           "fecha": "2026-12-19",
+          "estado": "stable",
+          "criterios": {
+            "1": true,
+            "2": true,
+            "3": true,
+            "4": true,
+            "5": true
+          },
+          "figma": true
+        },
+        {
+          "fecha": "2026-12-31",
           "estado": "stable",
           "criterios": {
             "1": true,
@@ -139,7 +163,7 @@
     },
     "Card": {
       "latest": {
-        "fecha": "2026-12-19",
+        "fecha": "2026-12-31",
         "estado": "stable",
         "criterios": {
           "1": {
@@ -193,6 +217,18 @@
         },
         {
           "fecha": "2026-12-19",
+          "estado": "stable",
+          "criterios": {
+            "1": true,
+            "2": true,
+            "3": true,
+            "4": true,
+            "5": true
+          },
+          "figma": true
+        },
+        {
+          "fecha": "2026-12-31",
           "estado": "stable",
           "criterios": {
             "1": true,
@@ -207,7 +243,7 @@
     },
     "Dialog": {
       "latest": {
-        "fecha": "2026-12-19",
+        "fecha": "2026-12-31",
         "estado": "stable",
         "criterios": {
           "1": {
@@ -261,6 +297,18 @@
         },
         {
           "fecha": "2026-12-19",
+          "estado": "stable",
+          "criterios": {
+            "1": true,
+            "2": true,
+            "3": true,
+            "4": true,
+            "5": true
+          },
+          "figma": true
+        },
+        {
+          "fecha": "2026-12-31",
           "estado": "stable",
           "criterios": {
             "1": true,
@@ -275,7 +323,7 @@
     },
     "Input": {
       "latest": {
-        "fecha": "2026-12-19",
+        "fecha": "2026-12-31",
         "estado": "stable",
         "criterios": {
           "1": {
@@ -329,6 +377,18 @@
         },
         {
           "fecha": "2026-12-19",
+          "estado": "stable",
+          "criterios": {
+            "1": true,
+            "2": true,
+            "3": true,
+            "4": true,
+            "5": true
+          },
+          "figma": true
+        },
+        {
+          "fecha": "2026-12-31",
           "estado": "stable",
           "criterios": {
             "1": true,
@@ -343,7 +403,7 @@
     },
     "Switch": {
       "latest": {
-        "fecha": "2026-12-19",
+        "fecha": "2026-12-31",
         "estado": "stable",
         "criterios": {
           "1": {
@@ -406,12 +466,24 @@
             "5": true
           },
           "figma": true
+        },
+        {
+          "fecha": "2026-12-31",
+          "estado": "stable",
+          "criterios": {
+            "1": true,
+            "2": true,
+            "3": true,
+            "4": true,
+            "5": true
+          },
+          "figma": true
         }
       ]
     },
     "Textarea": {
       "latest": {
-        "fecha": "2026-12-19",
+        "fecha": "2026-12-31",
         "estado": "stable",
         "criterios": {
           "1": {
@@ -474,12 +546,24 @@
             "5": true
           },
           "figma": true
+        },
+        {
+          "fecha": "2026-12-31",
+          "estado": "stable",
+          "criterios": {
+            "1": true,
+            "2": true,
+            "3": true,
+            "4": true,
+            "5": true
+          },
+          "figma": true
         }
       ]
     },
     "Toast": {
       "latest": {
-        "fecha": "2026-12-19",
+        "fecha": "2026-12-31",
         "estado": "stable",
         "criterios": {
           "1": {
@@ -533,6 +617,18 @@
         },
         {
           "fecha": "2026-12-19",
+          "estado": "stable",
+          "criterios": {
+            "1": true,
+            "2": true,
+            "3": true,
+            "4": true,
+            "5": true
+          },
+          "figma": true
+        },
+        {
+          "fecha": "2026-12-31",
           "estado": "stable",
           "criterios": {
             "1": true,
@@ -557,7 +653,7 @@
       }
     },
     "latest": {
-      "fecha": "2026-12-19",
+      "fecha": "2026-12-31",
       "notas": {
         "componentes": 10,
         "accesibilidad": 10,
@@ -627,12 +723,36 @@
           "total": 0
         },
         "tokensMarca": 11
+      },
+      {
+        "fecha": "2026-12-31",
+        "notas": {
+          "componentes": 10,
+          "accesibilidad": 10,
+          "figma": 10,
+          "evals": 9,
+          "ia": 9.5
+        },
+        "fallos": {
+          "raw-values": 0,
+          "prop-map": 0,
+          "contracts": 0,
+          "accesibilidad": 0,
+          "drift": 0,
+          "total": 0
+        },
+        "hallazgos": {
+          "coloresDeLaPaleta": 0,
+          "iconosAMano": 0,
+          "total": 0
+        },
+        "tokensMarca": 11
       }
     ]
   },
   "accesibilidad": {
     "latest": {
-      "fecha": "2026-12-19",
+      "fecha": "2026-12-31",
       "nota": 10,
       "cumple": 32,
       "total": 32,
@@ -869,12 +989,32 @@
           "Textarea": 10,
           "Toast": 10
         }
+      },
+      {
+        "fecha": "2026-12-31",
+        "nota": 10,
+        "porRegla": {
+          "contraste": 10,
+          "teclado": 10,
+          "nombre": 10,
+          "lectura": 10
+        },
+        "porComponente": {
+          "Badge": 10,
+          "Button": 10,
+          "Card": 10,
+          "Dialog": 10,
+          "Input": 10,
+          "Switch": 10,
+          "Textarea": 10,
+          "Toast": 10
+        }
       }
     ]
   },
   "figma": {
     "latest": {
-      "fecha": "2026-12-19",
+      "fecha": "2026-12-31",
       "nota": 10,
       "alineados": 8,
       "desfasados": 0,
@@ -933,12 +1073,19 @@
         "alineados": 8,
         "desfasados": 0,
         "sinPasar": 0
+      },
+      {
+        "fecha": "2026-12-31",
+        "nota": 10,
+        "alineados": 8,
+        "desfasados": 0,
+        "sinPasar": 0
       }
     ]
   },
   "ia": {
     "latest": {
-      "fecha": "2026-12-19",
+      "fecha": "2026-12-31",
       "nota": 9.5,
       "legible": {
         "nota": 10,
@@ -1006,6 +1153,12 @@
     "history": [
       {
         "fecha": "2026-12-19",
+        "nota": 9.5,
+        "legible": 10,
+        "uso": 9
+      },
+      {
+        "fecha": "2026-12-31",
         "nota": 9.5,
         "legible": 10,
         "uso": 9
