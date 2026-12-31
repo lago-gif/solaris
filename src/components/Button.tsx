@@ -39,7 +39,7 @@ export type ButtonProps = ButtonBaseProps & ButtonName
 
 // Cada clase es un token de componente (tokens/tokens.json → component.button).
 const variantClasses: Record<ButtonVariant, string> = {
-  primary: 'bg-button-background-brand text-button-text-brand-inverted hover:bg-button-background-brand-hover',
+  primary: 'bg-button-background-brand text-button-text-brand-inverted hover:bg-[#095D65]',
   secondary:
     'border-width-button-border-width border-button-border-neutral bg-button-background-neutral text-button-text-neutral hover:bg-button-background-neutral-hover',
   ghost: 'bg-button-background-transparent text-button-text-neutral hover:bg-button-background-neutral-hover',
